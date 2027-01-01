@@ -1,0 +1,8 @@
+[
+  { "id": "afliege", "nom": "Alliance française de Liège", "type": "tribe", "url": "https://www.afliege.be/wp-json/tribe/events/v1/events?per_page=50", "cat": "theatre", "actif": true },
+  { "id": "theatredeliege", "nom": "Théâtre de Liège", "type": "jsonld", "url": "https://theatredeliege.be/", "cat": "theatre", "actif": true },
+  { "id": "etuve", "nom": "Théâtre de l'Étuve", "type": "jsonld", "url": "https://theatre-etuve.be/", "cat": "theatre", "actif": true },
+  { "id": "forum", "nom": "Le Forum", "type": "jsonld", "url": "https://www.leforum.be/", "cat": "concert", "actif": true },
+  { "id": "om", "nom": "OM et Reflektor", "type": "jsonld", "url": "https://omconcerts.be/agenda/", "cat": "concert", "actif": true },
+  { "id": "oprl", "nom": "Orchestre Philharmonique", "type": "jsonld", "url": "https://www.oprl.be/fr/concerts", "cat": "concert", "actif": true }
+]

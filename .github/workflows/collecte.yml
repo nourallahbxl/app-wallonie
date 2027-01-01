@@ -1,0 +1,24 @@
+name: Collecte des agendas
+on:
+  schedule: [{ cron: '17 5 * * 1,4' }]   # lundi et jeudi matin
+  workflow_dispatch:
+permissions: { contents: write, pull-requests: write }
+concurrency: collecte
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/collecter.mjs
+      - run: node scripts/geocoder.mjs
+      - run: node --test tests/collecte.test.mjs
+      - name: Proposer les changements
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git diff --quiet src/donnees && echo "Rien de neuf" && exit 0
+          git config user.name "djosef-agenda" && git config user.email "actions@users.noreply.github.com"
+          git checkout -B collecte && git add src/donnees && git commit -m "Agenda : nouveautés à valider" && git push -f origin collecte
+          gh pr edit collecte --body-file rapport.md 2>/dev/null && gh pr reopen collecte 2>/dev/null || true
+          gh pr list --head collecte --state open --json number --jq length | grep -q '^0$' && gh pr create --head collecte --title "Agenda : nouveautés à valider" --body-file rapport.md || true

@@ -1,0 +1,82 @@
+[
+ {
+  "motif": "theatre de liege|grande main|oeil vert",
+  "fiche": null,
+  "ou": "Théâtre de Liège",
+  "adresse": "Place du 20-Août 16, 4000 Liège",
+  "lng": 5.5755,
+  "lat": 50.6407,
+  "x": 455,
+  "y": 470
+ },
+ {
+  "motif": "etuve",
+  "fiche": "etuve",
+  "ou": "Théâtre de l'Étuve",
+  "adresse": "Rue de l'Étuve 12, 4000 Liège",
+  "lng": 5.5725,
+  "lat": 50.6418,
+  "x": 420,
+  "y": 515
+ },
+ {
+  "motif": "forum",
+  "fiche": "forum",
+  "ou": "Le Forum",
+  "adresse": "Rue Pont-d'Avroy 14, 4000 Liège",
+  "lng": 5.5685,
+  "lat": 50.64,
+  "x": 350,
+  "y": 500
+ },
+ {
+  "motif": "reflektor",
+  "fiche": "reflektor",
+  "ou": "Reflektor",
+  "adresse": "Place Xavier-Neujean 24, 4000 Liège",
+  "lng": 5.566,
+  "lat": 50.6413,
+  "x": 325,
+  "y": 435
+ },
+ {
+  "motif": "philharmonique",
+  "fiche": "oprl",
+  "ou": "Salle Philharmonique",
+  "adresse": "Boulevard Piercot 25, 4000 Liège",
+  "lng": 5.5733,
+  "lat": 50.6368,
+  "x": 423,
+  "y": 557
+ },
+ {
+  "motif": "opera royal",
+  "fiche": "opera",
+  "ou": "Opéra Royal",
+  "adresse": "Place de l'Opéra 1, 4000 Liège",
+  "lng": 5.5708,
+  "lat": 50.6435,
+  "x": 401,
+  "y": 464
+ },
+ {
+  "motif": "palais des congres",
+  "fiche": null,
+  "ou": "Palais des Congrès",
+  "adresse": "Esplanade de l'Europe 2, 4020 Liège",
+  "lng": 5.582,
+  "lat": 50.628,
+  "x": 585,
+  "y": 745
+ },
+ {
+  "motif": "boverie",
+  "fiche": null,
+  "ou": "La Boverie",
+  "adresse": "Parc de la Boverie 3, 4020 Liège",
+  "lng": 5.5765,
+  "lat": 50.6275,
+  "x": 520,
+  "y": 690
+ }
+]

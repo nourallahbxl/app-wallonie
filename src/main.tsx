@@ -1,0 +1,76 @@
+import { useEffect, useMemo, useRef, useState } from 'react';
+import { createRoot } from 'react-dom/client';
+import { AnimatePresence, motion, MotionConfig } from 'motion/react';
+import NumberFlow from '@number-flow/react';
+import { X } from 'lucide-react';
+import { Route } from '@/registry/icons/route';
+import { Carte } from './carte/Carte';
+import type { Point } from './carte/Repere';
+import { Trois, Volet } from './Volet';
+import { ICONES } from './icones';
+import { Billet, Feuille, Liste, Question, Soiree } from './Feuilles';
+import { Compagnon, idees, Tete } from './Compagnon';
+import { badge, CATS, dispo, gratuit, LIEUX, nomDu, prixDu, prochain, quand, seancesDu, type Lieu } from './lieux';
+import { court, date, iso, long, plus } from './dates';
+import { pose, sortie, vif } from './courbes';
+import './style.css';
+const CLE = 'djosef-soiree-v1';
+type Garde = { jour: string; ids: string[]; debut: number };
+function App() {
+  const [auj, setAuj] = useState(() => iso(new Date()));
+  useEffect(() => { const t = setInterval(() => setAuj(iso(new Date())), 60e3); return () => clearInterval(t); }, []);
+  const garde = useRef<Garde | null>((() => { try { const g = JSON.parse(localStorage.getItem(CLE)!); return g && g.jour >= iso(new Date()) && Array.isArray(g.ids) ? g : null; } catch { return null; } })()).current;
+  const [jour, setJour] = useState(garde?.ids.length ? garde.jour : auj), [ids, setIds] = useState<string[]>(garde?.ids.filter(i => LIEUX.some(l => l.id === i)) ?? []), [debut, setDebut] = useState(garde?.debut ?? 18);
+  const [actif, setActif] = useState<string | null>(null), [ouvert, setOuvert] = useState<null | 'volet' | 'compagnon' | 'soiree' | 'billet' | 'question' | 'liste'>(null), [filtre, setFiltre] = useState('tout'), [liste, setListe] = useState<string[]>([]), [secours, setSecours] = useState(false);
+  useEffect(() => { try { localStorage.setItem(CLE, JSON.stringify({ jour, ids, debut })); } catch { /* non gardé */ } }, [jour, ids, debut]);
+  useEffect(() => { if (jour < auj) setJour(auj); }, [auj]);
+  const bande = useRef<HTMLDivElement>(null);
+  useEffect(() => { bande.current?.querySelector('[aria-pressed=true]')?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); }, [jour]);
+  const choisis = ids.map(i => LIEUX.find(l => l.id === i)!), lieu = LIEUX.find(l => l.id === actif);
+  const points: Point[] = useMemo(() => LIEUX.filter(l => dispo(l, jour) && (filtre === 'tout' || ids.includes(l.id) || l.id === actif || (filtre === 'gratuit' ? gratuit(l, jour) : l.cat === filtre))).map(l => ({ id: l.id, nom: nomDu(l, jour), cat: l.cat, lng: l.lng, lat: l.lat, x: l.x, y: l.y, rang: ids.indexOf(l.id) + 1, presse: !!badge(l, auj) && l.a! <= plus(auj, 3) })), [jour, ids, auj, filtre, actif]);
+  const trajet = useMemo(() => ids.map(i => points.find(p => p.id === i)).filter((p): p is Point => !!p), [ids, points]);
+  const aller = (l: Lieu, j = jour) => { setJour(j); setActif(l.id); setOuvert(null); };
+  const b = lieu && badge(lieu, auj), dedans = !!lieu && ids.includes(lieu.id), lien = lieu && (seancesDu(lieu, jour)[0]?.lien ?? lieu.lien);
+  return <main className="relative mx-auto h-dvh w-full max-w-[520px] overflow-hidden">
+    <h1 className="sr-only">Djôsèf, sortir à Liège</h1>
+    <Carte points={points} actif={actif} trajet={trajet} choisir={setActif} lister={l => { setListe(l); setOuvert('liste'); }} signaler={setSecours} />
+    <div className="absolute inset-x-3 top-3 z-[5] flex gap-2">
+      <Trois ouvert={false} basculer={() => setOuvert('volet')} />
+      <div ref={bande} role="group" aria-label="Jour" className="sans-barre flex h-14 min-w-0 flex-1 gap-1 overflow-x-auto rounded-[18px] bg-[#2a0a10] p-1 text-white">
+        {Array.from({ length: 31 }, (_, i) => plus(auj, i)).map(j => <button key={j} aria-pressed={j === jour} aria-label={long(j)} onClick={() => { setJour(j); if (lieu && !dispo(lieu, j)) setActif(null); }} className="relative h-12 w-12 shrink-0 rounded-[14px] leading-tight" style={{ color: j === jour ? '#2a0a10' : '#fff' }}>
+          {j === jour && <motion.span layoutId="jour" className="absolute inset-0 rounded-[14px] bg-[#ffd21f]" transition={vif} />}<span className="relative block text-[13px]">{j === auj ? 'auj.' : court(j)}</span><span className="relative block text-[17px] font-bold">{date(j).getDate()}</span></button>)}
+      </div>
+    </div>
+    <div role="group" aria-label="Filtrer" className="sans-barre absolute inset-x-0 top-[76px] z-[4] flex gap-1.5 overflow-x-auto px-3 py-1">
+      {[{ id: 'tout', nom: 'Tout' }, { id: 'gratuit', nom: 'Gratuit' }, ...CATS.filter(c => c.id !== 'ephemere').map(c => ({ id: c.id as string, nom: c.court ?? c.nom }))].filter(c => c.id === 'tout' || c.id === filtre || LIEUX.some(l => dispo(l, jour) && (c.id === 'gratuit' ? gratuit(l, jour) : l.cat === c.id))).map(c => { const I = ICONES[c.id], a = filtre === c.id; return <button key={c.id} aria-pressed={a} onClick={() => { setFiltre(c.id); setActif(null); }} className="flex h-11 shrink-0 items-center gap-1.5 rounded-full border-2 border-[#2a0a10] px-3 text-[15px] font-bold" style={{ background: a ? '#2a0a10' : '#fff', color: a ? '#fff' : '#2a0a10' }}><I size={17} aria-hidden />{c.nom}</button>; })}
+    </div>
+    {secours && <p className="absolute left-3 top-[130px] z-[4] m-0 rounded-lg bg-[#2a0a10]/80 px-2 py-1 text-[13px] text-white">Carte simplifiée</p>}
+    <div className="absolute inset-x-3 bottom-3 z-[5]">
+      <AnimatePresence mode="popLayout">{lieu && <motion.article key={lieu.id} initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 24, opacity: 0, transition: sortie }} transition={pose} className="relative mb-3 rounded-[20px] bg-white p-4">
+        {b && <span className="mb-1.5 inline-block rounded-md bg-[#ffd21f] px-2 py-0.5 text-[15px] font-bold">{b}</span>}
+        <h2 className="titre m-0 pr-10 text-[21px]">{nomDu(lieu, jour)}</h2>
+        <p className="m-0 mt-1.5">{nomDu(lieu, jour) !== lieu.nom ? `${lieu.nom}, ` : ''}{lieu.ou}</p>
+        <p className="m-0 font-semibold">{quand(lieu, jour)}</p><p className="m-0">{prixDu(lieu, jour)}</p>
+        <div className="mt-3 flex gap-2">
+          <button className="btn flex-1 bg-[#c4122f] text-white" onClick={() => dedans ? setOuvert('soiree') : setIds([...ids, lieu.id])}>{dedans ? 'Ma soirée' : 'Ajouter'}</button>
+          {lien && <a href={lien} target="_blank" rel="noopener" className="btn grid flex-1 place-items-center bg-[#ffd21f] text-[#2a0a10] no-underline">{lieu.billets ? 'Réserver' : 'Infos'}</a>}
+          <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(lieu.seances || lieu.cat === 'theatre' ? lieu.adresse : `${lieu.nom}, ${lieu.adresse}`)}`} target="_blank" rel="noopener" className="btn grid flex-1 place-items-center border-2 border-[#2a0a10] text-[#2a0a10] no-underline">Y aller</a>
+        </div>
+        <button aria-label="Fermer la fiche" onClick={() => setActif(null)} className="absolute right-1.5 top-1.5 grid h-11 w-11 place-items-center"><X size={20} /></button>
+      </motion.article>}</AnimatePresence>
+      <div className="flex items-center justify-between">
+        <button onClick={() => setOuvert('soiree')} aria-label={`Ma soirée, ${ids.length} étape${ids.length > 1 ? 's' : ''}`} className="flex h-14 items-center gap-2 rounded-full bg-[#ffd21f] px-5 font-bold"><Route key={ids.length} size={22} animate={ids.length > 0} />Ma soirée{ids.length > 0 && <NumberFlow value={ids.length} />}</button>
+        <Tete appeler={() => { setActif(null); setOuvert('compagnon'); }} signe={idees(jour, auj).some(l => badge(l, auj) && l.a! <= plus(auj, 2))} />
+      </div>
+    </div>
+    <AnimatePresence>{ouvert === 'volet' && <Volet key="v" auj={auj} jour={jour} fermer={() => setOuvert(null)} aller={aller} question={() => setOuvert('question')} />}</AnimatePresence>
+    <AnimatePresence>{ouvert === 'compagnon' && <Compagnon key="c" jour={jour} auj={auj} fermer={() => setOuvert(null)} montrer={l => aller(l, prochain(l, jour) ?? jour)} />}</AnimatePresence>
+    <AnimatePresence>
+      {(ouvert === 'soiree' || ouvert === 'billet' || ouvert === 'question' || ouvert === 'liste') && <motion.div key="f" aria-hidden onClick={() => setOuvert(null)} className="absolute inset-0 z-10 bg-[#2a0a10]/60" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: sortie }} />}
+      {(ouvert === 'soiree' || ouvert === 'billet' || ouvert === 'question' || ouvert === 'liste') && <Feuille key={ouvert} titre={{ soiree: 'Ma soirée', billet: 'Ton programme', question: 'La question du jour', liste: `${liste.length} sorties ici` }[ouvert]} fermer={() => setOuvert(null)}>
+        {ouvert === 'soiree' ? <Soiree ls={choisis} jour={jour} debut={debut} setDebut={setDebut} ranger={l => setIds(l.map(x => x.id))} valider={() => setOuvert('billet')} /> : ouvert === 'billet' ? <Billet ls={choisis} jour={jour} debut={debut} /> : ouvert === 'liste' ? <Liste ls={liste.map(i => LIEUX.find(l => l.id === i)!)} jour={jour} aller={l => aller(l)} /> : <Question />}
+      </Feuille>}
+    </AnimatePresence>
+  </main>;
+}
+createRoot(document.getElementById('root')!).render(<MotionConfig reducedMotion="user"><App /></MotionConfig>);

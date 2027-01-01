@@ -1,0 +1,17 @@
+@import "tailwindcss";
+@theme { --animate-ripple: ripple var(--duration, 2s) ease calc(var(--i, 0) * .2s) infinite; --color-foreground: #c4122f;
+  @keyframes ripple { 0%,100% { transform: translate(-50%,-50%) scale(1) } 50% { transform: translate(-50%,-50%) scale(.82) } } }
+:root { --rouge: #c4122f; --jaune: #ffd21f; --brun: #2a0a10; --foreground: #c4122f; color-scheme: light; --aui-font: "Work Sans", sans-serif; }
+html, body, #root { height: 100%; margin: 0; }
+body { background: var(--brun); color: var(--brun); font: 16px/1.4 "Work Sans", sans-serif; overscroll-behavior: none; }
+.titre { font-family: "Bowlby One", sans-serif; font-weight: 400; line-height: 1.08; }
+@layer base { button, a, input { font: inherit; } button { cursor: pointer; } }
+:focus-visible { outline: 3px solid #1b6fd8; outline-offset: 2px; }
+.btn { min-height: 46px; border-radius: 14px; font-weight: 700; padding: 0 14px; white-space: nowrap; }
+number-flow-react { --number-flow-char-height: .9em; }
+.elastic-slider { width: 100% !important; }
+@media (prefers-reduced-motion: reduce) { .animate-ripple { animation: none !important } }
+.sans-barre { scrollbar-width: none; } .sans-barre::-webkit-scrollbar { display: none; }
+.maplibregl-map { font: inherit !important; }
+.maplibregl-ctrl-bottom-left { bottom: 84px !important; }
+.maplibregl-marker:has([aria-pressed="true"]) { z-index: 3 !important; }
