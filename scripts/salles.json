@@ -78,5 +78,15 @@
   "lat": 50.6275,
   "x": 520,
   "y": 690
+ },
+ {
+  "motif": "^om$|om concerts",
+  "fiche": "om",
+  "ou": "Seraing",
+  "adresse": "Quai Louva 1, 4100 Seraing",
+  "lng": 5.509,
+  "lat": 50.6145,
+  "x": 60,
+  "y": 1010
  }
 ]
