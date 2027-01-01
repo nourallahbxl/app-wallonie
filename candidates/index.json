@@ -55,8 +55,154 @@
    "f": "patinoire-5.jpg"
   }
  ],
- "lumieres": [],
- "cirque": [],
+ "lumieres": [
+  {
+   "titre": "File:Tchantches.jpg",
+   "auteur": "",
+   "licence": "CC BY-SA 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Tchantches.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/86/Tchantches.jpg/330px-Tchantches.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lumieres-0.jpg"
+  },
+  {
+   "titre": "File:Tchantches2.jpg",
+   "auteur": "",
+   "licence": "CC BY-SA 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Tchantches2.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Tchantches2.jpg/330px-Tchantches2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lumieres-1.jpg"
+  },
+  {
+   "titre": "File:Tchantches3.jpg",
+   "auteur": "",
+   "licence": "CC BY-SA 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Tchantches3.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/Tchantches3.jpg/330px-Tchantches3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lumieres-2.jpg"
+  },
+  {
+   "titre": "File:Skating rink in Liège.jpg",
+   "auteur": "Jean-Etienne Minh-Duy Poirrier",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skating_rink_in_Li%C3%A8ge.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e4/Skating_rink_in_Li%C3%A8ge.jpg/330px-Skating_rink_in_Li%C3%A8ge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lumieres-3.jpg"
+  },
+  {
+   "titre": "File:Liegenoel.jpg",
+   "auteur": "chris friese",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Liegenoel.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Liegenoel.jpg/330px-Liegenoel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lumieres-4.jpg"
+  },
+  {
+   "titre": "File:Cité de Noël (Liège).jpg",
+   "auteur": "chris friese",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cit%C3%A9_de_No%C3%ABl_(Li%C3%A8ge).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Cit%C3%A9_de_No%C3%ABl_%28Li%C3%A8ge%29.jpg/330px-Cit%C3%A9_de_No%C3%ABl_%28Li%C3%A8ge%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lumieres-5.jpg"
+  },
+  {
+   "titre": "File:Village de noel.jpg",
+   "auteur": "chris friese",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Village_de_noel.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Village_de_noel.jpg/330px-Village_de_noel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lumieres-6.jpg"
+  },
+  {
+   "titre": "File:Christmas market in Liège 2019.jpg",
+   "auteur": "Sally V",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_market_in_Li%C3%A8ge_2019.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Christmas_market_in_Li%C3%A8ge_2019.jpg/330px-Christmas_market_in_Li%C3%A8ge_2019.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lumieres-7.jpg"
+  }
+ ],
+ "cirque": [
+  {
+   "titre": "File:Baltijos cirkas (Lithuania) - 2006 05.JPG",
+   "auteur": "Cajeton",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Baltijos_cirkas_(Lithuania)_-_2006_05.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Baltijos_cirkas_%28Lithuania%29_-_2006_05.JPG/330px-Baltijos_cirkas_%28Lithuania%29_-_2006_05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "cirque-0.jpg"
+  },
+  {
+   "titre": "File:Aérienne2.jpg",
+   "auteur": "Chaib14",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:A%C3%A9rienne2.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/A%C3%A9rienne2.jpg/330px-A%C3%A9rienne2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "cirque-1.jpg"
+  },
+  {
+   "titre": "File:Bestival 2010 Big Top Arena.jpg",
+   "auteur": "Split the Kipper",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bestival_2010_Big_Top_Arena.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Bestival_2010_Big_Top_Arena.jpg/330px-Bestival_2010_Big_Top_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "cirque-2.jpg"
+  },
+  {
+   "titre": "File:Bestival 2011 Big Top Arena.jpg",
+   "auteur": "XoxoHell",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bestival_2011_Big_Top_Arena.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cb/Bestival_2011_Big_Top_Arena.jpg/330px-Bestival_2011_Big_Top_Arena.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "cirque-3.jpg"
+  },
+  {
+   "titre": "File:20120804 barvaux01.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20120804_barvaux01.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f6/20120804_barvaux01.JPG/330px-20120804_barvaux01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "cirque-4.jpg"
+  },
+  {
+   "titre": "File:2019 Tent.jpg",
+   "auteur": "Joel Cervantes Ramirez",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2019_Tent.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/77/2019_Tent.jpg/330px-2019_Tent.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "cirque-5.jpg"
+  },
+  {
+   "titre": "File:Allons au cirque ! (15738469600).jpg",
+   "auteur": "Nicolas Buffler from Guilherand Granges, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Allons_au_cirque_!_(15738469600).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Allons_au_cirque_%21_%2815738469600%29.jpg/330px-Allons_au_cirque_%21_%2815738469600%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "cirque-6.jpg"
+  },
+  {
+   "titre": "File:BigTop Alegría Brussels October2006.jpg",
+   "auteur": "Hyperdrive",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BigTop_Alegr%C3%ADa_Brussels_October2006.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/BigTop_Alegr%C3%ADa_Brussels_October2006.jpg/330px-BigTop_Alegr%C3%ADa_Brussels_October2006.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "cirque-7.jpg"
+  }
+ ],
  "theatreliege": [
   {
    "titre": "File:L'Émulation (Théâtre de la Place), Liège.jpg",
@@ -113,11 +259,376 @@
    "f": "theatreliege-5.jpg"
   }
  ],
- "etuve": [],
- "forum": [],
- "reflektor": [],
- "boverie": [],
- "bueren": [],
+ "etuve": [
+  {
+   "titre": "File:Augsburg Parktheater Goeggingen Vorhang.jpg",
+   "auteur": "Photo: Andreas Praefcke",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Augsburg_Parktheater_Goeggingen_Vorhang.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Augsburg_Parktheater_Goeggingen_Vorhang.jpg/330px-Augsburg_Parktheater_Goeggingen_Vorhang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "etuve-0.jpg"
+  },
+  {
+   "titre": "File:Berlinale film discussion.jpg",
+   "auteur": "Diane Murray",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Berlinale_film_discussion.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/Berlinale_film_discussion.jpg/330px-Berlinale_film_discussion.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "etuve-1.jpg"
+  },
+  {
+   "titre": "File:Bamberg Theater Vorhang.jpg",
+   "auteur": "Photo: Andreas Praefcke",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bamberg_Theater_Vorhang.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/16/Bamberg_Theater_Vorhang.jpg/330px-Bamberg_Theater_Vorhang.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "etuve-2.jpg"
+  },
+  {
+   "titre": "File:Byxor (scen).jpg",
+   "auteur": "Stuart Spivack",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Byxor_(scen).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Byxor_%28scen%29.jpg/330px-Byxor_%28scen%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "etuve-3.jpg"
+  },
+  {
+   "titre": "File:Biblioteca Popular del Paraná - Interior 07.jpg",
+   "auteur": "Mauriciocaminos",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Biblioteca_Popular_del_Paran%C3%A1_-_Interior_07.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/45/Biblioteca_Popular_del_Paran%C3%A1_-_Interior_07.jpg/330px-Biblioteca_Popular_del_Paran%C3%A1_-_Interior_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "etuve-4.jpg"
+  },
+  {
+   "titre": "File:Brooklyn Strand Theatre proscenium and curtain.jpg",
+   "auteur": "Thomas W. Lamb, Architect. Unknown authorUnknown author photographer.",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Brooklyn_Strand_Theatre_proscenium_and_curtain.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/Brooklyn_Strand_Theatre_proscenium_and_curtain.jpg/330px-Brooklyn_Strand_Theatre_proscenium_and_curtain.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "etuve-5.jpg"
+  },
+  {
+   "titre": "File:Abeceda ballet triadico Mabi Revuelta.jpg",
+   "auteur": "Ainaraipina",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Abeceda_ballet_triadico_Mabi_Revuelta.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Abeceda_ballet_triadico_Mabi_Revuelta.jpg/330px-Abeceda_ballet_triadico_Mabi_Revuelta.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "etuve-6.jpg"
+  },
+  {
+   "titre": "File:Brennan Gilmore Wild Common Ting Pavilion downtown Charlottesville VA June 2021 01.jpg",
+   "auteur": "Artaxerxes",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brennan_Gilmore_Wild_Common_Ting_Pavilion_downtown_Charlottesville_VA_June_2021_01.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Brennan_Gilmore_Wild_Common_Ting_Pavilion_downtown_Charlottesville_VA_June_2021_01.jpg/330px-Brennan_Gilmore_Wild_Common_Ting_Pavilion_downtown_Charlottesville_VA_June_2021_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "etuve-7.jpg"
+  }
+ ],
+ "forum": [
+  {
+   "titre": "File:Le Forum en 2012.JPG",
+   "auteur": "CrucialFriend",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Forum_en_2012.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Le_Forum_en_2012.JPG/330px-Le_Forum_en_2012.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "forum-0.jpg"
+  },
+  {
+   "titre": "File:Liège-Cinéma le Forum (extension).jpg",
+   "auteur": "Romaine",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge-Cin%C3%A9ma_le_Forum_(extension).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28extension%29.jpg/330px-Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28extension%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "forum-1.jpg"
+  },
+  {
+   "titre": "File:Liège-Cinéma le Forum (rue d'Amay) (3).jpg",
+   "auteur": "Romaine",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge-Cin%C3%A9ma_le_Forum_(rue_d%27Amay)_(3).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4b/Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28rue_d%27Amay%29_%283%29.jpg/330px-Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28rue_d%27Amay%29_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "forum-2.jpg"
+  },
+  {
+   "titre": "File:Liège-Cinéma le Forum (rue d'Amay) (1).jpg",
+   "auteur": "Romaine",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge-Cin%C3%A9ma_le_Forum_(rue_d%27Amay)_(1).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28rue_d%27Amay%29_%281%29.jpg/330px-Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28rue_d%27Amay%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "forum-3.jpg"
+  },
+  {
+   "titre": "File:Liège-Cinéma le Forum (rue d'Amay) (2).jpg",
+   "auteur": "Romaine",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge-Cin%C3%A9ma_le_Forum_(rue_d%27Amay)_(2).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28rue_d%27Amay%29_%282%29.jpg/330px-Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28rue_d%27Amay%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "forum-4.jpg"
+  },
+  {
+   "titre": "File:Liège-Cinéma le Forum (rue du Mouton Blanc) (2).jpg",
+   "auteur": "Romaine",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge-Cin%C3%A9ma_le_Forum_(rue_du_Mouton_Blanc)_(2).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28rue_du_Mouton_Blanc%29_%282%29.jpg/330px-Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28rue_du_Mouton_Blanc%29_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "forum-5.jpg"
+  },
+  {
+   "titre": "File:Liège-Cinéma le Forum (rue du Mouton Blanc) (1).jpg",
+   "auteur": "Romaine",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge-Cin%C3%A9ma_le_Forum_(rue_du_Mouton_Blanc)_(1).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28rue_du_Mouton_Blanc%29_%281%29.jpg/330px-Li%C3%A8ge-Cin%C3%A9ma_le_Forum_%28rue_du_Mouton_Blanc%29_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "forum-6.jpg"
+  },
+  {
+   "titre": "File:Wanderer Stromlinie Spezial, Nachbau (museum mobile 2013-09-03).JPG",
+   "auteur": "Lothar Spurzem",
+   "licence": "CC BY-SA 2.0 de",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Wanderer_Stromlinie_Spezial,_Nachbau_(museum_mobile_2013-09-03).JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Wanderer_Stromlinie_Spezial%2C_Nachbau_%28museum_mobile_2013-09-03%29.JPG/330px-Wanderer_Stromlinie_Spezial%2C_Nachbau_%28museum_mobile_2013-09-03%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "forum-7.jpg"
+  }
+ ],
+ "reflektor": [
+  {
+   "titre": "File:20101111 liege138 xavneujean.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20101111_liege138_xavneujean.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/20101111_liege138_xavneujean.JPG/330px-20101111_liege138_xavneujean.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "reflektor-0.jpg"
+  },
+  {
+   "titre": "File:20101111 liege144 stjean.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20101111_liege144_stjean.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/20101111_liege144_stjean.JPG/330px-20101111_liege144_stjean.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "reflektor-1.jpg"
+  },
+  {
+   "titre": "File:1978-82 Citroën Acadiane.jpg",
+   "auteur": "FaceMePLS from The Hague, The Netherlands",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:1978-82_Citro%C3%ABn_Acadiane.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/1978-82_Citro%C3%ABn_Acadiane.jpg/330px-1978-82_Citro%C3%ABn_Acadiane.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "reflektor-2.jpg"
+  },
+  {
+   "titre": "File:20150215 liege10.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150215_liege10.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/20150215_liege10.JPG/330px-20150215_liege10.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "reflektor-3.jpg"
+  },
+  {
+   "titre": "File:20150215 liege03.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150215_liege03.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4a/20150215_liege03.JPG/330px-20150215_liege03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "reflektor-4.jpg"
+  },
+  {
+   "titre": "File:20150215 liege05.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150215_liege05.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/20150215_liege05.JPG/330px-20150215_liege05.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "reflektor-5.jpg"
+  },
+  {
+   "titre": "File:20150215 liege09.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150215_liege09.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/20150215_liege09.JPG/330px-20150215_liege09.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "reflektor-6.jpg"
+  },
+  {
+   "titre": "File:20150215 liege01.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150215_liege01.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/20150215_liege01.JPG/330px-20150215_liege01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "reflektor-7.jpg"
+  }
+ ],
+ "boverie": [
+  {
+   "titre": "File:20170530 liege11.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20170530_liege11.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cd/20170530_liege11.jpg/330px-20170530_liege11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "boverie-0.jpg"
+  },
+  {
+   "titre": "File:20181120 05 liege.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20181120_05_liege.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/20181120_05_liege.jpg/330px-20181120_05_liege.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "boverie-1.jpg"
+  },
+  {
+   "titre": "File:La Boverie Liège.jpg",
+   "auteur": "FrDr",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Boverie_Li%C3%A8ge.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9e/La_Boverie_Li%C3%A8ge.jpg/330px-La_Boverie_Li%C3%A8ge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "boverie-2.jpg"
+  },
+  {
+   "titre": "File:Exterior view of La Boverie 02.jpg",
+   "auteur": "John Samuel",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_La_Boverie_02.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a2/Exterior_view_of_La_Boverie_02.jpg/330px-Exterior_view_of_La_Boverie_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "boverie-3.jpg"
+  },
+  {
+   "titre": "File:Exterior view of La Boverie 04.jpg",
+   "auteur": "John Samuel",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_La_Boverie_04.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ec/Exterior_view_of_La_Boverie_04.jpg/330px-Exterior_view_of_La_Boverie_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "boverie-4.jpg"
+  },
+  {
+   "titre": "File:Exterior view of La Boverie 06.jpg",
+   "auteur": "John Samuel",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_La_Boverie_06.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/Exterior_view_of_La_Boverie_06.jpg/330px-Exterior_view_of_La_Boverie_06.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "boverie-5.jpg"
+  },
+  {
+   "titre": "File:Exterior view of La Boverie 07.jpg",
+   "auteur": "John Samuel",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_La_Boverie_07.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Exterior_view_of_La_Boverie_07.jpg/330px-Exterior_view_of_La_Boverie_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "boverie-6.jpg"
+  },
+  {
+   "titre": "File:20100713 liege28.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20100713_liege28.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/20100713_liege28.JPG/330px-20100713_liege28.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "boverie-7.jpg"
+  }
+ ],
+ "bueren": [
+  {
+   "titre": "File:Liege ambiance 4 Luc Viatour.jpg",
+   "auteur": "Luc Viatour",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Liege_ambiance_4_Luc_Viatour.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4e/Liege_ambiance_4_Luc_Viatour.jpg/330px-Liege_ambiance_4_Luc_Viatour.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "bueren-0.jpg"
+  },
+  {
+   "titre": "File:Escalier de Bueren.jpg",
+   "auteur": "Jean-Etienne Minh-Duy Poirrier",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Escalier_de_Bueren.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/63/Escalier_de_Bueren.jpg/330px-Escalier_de_Bueren.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "bueren-1.jpg"
+  },
+  {
+   "titre": "File:BE - Liège - Montagne de Bueren - 1.JPG",
+   "auteur": "MonsieurRoi",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:BE_-_Li%C3%A8ge_-_Montagne_de_Bueren_-_1.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/BE_-_Li%C3%A8ge_-_Montagne_de_Bueren_-_1.JPG/330px-BE_-_Li%C3%A8ge_-_Montagne_de_Bueren_-_1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "bueren-2.jpg"
+  },
+  {
+   "titre": "File:Féronstrée et Hors-Château, 4000 Liège, Belgium - panoramio (1).jpg",
+   "auteur": "Ben Bender",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:F%C3%A9ronstr%C3%A9e_et_Hors-Ch%C3%A2teau,_4000_Li%C3%A8ge,_Belgium_-_panoramio_(1).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/F%C3%A9ronstr%C3%A9e_et_Hors-Ch%C3%A2teau%2C_4000_Li%C3%A8ge%2C_Belgium_-_panoramio_%281%29.jpg/330px-F%C3%A9ronstr%C3%A9e_et_Hors-Ch%C3%A2teau%2C_4000_Li%C3%A8ge%2C_Belgium_-_panoramio_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "bueren-3.jpg"
+  },
+  {
+   "titre": "File:Liège, uitzicht vanaf Montagne de Bueren foto11 2017-03-26 19.41.jpg",
+   "auteur": "Michielverbeek",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge,_uitzicht_vanaf_Montagne_de_Bueren_foto11_2017-03-26_19.41.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Li%C3%A8ge%2C_uitzicht_vanaf_Montagne_de_Bueren_foto11_2017-03-26_19.41.jpg/330px-Li%C3%A8ge%2C_uitzicht_vanaf_Montagne_de_Bueren_foto11_2017-03-26_19.41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "bueren-4.jpg"
+  },
+  {
+   "titre": "File:Liège - Montagne de Bueren (49345906756).jpg",
+   "auteur": "Fred Romero from Paris, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_-_Montagne_de_Bueren_(49345906756).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f7/Li%C3%A8ge_-_Montagne_de_Bueren_%2849345906756%29.jpg/330px-Li%C3%A8ge_-_Montagne_de_Bueren_%2849345906756%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "bueren-5.jpg"
+  },
+  {
+   "titre": "File:2008-02-24 Liège 34.jpg",
+   "auteur": "Szilas",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2008-02-24_Li%C3%A8ge_34.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/2008-02-24_Li%C3%A8ge_34.jpg/330px-2008-02-24_Li%C3%A8ge_34.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "bueren-6.jpg"
+  },
+  {
+   "titre": "File:Liège BW 2019-08-17 15-15-41.jpg",
+   "auteur": "Berthold Werner",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_BW_2019-08-17_15-15-41.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Li%C3%A8ge_BW_2019-08-17_15-15-41.jpg/330px-Li%C3%A8ge_BW_2019-08-17_15-15-41.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "bueren-7.jpg"
+  }
+ ],
  "boulets": [
   {
    "titre": "File:Boulets à la liégeoise 1.jpg",
@@ -212,7 +723,62 @@
    "f": "cine-5.jpg"
   }
  ],
- "puzzle": [],
+ "puzzle": [
+  {
+   "titre": "File:10 Wikimedia Poznan food.jpg",
+   "auteur": "MOs810",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:10_Wikimedia_Poznan_food.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/10_Wikimedia_Poznan_food.jpg/330px-10_Wikimedia_Poznan_food.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "puzzle-0.jpg"
+  },
+  {
+   "titre": "File:20171106Puzzle1.jpg",
+   "auteur": "AnRo0002",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:20171106Puzzle1.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/20171106Puzzle1.jpg/330px-20171106Puzzle1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "puzzle-1.jpg"
+  },
+  {
+   "titre": "File:2021.07.04 500pcs 璀璨敦煌系列：榆林窟第3窟-文殊菩薩赴會圖 Yulin Grottoes Cave 003 Main chamber West Wall - Gentle Glory (2) (51289101381).jpg",
+   "auteur": "Grace Hwu from Taiwan",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2021.07.04_500pcs_%E7%92%80%E7%92%A8%E6%95%A6%E7%85%8C%E7%B3%BB%E5%88%97%EF%BC%9A%E6%A6%86%E6%9E%97%E7%AA%9F%E7%AC%AC3%E7%AA%9F-%E6%96%87%E6%AE%8A%E8%8F%A9%E8%96%A9%E8%B5%B4%E6%9C%83%E5%9C%96_Yulin_Grottoes_Cave_003_Main_chamber_West_Wall_-_Gentle_Glory_(2)_(51289101381).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2021.07.04_500pcs_%E7%92%80%E7%92%A8%E6%95%A6%E7%85%8C%E7%B3%BB%E5%88%97%EF%BC%9A%E6%A6%86%E6%9E%97%E7%AA%9F%E7%AC%AC3%E7%AA%9F-%E6%96%87%E6%AE%8A%E8%8F%A9%E8%96%A9%E8%B5%B4%E6%9C%83%E5%9C%96_Yulin_Grottoes_Cave_003_Main_chamber_West_Wall_-_Gentle_Glory_%282%29_%2851289101381%29.jpg/330px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "puzzle-2.jpg"
+  },
+  {
+   "titre": "File:2021.07.05 500pcs 璀璨敦煌系列：第61窟-維摩詰經變 Mogao Grottoes Cave 061 Main Chamber East Wall(Left) (2) (51293660165).jpg",
+   "auteur": "Grace Hwu from Taiwan",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2021.07.05_500pcs_%E7%92%80%E7%92%A8%E6%95%A6%E7%85%8C%E7%B3%BB%E5%88%97%EF%BC%9A%E7%AC%AC61%E7%AA%9F-%E7%B6%AD%E6%91%A9%E8%A9%B0%E7%B6%93%E8%AE%8A_Mogao_Grottoes_Cave_061_Main_Chamber_East_Wall(Left)_(2)_(51293660165).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/15/2021.07.05_500pcs_%E7%92%80%E7%92%A8%E6%95%A6%E7%85%8C%E7%B3%BB%E5%88%97%EF%BC%9A%E7%AC%AC61%E7%AA%9F-%E7%B6%AD%E6%91%A9%E8%A9%B0%E7%B6%93%E8%AE%8A_Mogao_Grottoes_Cave_061_Main_Chamber_East_Wall%28Left%29_%282%29_%2851293660165%29.jpg/330px-2021.07.05_500pcs_%E7%92%80%E7%92%A8%E6%95%A6%E7%85%8C%E7%B3%BB%E5%88%97%EF%BC%9A%E7%AC%AC61%E7%AA%9F-%E7%B6%AD%E6%91%A9%E8%A9%B0%E7%B6%93%E8%AE%8A_Mogao_Grottoes_Cave_061_Main_Chamber_East_Wall%28Left%29_%282%29_%2851293660165%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "puzzle-3.jpg"
+  },
+  {
+   "titre": "File:2021.07.01-07.02 500pcs 璀璨敦煌系列：第217窟-淨士樓閣 Mogao Grottoes Cave 217 (1) (51283243227).jpg",
+   "auteur": "Grace Hwu from Taiwan",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2021.07.01-07.02_500pcs_%E7%92%80%E7%92%A8%E6%95%A6%E7%85%8C%E7%B3%BB%E5%88%97%EF%BC%9A%E7%AC%AC217%E7%AA%9F-%E6%B7%A8%E5%A3%AB%E6%A8%93%E9%96%A3_Mogao_Grottoes_Cave_217_(1)_(51283243227).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2021.07.01-07.02_500pcs_%E7%92%80%E7%92%A8%E6%95%A6%E7%85%8C%E7%B3%BB%E5%88%97%EF%BC%9A%E7%AC%AC217%E7%AA%9F-%E6%B7%A8%E5%A3%AB%E6%A8%93%E9%96%A3_Mogao_Grottoes_Cave_217_%281%29_%2851283243227%29.jpg/330px-2021.07.01-07.02_500pcs_%E7%92%80%E7%92%A8%E6%95%A6%E7%85%8C%E7%B3%BB%E5%88%97%EF%BC%9A%E7%AC%AC217%E7%AA%9F-%E6%B7%A8%E5%A3%AB%E6%A8%93%E9%96%A3_Mogao_Grottoes_Cave_217_%281%29_%2851283243227%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "puzzle-4.jpg"
+  },
+  {
+   "titre": "File:2021.07.13 300pcs 璀璨敦煌系列：第31窟-法華經之序品 (3) (51308882018).jpg",
+   "auteur": "Grace Hwu from Taiwan",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2021.07.13_300pcs_%E7%92%80%E7%92%A8%E6%95%A6%E7%85%8C%E7%B3%BB%E5%88%97%EF%BC%9A%E7%AC%AC31%E7%AA%9F-%E6%B3%95%E8%8F%AF%E7%B6%93%E4%B9%8B%E5%BA%8F%E5%93%81_(3)_(51308882018).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/2021.07.13_300pcs_%E7%92%80%E7%92%A8%E6%95%A6%E7%85%8C%E7%B3%BB%E5%88%97%EF%BC%9A%E7%AC%AC31%E7%AA%9F-%E6%B3%95%E8%8F%AF%E7%B6%93%E4%B9%8B%E5%BA%8F%E5%93%81_%283%29_%2851308882018%29.jpg/330px-2021.07.13_300pcs_%E7%92%80%E7%92%A8%E6%95%A6%E7%85%8C%E7%B3%BB%E5%88%97%EF%BC%9A%E7%AC%AC31%E7%AA%9F-%E6%B3%95%E8%8F%AF%E7%B6%93%E4%B9%8B%E5%BA%8F%E5%93%81_%283%29_%2851308882018%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "puzzle-5.jpg"
+  }
+ ],
  "tchantches": [
   {
    "titre": "File:Liège Outremeuse taverne Tchantches-Nanesse 6.jpg",
@@ -325,8 +891,154 @@
    "f": "nanesse-5.jpg"
   }
  ],
- "guillemins": [],
- "thai": [],
+ "guillemins": [
+  {
+   "titre": "File:20140805 liege03.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20140805_liege03.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/20140805_liege03.JPG/330px-20140805_liege03.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "guillemins-0.jpg"
+  },
+  {
+   "titre": "File:20140805 liege04.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20140805_liege04.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/20140805_liege04.JPG/330px-20140805_liege04.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "guillemins-1.jpg"
+  },
+  {
+   "titre": "File:20140805 liege07.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20140805_liege07.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/20140805_liege07.JPG/330px-20140805_liege07.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "guillemins-2.jpg"
+  },
+  {
+   "titre": "File:Bahnhof Liège Guillemins (160858743).jpeg",
+   "auteur": "Maex Kr",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bahnhof_Li%C3%A8ge_Guillemins_(160858743).jpeg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Bahnhof_Li%C3%A8ge_Guillemins_%28160858743%29.jpeg/330px-Bahnhof_Li%C3%A8ge_Guillemins_%28160858743%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "guillemins-3.jpg"
+  },
+  {
+   "titre": "File:15.02.2020.Liège-Guillemins train station 02.jpg",
+   "auteur": "Nenea hartia",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:15.02.2020.Li%C3%A8ge-Guillemins_train_station_02.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/15.02.2020.Li%C3%A8ge-Guillemins_train_station_02.jpg/330px-15.02.2020.Li%C3%A8ge-Guillemins_train_station_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "guillemins-4.jpg"
+  },
+  {
+   "titre": "File:2016 Liège-Guillemins.jpg",
+   "auteur": "Ladislaus Hoffner",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2016_Li%C3%A8ge-Guillemins.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/2016_Li%C3%A8ge-Guillemins.jpg/330px-2016_Li%C3%A8ge-Guillemins.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "guillemins-5.jpg"
+  },
+  {
+   "titre": "File:Comme des piliers d'estacade et le reflet (5606127892).jpg",
+   "auteur": "Stephane Mignon from Bruxelles, Belgique (Europe)",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Comme_des_piliers_d%27estacade_et_le_reflet_(5606127892).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Comme_des_piliers_d%27estacade_et_le_reflet_%285606127892%29.jpg/330px-Comme_des_piliers_d%27estacade_et_le_reflet_%285606127892%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "guillemins-6.jpg"
+  },
+  {
+   "titre": "File:500px photo (216581123).jpeg",
+   "auteur": "Magdalena Roeseler",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:500px_photo_(216581123).jpeg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3a/500px_photo_%28216581123%29.jpeg/330px-500px_photo_%28216581123%29.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "guillemins-7.jpg"
+  }
+ ],
+ "thai": [
+  {
+   "titre": "File:Ban Phat Thai - 2017-05-12 (010).jpg",
+   "auteur": "Iudexvivorum",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Ban_Phat_Thai_-_2017-05-12_(010).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Ban_Phat_Thai_-_2017-05-12_%28010%29.jpg/330px-Ban_Phat_Thai_-_2017-05-12_%28010%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "thai-0.jpg"
+  },
+  {
+   "titre": "File:Bangkok General Post Office - 2017-05-05 (035).jpg",
+   "auteur": "Iudexvivorum",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Bangkok_General_Post_Office_-_2017-05-05_(035).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/31/Bangkok_General_Post_Office_-_2017-05-05_%28035%29.jpg/330px-Bangkok_General_Post_Office_-_2017-05-05_%28035%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "thai-1.jpg"
+  },
+  {
+   "titre": "File:Crispy pork phat thai - Chiang Rai - 2017-07-01 (002).jpg",
+   "auteur": "Iudexvivorum",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Crispy_pork_phat_thai_-_Chiang_Rai_-_2017-07-01_(002).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/Crispy_pork_phat_thai_-_Chiang_Rai_-_2017-07-01_%28002%29.jpg/330px-Crispy_pork_phat_thai_-_Chiang_Rai_-_2017-07-01_%28002%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "thai-2.jpg"
+  },
+  {
+   "titre": "File:Crispy pork phat thai in omelette ball - Chiang Rai - 2017-07-03 (001).jpg",
+   "auteur": "Iudexvivorum",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Crispy_pork_phat_thai_in_omelette_ball_-_Chiang_Rai_-_2017-07-03_(001).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Crispy_pork_phat_thai_in_omelette_ball_-_Chiang_Rai_-_2017-07-03_%28001%29.jpg/330px-Crispy_pork_phat_thai_in_omelette_ball_-_Chiang_Rai_-_2017-07-03_%28001%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "thai-3.jpg"
+  },
+  {
+   "titre": "File:2021-01-31 19-05-03 ILCE-7C DSC02421 DxO (50996420296).jpg",
+   "auteur": "Miguel Discart from Bruxelles, Belgique",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2021-01-31_19-05-03_ILCE-7C_DSC02421_DxO_(50996420296).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/2021-01-31_19-05-03_ILCE-7C_DSC02421_DxO_%2850996420296%29.jpg/330px-2021-01-31_19-05-03_ILCE-7C_DSC02421_DxO_%2850996420296%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "thai-4.jpg"
+  },
+  {
+   "titre": "File:Ang Thong - Chaiyo (2024) - \"ancient\" pad thai ผัดไทยโบราณ.jpg",
+   "auteur": "Chainwit.",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ang_Thong_-_Chaiyo_(2024)_-_%22ancient%22_pad_thai_%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%82%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%93.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/Ang_Thong_-_Chaiyo_%282024%29_-_%22ancient%22_pad_thai_%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%82%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%93.jpg/330px-Ang_Thong_-_Chaiyo_%282024%29_-_%22ancient%22_pad_thai_%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A2%E0%B9%82%E0%B8%9A%E0%B8%A3%E0%B8%B2%E0%B8%93.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "thai-5.jpg"
+  },
+  {
+   "titre": "File:Ang Thong - Chaiyo (2024) - \"ancient\" award winning pad thai ผัดไทย 01.jpg",
+   "auteur": "Chainwit.",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ang_Thong_-_Chaiyo_(2024)_-_%22ancient%22_award_winning_pad_thai_%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A2_01.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Ang_Thong_-_Chaiyo_%282024%29_-_%22ancient%22_award_winning_pad_thai_%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A2_01.jpg/330px-Ang_Thong_-_Chaiyo_%282024%29_-_%22ancient%22_award_winning_pad_thai_%E0%B8%9C%E0%B8%B1%E0%B8%94%E0%B9%84%E0%B8%97%E0%B8%A2_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "thai-6.jpg"
+  },
+  {
+   "titre": "File:At London 2026 0422.jpg",
+   "auteur": "Photograph by Mike Peel (www.mikepeel.net).",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:At_London_2026_0422.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/At_London_2026_0422.jpg/330px-At_London_2026_0422.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "thai-7.jpg"
+  }
+ ],
  "brasserie": [
   {
    "titre": "File:Brasserie du Parc 3.jpg",
@@ -701,8 +1413,154 @@
    "f": "biere-5.jpg"
   }
  ],
- "danse": [],
- "karaoke": [],
+ "danse": [
+  {
+   "titre": "File:2013-09-28 Jena Balloon (10002541813).jpg",
+   "auteur": "Carsten Stiller",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2013-09-28_Jena_Balloon_(10002541813).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/2013-09-28_Jena_Balloon_%2810002541813%29.jpg/330px-2013-09-28_Jena_Balloon_%2810002541813%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "danse-0.jpg"
+  },
+  {
+   "titre": "File:\"Världen behöver just dig\" 01 & Clara Henry 01 @ Melodifestivalen 2017 - Jonatan Svensson Glad.jpg",
+   "auteur": "Jonatan Svensson Glad",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%22V%C3%A4rlden_beh%C3%B6ver_just_dig%22_01_%26_Clara_Henry_01_@_Melodifestivalen_2017_-_Jonatan_Svensson_Glad.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/%22V%C3%A4rlden_beh%C3%B6ver_just_dig%22_01_%26_Clara_Henry_01_%40_Melodifestivalen_2017_-_Jonatan_Svensson_Glad.jpg/330px-%22V%C3%A4rlden_beh%C3%B6ver_just_dig%22_01_%26_Clara_Henry_01_%40_Melodifestivalen_2017_-_Jonatan_Svensson_Glad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "danse-1.jpg"
+  },
+  {
+   "titre": "File:\"Världen behöver just dig\" 03 @ Melodifestivalen 2017 - Jonatan Svensson Glad.jpg",
+   "auteur": "Jonatan Svensson Glad",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%22V%C3%A4rlden_beh%C3%B6ver_just_dig%22_03_@_Melodifestivalen_2017_-_Jonatan_Svensson_Glad.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/%22V%C3%A4rlden_beh%C3%B6ver_just_dig%22_03_%40_Melodifestivalen_2017_-_Jonatan_Svensson_Glad.jpg/330px-%22V%C3%A4rlden_beh%C3%B6ver_just_dig%22_03_%40_Melodifestivalen_2017_-_Jonatan_Svensson_Glad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "danse-2.jpg"
+  },
+  {
+   "titre": "File:-365 mirrorBall Mar07 (25846816685).jpg",
+   "auteur": "terri_bateman",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:-365_mirrorBall_Mar07_(25846816685).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/-365_mirrorBall_Mar07_%2825846816685%29.jpg/330px--365_mirrorBall_Mar07_%2825846816685%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "danse-3.jpg"
+  },
+  {
+   "titre": "File:Stroud Subscription Rooms portico 02.jpg",
+   "auteur": "Acabashi",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Stroud_Subscription_Rooms_portico_02.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/Stroud_Subscription_Rooms_portico_02.jpg/330px-Stroud_Subscription_Rooms_portico_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "danse-4.jpg"
+  },
+  {
+   "titre": "File:2022 Signal festival 05.jpg",
+   "auteur": "Clemens Stockner",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2022_Signal_festival_05.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/2022_Signal_festival_05.jpg/330px-2022_Signal_festival_05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "danse-5.jpg"
+  },
+  {
+   "titre": "File:170 Festa Major de Gràcia 2024 (Barcelona), plaça del Poble Gitano, Disco Gràcia 24.jpg",
+   "auteur": "Enric",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:170_Festa_Major_de_Gr%C3%A0cia_2024_(Barcelona),_pla%C3%A7a_del_Poble_Gitano,_Disco_Gr%C3%A0cia_24.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/170_Festa_Major_de_Gr%C3%A0cia_2024_%28Barcelona%29%2C_pla%C3%A7a_del_Poble_Gitano%2C_Disco_Gr%C3%A0cia_24.jpg/330px-170_Festa_Major_de_Gr%C3%A0cia_2024_%28Barcelona%29%2C_pla%C3%A7a_del_Poble_Gitano%2C_Disco_Gr%C3%A0cia_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "danse-6.jpg"
+  },
+  {
+   "titre": "File:2025-09-14 Parkhotel 09.jpg",
+   "auteur": "Derbrauni",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-09-14_Parkhotel_09.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/59/2025-09-14_Parkhotel_09.jpg/330px-2025-09-14_Parkhotel_09.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "danse-7.jpg"
+  }
+ ],
+ "karaoke": [
+  {
+   "titre": "File:2007LeisureTaiwan DigitalEntertainment Karaoke.jpg",
+   "auteur": "Rico Shen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:2007LeisureTaiwan_DigitalEntertainment_Karaoke.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/2007LeisureTaiwan_DigitalEntertainment_Karaoke.jpg/330px-2007LeisureTaiwan_DigitalEntertainment_Karaoke.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "karaoke-0.jpg"
+  },
+  {
+   "titre": "File:2008 Taichung IT Month Day2 DCC SingGo Kala in white.jpg",
+   "auteur": "Rico Shen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2008_Taichung_IT_Month_Day2_DCC_SingGo_Kala_in_white.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/25/2008_Taichung_IT_Month_Day2_DCC_SingGo_Kala_in_white.jpg/330px-2008_Taichung_IT_Month_Day2_DCC_SingGo_Kala_in_white.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "karaoke-1.jpg"
+  },
+  {
+   "titre": "File:2008 Taichung IT Month Day2 DCC SingGo Kala special event.jpg",
+   "auteur": "Rico Shen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2008_Taichung_IT_Month_Day2_DCC_SingGo_Kala_special_event.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2008_Taichung_IT_Month_Day2_DCC_SingGo_Kala_special_event.jpg/330px-2008_Taichung_IT_Month_Day2_DCC_SingGo_Kala_special_event.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "karaoke-2.jpg"
+  },
+  {
+   "titre": "File:201312291849b (Hartmann Linge) Sukhothai Sila Abifeier.jpg",
+   "auteur": "Hartmann Linge",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:201312291849b_(Hartmann_Linge)_Sukhothai_Sila_Abifeier.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2e/201312291849b_%28Hartmann_Linge%29_Sukhothai_Sila_Abifeier.jpg/330px-201312291849b_%28Hartmann_Linge%29_Sukhothai_Sila_Abifeier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "karaoke-3.jpg"
+  },
+  {
+   "titre": "File:201312291850a (Hartmann Linge) Sukhothai Sila Abifeier.jpg",
+   "auteur": "Hartmann Linge",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:201312291850a_(Hartmann_Linge)_Sukhothai_Sila_Abifeier.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cc/201312291850a_%28Hartmann_Linge%29_Sukhothai_Sila_Abifeier.jpg/330px-201312291850a_%28Hartmann_Linge%29_Sukhothai_Sila_Abifeier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "karaoke-4.jpg"
+  },
+  {
+   "titre": "File:201312291917b (Hartmann Linge) Sukhothai Sila Abifeier.jpg",
+   "auteur": "Hartmann Linge",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:201312291917b_(Hartmann_Linge)_Sukhothai_Sila_Abifeier.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/201312291917b_%28Hartmann_Linge%29_Sukhothai_Sila_Abifeier.jpg/330px-201312291917b_%28Hartmann_Linge%29_Sukhothai_Sila_Abifeier.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "karaoke-5.jpg"
+  },
+  {
+   "titre": "File:2015 TMCS karaoke open play license tag.jpg",
+   "auteur": "Solomon203",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2015_TMCS_karaoke_open_play_license_tag.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/2015_TMCS_karaoke_open_play_license_tag.jpg/330px-2015_TMCS_karaoke_open_play_license_tag.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "karaoke-6.jpg"
+  },
+  {
+   "titre": "File:Ejemplo 1 de rider iluminación.jpg",
+   "auteur": "Alexvr23",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Ejemplo_1_de_rider_iluminaci%C3%B3n.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/de/Ejemplo_1_de_rider_iluminaci%C3%B3n.jpg/330px-Ejemplo_1_de_rider_iluminaci%C3%B3n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "karaoke-7.jpg"
+  }
+ ],
  "curtius": [
   {
    "titre": "File:Palais Curtius Liège 2017.jpg",
@@ -872,8 +1730,154 @@
   }
  ],
  "tresor": [],
- "trinkhall": [],
- "gretry": [],
+ "trinkhall": [
+  {
+   "titre": "File:20101111 liege191 avroy.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20101111_liege191_avroy.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/64/20101111_liege191_avroy.JPG/330px-20101111_liege191_avroy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "trinkhall-0.jpg"
+  },
+  {
+   "titre": "File:20101111 liege193 avroy.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20101111_liege193_avroy.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/20101111_liege193_avroy.JPG/330px-20101111_liege193_avroy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "trinkhall-1.jpg"
+  },
+  {
+   "titre": "File:20101111 liege199 avroy.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20101111_liege199_avroy.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/20101111_liege199_avroy.JPG/330px-20101111_liege199_avroy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "trinkhall-2.jpg"
+  },
+  {
+   "titre": "File:20101111 liege209 avroy.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20101111_liege209_avroy.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/20101111_liege209_avroy.JPG/330px-20101111_liege209_avroy.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "trinkhall-3.jpg"
+  },
+  {
+   "titre": "File:20120627 liege02.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20120627_liege02.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/20120627_liege02.JPG/330px-20120627_liege02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "trinkhall-4.jpg"
+  },
+  {
+   "titre": "File:Laocoon - Parc d'Avroy.jpg",
+   "auteur": "Sjaak Kempe",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Laocoon_-_Parc_d%27Avroy.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/be/Laocoon_-_Parc_d%27Avroy.jpg/330px-Laocoon_-_Parc_d%27Avroy.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "trinkhall-5.jpg"
+  },
+  {
+   "titre": "File:20161031 liege54.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20161031_liege54.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/20161031_liege54.jpg/330px-20161031_liege54.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "trinkhall-6.jpg"
+  },
+  {
+   "titre": "File:Parc d'Avroy 02.jpg",
+   "auteur": "CrucialFriend",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Parc_d%27Avroy_02.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Parc_d%27Avroy_02.jpg/330px-Parc_d%27Avroy_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "trinkhall-7.jpg"
+  }
+ ],
+ "gretry": [
+  {
+   "titre": "File:Gretry - Pedra Commemorativa.jpg",
+   "auteur": "Flamenc",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Gretry_-_Pedra_Commemorativa.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Gretry_-_Pedra_Commemorativa.jpg/330px-Gretry_-_Pedra_Commemorativa.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "gretry-0.jpg"
+  },
+  {
+   "titre": "File:Genf 53 Grand-Rue Simon Gretry.JPG",
+   "auteur": "Traumrune",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Genf_53_Grand-Rue_Simon_Gretry.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/Genf_53_Grand-Rue_Simon_Gretry.JPG/330px-Genf_53_Grand-Rue_Simon_Gretry.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "gretry-1.jpg"
+  },
+  {
+   "titre": "File:Antoinette Grétry (1774–1790).jpg",
+   "auteur": "Unknown authorUnknown author",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Antoinette_Gr%C3%A9try_(1774%E2%80%931790).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Antoinette_Gr%C3%A9try_%281774%E2%80%931790%29.jpg/330px-Antoinette_Gr%C3%A9try_%281774%E2%80%931790%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "gretry-2.jpg"
+  },
+  {
+   "titre": "File:Galerie métallique des grands hommes français (Great Men of France) Medal, 1818 (CH 18154445).jpg",
+   "auteur": "Unknown artistUnknown artist",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Galerie_m%C3%A9tallique_des_grands_hommes_fran%C3%A7ais_(Great_Men_of_France)_Medal,_1818_(CH_18154445).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/Galerie_m%C3%A9tallique_des_grands_hommes_fran%C3%A7ais_%28Great_Men_of_France%29_Medal%2C_1818_%28CH_18154445%29.jpg/330px-Galerie_m%C3%A9tallique_des_grands_hommes_fran%C3%A7ais_%28Great_Men_of_France%29_Medal%2C_1818_%28CH_18154445%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "gretry-3.jpg"
+  },
+  {
+   "titre": "File:Galerie métallique des grands hommes français (Great Men of France) Medal, 1818 (CH 18154445) randlos.jpg",
+   "auteur": "Paul Gayrard",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Galerie_m%C3%A9tallique_des_grands_hommes_fran%C3%A7ais_(Great_Men_of_France)_Medal,_1818_(CH_18154445)_randlos.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/eb/Galerie_m%C3%A9tallique_des_grands_hommes_fran%C3%A7ais_%28Great_Men_of_France%29_Medal%2C_1818_%28CH_18154445%29_randlos.jpg/330px-Galerie_m%C3%A9tallique_des_grands_hommes_fran%C3%A7ais_%28Great_Men_of_France%29_Medal%2C_1818_%28CH_18154445%29_randlos.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "gretry-4.jpg"
+  },
+  {
+   "titre": "File:Buste de Grétry dans le château d'Hautefort.jpg",
+   "auteur": "VVVCFFrance",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Buste_de_Gr%C3%A9try_dans_le_ch%C3%A2teau_d%27Hautefort.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2c/Buste_de_Gr%C3%A9try_dans_le_ch%C3%A2teau_d%27Hautefort.jpg/330px-Buste_de_Gr%C3%A9try_dans_le_ch%C3%A2teau_d%27Hautefort.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "gretry-5.jpg"
+  },
+  {
+   "titre": "File:André-Ernest-Modeste Grétry - Amédée-Félix-Barthélémy Geille, d'après J.-B. Isabey - btv1b8420579q.jpg",
+   "auteur": "",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Andr%C3%A9-Ernest-Modeste_Gr%C3%A9try_-_Am%C3%A9d%C3%A9e-F%C3%A9lix-Barth%C3%A9l%C3%A9my_Geille,_d%27apr%C3%A8s_J.-B._Isabey_-_btv1b8420579q.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8e/Andr%C3%A9-Ernest-Modeste_Gr%C3%A9try_-_Am%C3%A9d%C3%A9e-F%C3%A9lix-Barth%C3%A9l%C3%A9my_Geille%2C_d%27apr%C3%A8s_J.-B._Isabey_-_btv1b8420579q.jpg/330px-Andr%C3%A9-Ernest-Modeste_Gr%C3%A9try_-_Am%C3%A9d%C3%A9e-F%C3%A9lix-Barth%C3%A9l%C3%A9my_Geille%2C_d%27apr%C3%A8s_J.-B._Isabey_-_btv1b8420579q.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "gretry-6.jpg"
+  },
+  {
+   "titre": "File:Gretry, PA01109.jpg",
+   "auteur": "Schubert, Joseph (Belgian painter, lithographer, 1816-1885) (artist) (designer)",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Gretry,_PA01109.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Gretry%2C_PA01109.jpg/330px-Gretry%2C_PA01109.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "gretry-7.jpg"
+  }
+ ],
  "mulum": [
   {
    "titre": "File:MULUM6.jpg",
@@ -1034,12 +2038,377 @@
    "f": "botanique-5.jpg"
   }
  ],
- "sarttilman": [],
- "barthelemy": [],
+ "sarttilman": [
+  {
+   "titre": "File:20160327 angleur003.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20160327_angleur003.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/20160327_angleur003.jpg/330px-20160327_angleur003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "sarttilman-0.jpg"
+  },
+  {
+   "titre": "File:20170422 047 liege sart tilman.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20170422_047_liege_sart_tilman.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/20170422_047_liege_sart_tilman.jpg/330px-20170422_047_liege_sart_tilman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "sarttilman-1.jpg"
+  },
+  {
+   "titre": "File:20170422 050 liege sart tilman.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20170422_050_liege_sart_tilman.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/20170422_050_liege_sart_tilman.jpg/330px-20170422_050_liege_sart_tilman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "sarttilman-2.jpg"
+  },
+  {
+   "titre": "File:20170422 053 liege sart tilman.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20170422_053_liege_sart_tilman.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/20170422_053_liege_sart_tilman.jpg/330px-20170422_053_liege_sart_tilman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "sarttilman-3.jpg"
+  },
+  {
+   "titre": "File:20170422 060 liege sart tilman.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20170422_060_liege_sart_tilman.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/20170422_060_liege_sart_tilman.jpg/330px-20170422_060_liege_sart_tilman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "sarttilman-4.jpg"
+  },
+  {
+   "titre": "File:20170422 062 liege sart tilman.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20170422_062_liege_sart_tilman.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/20170422_062_liege_sart_tilman.jpg/330px-20170422_062_liege_sart_tilman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "sarttilman-5.jpg"
+  },
+  {
+   "titre": "File:20170422 063 liege sart tilman.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20170422_063_liege_sart_tilman.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/87/20170422_063_liege_sart_tilman.jpg/330px-20170422_063_liege_sart_tilman.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "sarttilman-6.jpg"
+  },
+  {
+   "titre": "File:20190422 angleur07.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20190422_angleur07.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/20190422_angleur07.jpg/330px-20190422_angleur07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "sarttilman-7.jpg"
+  }
+ ],
+ "barthelemy": [
+  {
+   "titre": "File:Eglise-liege-stbarthelemy-leloup-1735.jpg",
+   "auteur": "",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Eglise-liege-stbarthelemy-leloup-1735.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/83/Eglise-liege-stbarthelemy-leloup-1735.jpg/330px-Eglise-liege-stbarthelemy-leloup-1735.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "barthelemy-0.jpg"
+  },
+  {
+   "titre": "File:Bartholomew's Church anno 1900.jpg",
+   "auteur": "J. Diep",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Bartholomew%27s_Church_anno_1900.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6e/Bartholomew%27s_Church_anno_1900.jpg/330px-Bartholomew%27s_Church_anno_1900.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "barthelemy-1.jpg"
+  },
+  {
+   "titre": "File:20130313 liege02.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20130313_liege02.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/20130313_liege02.JPG/330px-20130313_liege02.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "barthelemy-2.jpg"
+  },
+  {
+   "titre": "File:Eglise-liege-stbarthelemy-leloup-1735 (detail).jpg",
+   "auteur": "Remacle Le Loup, 1735",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Eglise-liege-stbarthelemy-leloup-1735_(detail).jpg",
+   "mini": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Eglise-liege-stbarthelemy-leloup-1735_%28detail%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "f": "barthelemy-3.jpg"
+  },
+  {
+   "titre": "File:Collégiale Saint-Barthélemy (Liège) Plan.jpg",
+   "auteur": "CrucialFriend",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Coll%C3%A9giale_Saint-Barth%C3%A9lemy_(Li%C3%A8ge)_Plan.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Coll%C3%A9giale_Saint-Barth%C3%A9lemy_%28Li%C3%A8ge%29_Plan.jpg/330px-Coll%C3%A9giale_Saint-Barth%C3%A9lemy_%28Li%C3%A8ge%29_Plan.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "barthelemy-4.jpg"
+  },
+  {
+   "titre": "File:Collegiate Saint Bartholomew, Liège.01.jpg",
+   "auteur": "Nenea hartia",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Collegiate_Saint_Bartholomew,_Li%C3%A8ge.01.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/95/Collegiate_Saint_Bartholomew%2C_Li%C3%A8ge.01.jpg/330px-Collegiate_Saint_Bartholomew%2C_Li%C3%A8ge.01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "barthelemy-5.jpg"
+  },
+  {
+   "titre": "File:Collégiale Saint-Barthélemy, Liège, c. 1860.jpg",
+   "auteur": "Marcel De Puydt",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Coll%C3%A9giale_Saint-Barth%C3%A9lemy,_Li%C3%A8ge,_c._1860.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/17/Coll%C3%A9giale_Saint-Barth%C3%A9lemy%2C_Li%C3%A8ge%2C_c._1860.jpg/330px-Coll%C3%A9giale_Saint-Barth%C3%A9lemy%2C_Li%C3%A8ge%2C_c._1860.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "barthelemy-6.jpg"
+  },
+  {
+   "titre": "File:2008-02-24 Liège 23.jpg",
+   "auteur": "Szilas",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2008-02-24_Li%C3%A8ge_23.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/2008-02-24_Li%C3%A8ge_23.jpg/330px-2008-02-24_Li%C3%A8ge_23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "barthelemy-7.jpg"
+  }
+ ],
  "metallurgie": [],
- "transports": [],
- "lego": [],
- "batte": [],
+ "transports": [
+  {
+   "titre": "File:1938 Ford 8 cylinders, 18hp, Voiture-Échelle type 79 pic3.jpg",
+   "auteur": "Alf van Beem",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:1938_Ford_8_cylinders,_18hp,_Voiture-%C3%89chelle_type_79_pic3.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/1938_Ford_8_cylinders%2C_18hp%2C_Voiture-%C3%89chelle_type_79_pic3.jpg/330px-1938_Ford_8_cylinders%2C_18hp%2C_Voiture-%C3%89chelle_type_79_pic3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "transports-0.jpg"
+  },
+  {
+   "titre": "File:1926 Ateliers de Familleureux - ACEC line 10 TULE pic1.JPG",
+   "auteur": "Alf van Beem",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:1926_Ateliers_de_Familleureux_-_ACEC_line_10_TULE_pic1.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/1926_Ateliers_de_Familleureux_-_ACEC_line_10_TULE_pic1.JPG/330px-1926_Ateliers_de_Familleureux_-_ACEC_line_10_TULE_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "transports-1.jpg"
+  },
+  {
+   "titre": "File:1926 Motrice 2603 de l'ASEAG, Partie mécanique Talbot Aachen, Partie électrique AEG Berlin pic2.JPG",
+   "auteur": "Alf van Beem",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:1926_Motrice_2603_de_l%27ASEAG,_Partie_m%C3%A9canique_Talbot_Aachen,_Partie_%C3%A9lectrique_AEG_Berlin_pic2.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/1926_Motrice_2603_de_l%27ASEAG%2C_Partie_m%C3%A9canique_Talbot_Aachen%2C_Partie_%C3%A9lectrique_AEG_Berlin_pic2.JPG/330px-1926_Motrice_2603_de_l%27ASEAG%2C_Partie_m%C3%A9canique_Talbot_Aachen%2C_Partie_%C3%A9lectrique_AEG_Berlin_pic2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "transports-2.jpg"
+  },
+  {
+   "titre": "File:1886 Chevaline 132, Ateliers de Familleureux - ACEC pic1.JPG",
+   "auteur": "Alf van Beem",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:1886_Chevaline_132,_Ateliers_de_Familleureux_-_ACEC_pic1.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/56/1886_Chevaline_132%2C_Ateliers_de_Familleureux_-_ACEC_pic1.JPG/330px-1886_Chevaline_132%2C_Ateliers_de_Familleureux_-_ACEC_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "transports-3.jpg"
+  },
+  {
+   "titre": "File:1886 Chevaline 132, Ateliers de Familleureux - ACEC pic3.JPG",
+   "auteur": "Alf van Beem",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:1886_Chevaline_132,_Ateliers_de_Familleureux_-_ACEC_pic3.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6b/1886_Chevaline_132%2C_Ateliers_de_Familleureux_-_ACEC_pic3.JPG/330px-1886_Chevaline_132%2C_Ateliers_de_Familleureux_-_ACEC_pic3.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "transports-4.jpg"
+  },
+  {
+   "titre": "File:1908 Motrice 114, Mashinen Fabrik Augsburg Nüremberg (M.A.N.), TRAMWAYS EST-OUEST DE LIEGE ET EXTENSIONS (E.O.).JPG",
+   "auteur": "Alf van Beem",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:1908_Motrice_114,_Mashinen_Fabrik_Augsburg_N%C3%BCremberg_(M.A.N.),_TRAMWAYS_EST-OUEST_DE_LIEGE_ET_EXTENSIONS_(E.O.).JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/1908_Motrice_114%2C_Mashinen_Fabrik_Augsburg_N%C3%BCremberg_%28M.A.N.%29%2C_TRAMWAYS_EST-OUEST_DE_LIEGE_ET_EXTENSIONS_%28E.O.%29.JPG/330px-1908_Motrice_114%2C_Mashinen_Fabrik_Augsburg_N%C3%BCremberg_%28M.A.N.%29%2C_TRAMWAYS_EST-OUEST_DE_LIEGE_ET_EXTENSIONS_%28E.O.%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "transports-5.jpg"
+  },
+  {
+   "titre": "File:1895 Fabrique Nationale, Fondation Ars Mechanica.JPG",
+   "auteur": "Alf van Beem",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:1895_Fabrique_Nationale,_Fondation_Ars_Mechanica.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1d/1895_Fabrique_Nationale%2C_Fondation_Ars_Mechanica.JPG/330px-1895_Fabrique_Nationale%2C_Fondation_Ars_Mechanica.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "transports-6.jpg"
+  },
+  {
+   "titre": "File:1875 Chevaline 11 SOCIETE ANONYME DES TRAMWAYS LIEGEOIS (T.L.) pic1.JPG",
+   "auteur": "Alf van Beem",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:1875_Chevaline_11_SOCIETE_ANONYME_DES_TRAMWAYS_LIEGEOIS_(T.L.)_pic1.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/1875_Chevaline_11_SOCIETE_ANONYME_DES_TRAMWAYS_LIEGEOIS_%28T.L.%29_pic1.JPG/330px-1875_Chevaline_11_SOCIETE_ANONYME_DES_TRAMWAYS_LIEGEOIS_%28T.L.%29_pic1.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "transports-7.jpg"
+  }
+ ],
+ "lego": [
+  {
+   "titre": "File:101 Non-Emergency Number - 1-1 Lego Box (8281327946).jpg",
+   "auteur": "West Midlands Police from West Midlands, United Kingdom",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:101_Non-Emergency_Number_-_1-1_Lego_Box_(8281327946).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/44/101_Non-Emergency_Number_-_1-1_Lego_Box_%288281327946%29.jpg/330px-101_Non-Emergency_Number_-_1-1_Lego_Box_%288281327946%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lego-0.jpg"
+  },
+  {
+   "titre": "File:2025-10-01 19 19 38 The interior of Kids Empire Warminster in Warminster Township, Bucks County, Pennsylvania.jpg",
+   "auteur": "Famartin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-10-01_19_19_38_The_interior_of_Kids_Empire_Warminster_in_Warminster_Township,_Bucks_County,_Pennsylvania.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/2025-10-01_19_19_38_The_interior_of_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg/330px-2025-10-01_19_19_38_The_interior_of_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lego-1.jpg"
+  },
+  {
+   "titre": "File:2025-12-01 19 38 23 A giant lego fort within Kids Empire Warminster in Warminster Township, Bucks County, Pennsylvania.jpg",
+   "auteur": "Famartin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-01_19_38_23_A_giant_lego_fort_within_Kids_Empire_Warminster_in_Warminster_Township,_Bucks_County,_Pennsylvania.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/2025-12-01_19_38_23_A_giant_lego_fort_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg/330px-2025-12-01_19_38_23_A_giant_lego_fort_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lego-2.jpg"
+  },
+  {
+   "titre": "File:2025-12-01 19 38 53 A giant lego fort within Kids Empire Warminster in Warminster Township, Bucks County, Pennsylvania.jpg",
+   "auteur": "Famartin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-01_19_38_53_A_giant_lego_fort_within_Kids_Empire_Warminster_in_Warminster_Township,_Bucks_County,_Pennsylvania.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f8/2025-12-01_19_38_53_A_giant_lego_fort_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg/330px-2025-12-01_19_38_53_A_giant_lego_fort_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lego-3.jpg"
+  },
+  {
+   "titre": "File:2025-12-01 19 44 37 A giant lego fort within Kids Empire Warminster in Warminster Township, Bucks County, Pennsylvania.jpg",
+   "auteur": "Famartin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2025-12-01_19_44_37_A_giant_lego_fort_within_Kids_Empire_Warminster_in_Warminster_Township,_Bucks_County,_Pennsylvania.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/2025-12-01_19_44_37_A_giant_lego_fort_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg/330px-2025-12-01_19_44_37_A_giant_lego_fort_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lego-4.jpg"
+  },
+  {
+   "titre": "File:2026-04-04 20 35 32 A small single-room lego structure with roof within Kids Empire Warminster in Warminster Township, Bucks County, Pennsylvania.jpg",
+   "auteur": "Famartin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-04-04_20_35_32_A_small_single-room_lego_structure_with_roof_within_Kids_Empire_Warminster_in_Warminster_Township,_Bucks_County,_Pennsylvania.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/09/2026-04-04_20_35_32_A_small_single-room_lego_structure_with_roof_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg/330px-2026-04-04_20_35_32_A_small_single-room_lego_structure_with_roof_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lego-5.jpg"
+  },
+  {
+   "titre": "File:2026-04-04 20 39 03 A small single-room lego structure with roof within Kids Empire Warminster in Warminster Township, Bucks County, Pennsylvania.jpg",
+   "auteur": "Famartin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-04-04_20_39_03_A_small_single-room_lego_structure_with_roof_within_Kids_Empire_Warminster_in_Warminster_Township,_Bucks_County,_Pennsylvania.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/2026-04-04_20_39_03_A_small_single-room_lego_structure_with_roof_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg/330px-2026-04-04_20_39_03_A_small_single-room_lego_structure_with_roof_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lego-6.jpg"
+  },
+  {
+   "titre": "File:2026-07-22 19 53 47 A small single-room lego structure with roof within Kids Empire Warminster in Warminster Township, Bucks County, Pennsylvania.jpg",
+   "auteur": "Famartin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-22_19_53_47_A_small_single-room_lego_structure_with_roof_within_Kids_Empire_Warminster_in_Warminster_Township,_Bucks_County,_Pennsylvania.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/2026-07-22_19_53_47_A_small_single-room_lego_structure_with_roof_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg/330px-2026-07-22_19_53_47_A_small_single-room_lego_structure_with_roof_within_Kids_Empire_Warminster_in_Warminster_Township%2C_Bucks_County%2C_Pennsylvania.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "lego-7.jpg"
+  }
+ ],
+ "batte": [
+  {
+   "titre": "File:20110924 liege05.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20110924_liege05.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/20110924_liege05.jpg/330px-20110924_liege05.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "batte-0.jpg"
+  },
+  {
+   "titre": "File:20110924 liege08.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20110924_liege08.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/20110924_liege08.jpg/330px-20110924_liege08.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "batte-1.jpg"
+  },
+  {
+   "titre": "File:20110924 liege11.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20110924_liege11.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/20110924_liege11.jpg/330px-20110924_liege11.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "batte-2.jpg"
+  },
+  {
+   "titre": "File:20110924 liege14.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20110924_liege14.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/20110924_liege14.jpg/330px-20110924_liege14.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "batte-3.jpg"
+  },
+  {
+   "titre": "File:20180428 liege16.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20180428_liege16.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fd/20180428_liege16.jpg/330px-20180428_liege16.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "batte-4.jpg"
+  },
+  {
+   "titre": "File:2008-02-24 Liège 15.jpg",
+   "auteur": "Szilas",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2008-02-24_Li%C3%A8ge_15.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/2008-02-24_Li%C3%A8ge_15.jpg/330px-2008-02-24_Li%C3%A8ge_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "batte-5.jpg"
+  },
+  {
+   "titre": "File:2008-02-24 Liège 18.jpg",
+   "auteur": "Szilas",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2008-02-24_Li%C3%A8ge_18.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f3/2008-02-24_Li%C3%A8ge_18.jpg/330px-2008-02-24_Li%C3%A8ge_18.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "batte-6.jpg"
+  },
+  {
+   "titre": "File:2008-02-24 Liège 44.jpg",
+   "auteur": "Szilas",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2008-02-24_Li%C3%A8ge_44.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/2008-02-24_Li%C3%A8ge_44.jpg/330px-2008-02-24_Li%C3%A8ge_44.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "batte-7.jpg"
+  }
+ ],
  "brocante": [
   {
    "titre": "File:Brocante St Pholien.jpg",
@@ -1163,7 +2532,80 @@
    "f": "jeux-5.jpg"
   }
  ],
- "enigme": [],
+ "enigme": [
+  {
+   "titre": "File:Combination discs.png",
+   "auteur": "",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Combination_discs.png",
+   "mini": "https://upload.wikimedia.org/wikipedia/commons/9/99/Combination_discs.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "f": "enigme-0.jpg"
+  },
+  {
+   "titre": "File:Combination unlocked.png",
+   "auteur": "",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Combination_unlocked.png",
+   "mini": "https://upload.wikimedia.org/wikipedia/commons/3/39/Combination_unlocked.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "f": "enigme-1.jpg"
+  },
+  {
+   "titre": "File:Cassaforte giocattolo di Polistil.jpg",
+   "auteur": "psicologiaclinica (Carlo Alfredo Clerici), user of flickr [1]",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Cassaforte_giocattolo_di_Polistil.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b1/Cassaforte_giocattolo_di_Polistil.jpg/330px-Cassaforte_giocattolo_di_Polistil.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "enigme-2.jpg"
+  },
+  {
+   "titre": "File:12-07-15-arlington-friedfhof-RalfR-003.jpg",
+   "auteur": "Ralf Roletschek",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:12-07-15-arlington-friedfhof-RalfR-003.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/12-07-15-arlington-friedfhof-RalfR-003.jpg/330px-12-07-15-arlington-friedfhof-RalfR-003.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "enigme-3.jpg"
+  },
+  {
+   "titre": "File:Combo lock design.jpeg",
+   "auteur": "Gharris",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Combo_lock_design.jpeg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Combo_lock_design.jpeg/330px-Combo_lock_design.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "enigme-4.jpg"
+  },
+  {
+   "titre": "File:Antique Kenton Toys (Kenton Ohio) Cast Iron Radio Bank with Combination Lock (8495308881).jpg",
+   "auteur": "Joe Haupt from USA",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_Kenton_Toys_(Kenton_Ohio)_Cast_Iron_Radio_Bank_with_Combination_Lock_(8495308881).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f1/Antique_Kenton_Toys_%28Kenton_Ohio%29_Cast_Iron_Radio_Bank_with_Combination_Lock_%288495308881%29.jpg/330px-Antique_Kenton_Toys_%28Kenton_Ohio%29_Cast_Iron_Radio_Bank_with_Combination_Lock_%288495308881%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "enigme-5.jpg"
+  },
+  {
+   "titre": "File:Combination-lock-254923 1920.jpg",
+   "auteur": "Huskyherz",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Combination-lock-254923_1920.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bd/Combination-lock-254923_1920.jpg/330px-Combination-lock-254923_1920.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "enigme-6.jpg"
+  },
+  {
+   "titre": "File:ABUS Bordo 6100 disassembled.jpg",
+   "auteur": "Spamming doxygen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:ABUS_Bordo_6100_disassembled.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/01/ABUS_Bordo_6100_disassembled.jpg/330px-ABUS_Bordo_6100_disassembled.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "enigme-7.jpg"
+  }
+ ],
  "oprl": [
   {
    "titre": "File:Salle philharmonique de Liège.jpg",
@@ -1332,7 +2774,80 @@
    "f": "om-5.jpg"
   }
  ],
- "marche": [],
+ "marche": [
+  {
+   "titre": "File:Brunnen der Drei Grazien Lüttich, 2004.jpg",
+   "auteur": "Photo: de:Benutzer:KerishFountain: Jean Del Cour (1627/31-1707)",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Brunnen_der_Drei_Grazien_L%C3%BCttich,_2004.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Brunnen_der_Drei_Grazien_L%C3%BCttich%2C_2004.jpg/330px-Brunnen_der_Drei_Grazien_L%C3%BCttich%2C_2004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "marche-0.jpg"
+  },
+  {
+   "titre": "File:Blason des mangons de liege.jpg",
+   "auteur": "flamenc",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Blason_des_mangons_de_liege.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Blason_des_mangons_de_liege.jpg/330px-Blason_des_mangons_de_liege.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "marche-1.jpg"
+  },
+  {
+   "titre": "File:20170413 liege 131.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20170413_liege_131.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b4/20170413_liege_131.jpg/330px-20170413_liege_131.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "marche-2.jpg"
+  },
+  {
+   "titre": "File:Démontage du perron de Liège 2018 01.jpg",
+   "auteur": "CrucialFriend",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:D%C3%A9montage_du_perron_de_Li%C3%A8ge_2018_01.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/D%C3%A9montage_du_perron_de_Li%C3%A8ge_2018_01.jpg/330px-D%C3%A9montage_du_perron_de_Li%C3%A8ge_2018_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "marche-3.jpg"
+  },
+  {
+   "titre": "File:87. Hôtel de Ville et le Perron de Liège.jpg",
+   "auteur": "Jobard frères",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:87._H%C3%B4tel_de_Ville_et_le_Perron_de_Li%C3%A8ge.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/98/87._H%C3%B4tel_de_Ville_et_le_Perron_de_Li%C3%A8ge.jpg/330px-87._H%C3%B4tel_de_Ville_et_le_Perron_de_Li%C3%A8ge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "marche-4.jpg"
+  },
+  {
+   "titre": "File:3 graces-2020.jpg",
+   "auteur": "Breugelius",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:3_graces-2020.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7e/3_graces-2020.jpg/330px-3_graces-2020.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "marche-5.jpg"
+  },
+  {
+   "titre": "File:2014 Liège, place du Marché (02).jpg",
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_place_du_March%C3%A9_(02).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/2014_Li%C3%A8ge%2C_place_du_March%C3%A9_%2802%29.jpg/330px-2014_Li%C3%A8ge%2C_place_du_March%C3%A9_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "marche-6.jpg"
+  },
+  {
+   "titre": "File:2014 Liège, place du Marché (07).jpg",
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_place_du_March%C3%A9_(07).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1e/2014_Li%C3%A8ge%2C_place_du_March%C3%A9_%2807%29.jpg/330px-2014_Li%C3%A8ge%2C_place_du_March%C3%A9_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "marche-7.jpg"
+  }
+ ],
  "cointe": [
   {
    "titre": "File:Laiterie du parc Cointe Liege Belgium.jpg",
@@ -1389,7 +2904,301 @@
    "f": "cointe-5.jpg"
   }
  ],
- "outremeuse": [],
- "meuse": [],
- "theatrescene": []
+ "outremeuse": [
+  {
+   "titre": "File:Liege-Blaeu-st-Julien.jpg",
+   "auteur": "Johannes Blaeu",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Liege-Blaeu-st-Julien.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/85/Liege-Blaeu-st-Julien.jpg/330px-Liege-Blaeu-st-Julien.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "outremeuse-0.jpg"
+  },
+  {
+   "titre": "File:Couvent des Récollets de Liège (Blaeu).jpg",
+   "auteur": "Johan Blaeu",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Couvent_des_R%C3%A9collets_de_Li%C3%A8ge_(Blaeu).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Couvent_des_R%C3%A9collets_de_Li%C3%A8ge_%28Blaeu%29.jpg/330px-Couvent_des_R%C3%A9collets_de_Li%C3%A8ge_%28Blaeu%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "outremeuse-1.jpg"
+  },
+  {
+   "titre": "File:Liège (49356254048).jpg",
+   "auteur": "Fred Romero from Paris, France",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_(49356254048).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5a/Li%C3%A8ge_%2849356254048%29.jpg/330px-Li%C3%A8ge_%2849356254048%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "outremeuse-2.jpg"
+  },
+  {
+   "titre": "File:2014 Liège, Outremeuse (02).jpg",
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_Outremeuse_(02).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/2014_Li%C3%A8ge%2C_Outremeuse_%2802%29.jpg/330px-2014_Li%C3%A8ge%2C_Outremeuse_%2802%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "outremeuse-3.jpg"
+  },
+  {
+   "titre": "File:2014 Liège, Outremeuse (05).jpg",
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_Outremeuse_(05).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/2014_Li%C3%A8ge%2C_Outremeuse_%2805%29.jpg/330px-2014_Li%C3%A8ge%2C_Outremeuse_%2805%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "outremeuse-4.jpg"
+  },
+  {
+   "titre": "File:2014 Liège, Outremeuse (07).jpg",
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_Outremeuse_(07).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/2014_Li%C3%A8ge%2C_Outremeuse_%2807%29.jpg/330px-2014_Li%C3%A8ge%2C_Outremeuse_%2807%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "outremeuse-5.jpg"
+  },
+  {
+   "titre": "File:2014 Liège, Outremeuse (09).jpg",
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_Outremeuse_(09).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/21/2014_Li%C3%A8ge%2C_Outremeuse_%2809%29.jpg/330px-2014_Li%C3%A8ge%2C_Outremeuse_%2809%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "outremeuse-6.jpg"
+  },
+  {
+   "titre": "File:2014 Liège, Outremeuse (10).jpg",
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_Outremeuse_(10).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/2014_Li%C3%A8ge%2C_Outremeuse_%2810%29.jpg/330px-2014_Li%C3%A8ge%2C_Outremeuse_%2810%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "outremeuse-7.jpg"
+  }
+ ],
+ "meuse": [
+  {
+   "titre": "File:Liège Batte2 JPG.jpg",
+   "auteur": "",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_Batte2_JPG.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a1/Li%C3%A8ge_Batte2_JPG.jpg/330px-Li%C3%A8ge_Batte2_JPG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "meuse-0.jpg"
+  },
+  {
+   "titre": "File:Liège Batte1 JPG.jpg",
+   "auteur": "",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_Batte1_JPG.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Li%C3%A8ge_Batte1_JPG.jpg/330px-Li%C3%A8ge_Batte1_JPG.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "meuse-1.jpg"
+  },
+  {
+   "titre": "File:20110624 liege01.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20110624_liege01.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/20110624_liege01.jpg/330px-20110624_liege01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "meuse-2.jpg"
+  },
+  {
+   "titre": "File:Liége Batte.jpg",
+   "auteur": "The original uploader was Les Meloures at Luxembourgish Wikipedia.",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A9ge_Batte.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Li%C3%A9ge_Batte.jpg/330px-Li%C3%A9ge_Batte.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "meuse-3.jpg"
+  },
+  {
+   "titre": "File:Deutsche Kriegszeitung (1914) 01 02 1 b.png",
+   "auteur": "Unknown authorUnknown author",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Deutsche_Kriegszeitung_(1914)_01_02_1_b.png",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3d/Deutsche_Kriegszeitung_%281914%29_01_02_1_b.png/330px-Deutsche_Kriegszeitung_%281914%29_01_02_1_b.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "meuse-4.jpg"
+  },
+  {
+   "titre": "File:20150809 liege087.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150809_liege087.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/20150809_liege087.JPG/330px-20150809_liege087.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "meuse-5.jpg"
+  },
+  {
+   "titre": "File:20150809 liege107.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150809_liege107.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/20150809_liege107.JPG/330px-20150809_liege107.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "meuse-6.jpg"
+  },
+  {
+   "titre": "File:20150809 liege106.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150809_liege106.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b5/20150809_liege106.JPG/330px-20150809_liege106.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "meuse-7.jpg"
+  }
+ ],
+ "theatrescene": [],
+ "salle": [
+  {
+   "titre": "File:Bill Haley, 1974, Liége 1.jpg",
+   "auteur": "User:Stephan KŒNIG",
+   "licence": "CC BY-SA 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Haley,_1974,_Li%C3%A9ge_1.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3e/Bill_Haley%2C_1974%2C_Li%C3%A9ge_1.jpg/330px-Bill_Haley%2C_1974%2C_Li%C3%A9ge_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "salle-0.jpg"
+  },
+  {
+   "titre": "File:Bill Haley, 1974, Liége 2.jpg",
+   "auteur": "User:Stephan KŒNIG",
+   "licence": "CC BY-SA 2.5",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "page": "https://commons.wikimedia.org/wiki/File:Bill_Haley,_1974,_Li%C3%A9ge_2.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b6/Bill_Haley%2C_1974%2C_Li%C3%A9ge_2.jpg/330px-Bill_Haley%2C_1974%2C_Li%C3%A9ge_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "salle-1.jpg"
+  },
+  {
+   "titre": "File:Conservatoire royal de musique.jpg",
+   "auteur": "MDub",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Conservatoire_royal_de_musique.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Conservatoire_royal_de_musique.jpg/330px-Conservatoire_royal_de_musique.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "salle-2.jpg"
+  },
+  {
+   "titre": "File:UergelPhilharmonieLéck.jpg",
+   "auteur": "Zinneke at lb.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:UergelPhilharmonieL%C3%A9ck.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/UergelPhilharmonieL%C3%A9ck.jpg/330px-UergelPhilharmonieL%C3%A9ck.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "salle-3.jpg"
+  },
+  {
+   "titre": "File:Salle philharmonique de Liège.jpg",
+   "auteur": "Nico3110",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Salle_philharmonique_de_Li%C3%A8ge.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d7/Salle_philharmonique_de_Li%C3%A8ge.jpg/330px-Salle_philharmonique_de_Li%C3%A8ge.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "salle-4.jpg"
+  },
+  {
+   "titre": "File:Boulevard Piercot gens et fontaine.jpg",
+   "auteur": "AnonymousUnknown author",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Boulevard_Piercot_gens_et_fontaine.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Boulevard_Piercot_gens_et_fontaine.jpg/330px-Boulevard_Piercot_gens_et_fontaine.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "salle-5.jpg"
+  },
+  {
+   "titre": "File:Conservatoire Royal - Liège (BE33) - 2026-09-27 - 1.jpg",
+   "auteur": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Conservatoire_Royal_-_Li%C3%A8ge_(BE33)_-_2026-09-27_-_1.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Conservatoire_Royal_-_Li%C3%A8ge_%28BE33%29_-_2026-09-27_-_1.jpg/330px-Conservatoire_Royal_-_Li%C3%A8ge_%28BE33%29_-_2026-09-27_-_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "salle-6.jpg"
+  },
+  {
+   "titre": "File:Conservatoire Royal - Liège (BE33) - 2026-09-27 - 2.jpg",
+   "auteur": "Chabe01",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Conservatoire_Royal_-_Li%C3%A8ge_(BE33)_-_2026-09-27_-_2.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Conservatoire_Royal_-_Li%C3%A8ge_%28BE33%29_-_2026-09-27_-_2.jpg/330px-Conservatoire_Royal_-_Li%C3%A8ge_%28BE33%29_-_2026-09-27_-_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "salle-7.jpg"
+  }
+ ],
+ "the": [
+  {
+   "titre": "File:3musketeers.png",
+   "auteur": "Tim Stellmach",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:3musketeers.png",
+   "mini": "https://upload.wikimedia.org/wikipedia/commons/8/8a/3musketeers.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "f": "the-0.jpg"
+  },
+  {
+   "titre": "File:\"Model af batakisk skakspil\" - ikke et \"rigtigt\" spil... ? (7221394962).jpg",
+   "auteur": "Ole Palnatoke Andersen",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Model_af_batakisk_skakspil%22_-_ikke_et_%22rigtigt%22_spil..._%3F_(7221394962).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/%22Model_af_batakisk_skakspil%22_-_ikke_et_%22rigtigt%22_spil..._%3F_%287221394962%29.jpg/330px-%22Model_af_batakisk_skakspil%22_-_ikke_et_%22rigtigt%22_spil..._%3F_%287221394962%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "the-1.jpg"
+  },
+  {
+   "titre": "File:3 width 1.jpg",
+   "auteur": "Gra EURO CASH",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:3_width_1.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/3_width_1.jpg/330px-3_width_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "the-2.jpg"
+  },
+  {
+   "titre": "File:\"Cannonade\" board game produced 1916 (14837134351).jpg",
+   "auteur": "Archives New Zealand from New Zealand",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%22Cannonade%22_board_game_produced_1916_(14837134351).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/%22Cannonade%22_board_game_produced_1916_%2814837134351%29.jpg/330px-%22Cannonade%22_board_game_produced_1916_%2814837134351%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "the-3.jpg"
+  },
+  {
+   "titre": "File:160409 Spielesammlung 07.jpg",
+   "auteur": "Achim Raschka",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:160409_Spielesammlung_07.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/160409_Spielesammlung_07.jpg/330px-160409_Spielesammlung_07.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "the-4.jpg"
+  },
+  {
+   "titre": "File:\"RELAPSE\" Game Copyright 6-24-85 ,U.S.A..jpg",
+   "auteur": "Alan Krueger",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:%22RELAPSE%22_Game_Copyright_6-24-85_,U.S.A..jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ab/%22RELAPSE%22_Game_Copyright_6-24-85_%2CU.S.A..jpg/330px-%22RELAPSE%22_Game_Copyright_6-24-85_%2CU.S.A..jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "the-5.jpg"
+  },
+  {
+   "titre": "File:5x5x5 Qua Cube Game Board prototype picture6.jpg",
+   "auteur": "QuaGamer",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:5x5x5_Qua_Cube_Game_Board_prototype_picture6.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/5x5x5_Qua_Cube_Game_Board_prototype_picture6.jpg/330px-5x5x5_Qua_Cube_Game_Board_prototype_picture6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "the-6.jpg"
+  },
+  {
+   "titre": "File:40° risk.jpg",
+   "auteur": "Freder73",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:40%C2%B0_risk.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/40%C2%B0_risk.jpg/330px-40%C2%B0_risk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "the-7.jpg"
+  }
+ ]
 }
