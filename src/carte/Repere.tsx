@@ -11,7 +11,7 @@ function Coeur({ bat, cle, children }: { bat?: boolean; cle: string; children: R
 }
 // Un repère = une icône ronde. Le nom ne s'ouvre que sur le lieu choisi, pour garder la carte lisible.
 export function Paquet({ n, bat, ouvrir }: { n: number; bat?: boolean; ouvrir: () => void }) {
-  return <div className="relative h-0 w-0"><Coeur bat={bat} cle={String(n)}><motion.button aria-label={`${n} sorties ici${bat ? ', en ce moment' : ''}`} onClick={ouvrir} initial={{ scale: 0 }} animate={{ scale: 1 }} transition={rebond} whileTap={{ scale: 0.92 }} className="titre absolute bottom-0 left-0 grid h-12 min-w-12 place-items-center rounded-full border-2 border-white bg-[#c4122f] px-2 text-[18px] text-white">{n}</motion.button></Coeur></div>;
+  return <div className="relative h-0 w-0"><Coeur bat={bat} cle={String(n)}><motion.button aria-label={`${n} adresses ici${bat ? ', en ce moment' : ''}`} onClick={ouvrir} initial={{ scale: 0 }} animate={{ scale: 1 }} transition={rebond} whileTap={{ scale: 0.92 }} className="titre absolute bottom-0 left-0 grid h-12 min-w-12 place-items-center rounded-full border-2 border-white bg-[#c4122f] px-2 text-[18px] text-white">{n}</motion.button></Coeur></div>;
 }
 export function Repere({ p, actif, choisir }: { p: Point; actif: boolean; choisir: () => void }) {
   const I = ICONES[p.cat];

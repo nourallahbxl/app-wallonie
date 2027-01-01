@@ -25,3 +25,10 @@ Une ligne dans `scripts/sources.json`. Types : `tribe` (WordPress, The Events Ca
 
 - `src/donnees/photos.json` relie chaque lieu à une image de `public/photos/`, avec son auteur et sa licence. Elles viennent de Wikimedia Commons : le crédit est obligatoire, il s'affiche quand on touche la photo.
 - `illu: true` signale une photo d'illustration, pas le lieu exact. Remplace-les par les vraies dès que tu en as, avec l'accord du patron ou en les prenant toi-même.
+
+## Les restos et leurs cuisines
+
+- `src/donnees/restos.json` est produit par `scripts/restos.mjs` à partir d'OpenStreetMap (licence ODbL : garder le lien vers OpenStreetMap sur les fiches). Ne le modifie pas à la main, il serait écrasé chaque mois.
+- Une erreur sur un resto ? Corrige-la sur openstreetmap.org : elle reviendra toute seule. Ou ajoute une fiche à la main dans `fiches.json`, elle passe avant.
+- **Halal** : l'étiquette n'apparaît que si une source publique l'annonce (`HALAL` dans `scripts/restos.mjs`, ou OpenStreetMap). Ne jamais la déduire du type de cuisine.
+- Les sous-catégories sont dans `src/cuisines.ts`.

@@ -1,5 +1,6 @@
 import { ecart, nb, plus } from './dates';
 import fiches from './donnees/fiches.json';
+import restos from './donnees/restos.json';
 export type Humeur = 'neutre' | 'content' | 'moqueur' | 'surpris' | 'raleur' | 'touche';
 export type Cat = 'balade' | 'resto' | 'bar' | 'cinema' | 'theatre' | 'concert' | 'expo' | 'jeux' | 'famille';
 export type Seance = { jour: string; h: string | null; titre?: string; prix?: string; lien?: string };
@@ -12,9 +13,12 @@ export type Lieu = {
   gratuit1?: boolean; gratuitNote?: string; premierDim?: number[]; pasDernierWE?: boolean;
   horaire: string; prix: string; montant?: number; duree: number;
   lien?: string; billets?: boolean; humeur: Humeur; phrase: string; source: string; verifie: string;
+  cuisines?: string[]; tel?: string; osm?: boolean; // osm : resto importé d'OpenStreetMap, pas vérifié à la main
 };
 // Les données vivent dans donnees/fiches.json : c'est le seul fichier que la collecte modifie.
-export const LIEUX = fiches as unknown as Lieu[];
+// Les restos viennent d'OpenStreetMap par scripts/restos.mjs. La carte ne les montre que dans le filtre Restos.
+export const CHOISIS = fiches as unknown as Lieu[];
+export const LIEUX = [...CHOISIS, ...restos as unknown as Lieu[]];
 export const FILMS = ['Avengers: Doomsday', 'Dune: Troisième partie', 'Hunger Games: Lever de soleil sur la moisson', 'Jumanji: Bienvenue dans notre monde', 'Astérix : Le Royaume de Nubie', 'Avis de tempête', 'Le Faux Soir', "Changer l'eau des fleurs"];
 export const CATS: { id: Cat | 'ephemere'; nom: string; court?: string }[] = [
   { id: 'ephemere', nom: 'Bientôt fini' }, { id: 'resto', nom: 'Sorties resto', court: 'Restos' }, { id: 'bar', nom: 'Bars et danse', court: 'Bars' }, { id: 'theatre', nom: 'Théâtre' }, { id: 'concert', nom: 'Concerts et spectacles', court: 'Concerts' },
@@ -72,3 +76,5 @@ export const direct = (l: Lieu, j: string, h: number): { etat: 'direct' } | { et
   }
   return bientot === null ? null : { etat: 'bientot', minutes: bientot };
 };
+/** Ouvert à cette heure ? null si on ne connaît pas l'horaire. */
+export const ouvert = (l: Lieu, j: string, h: number): boolean | null => l.horaire === 'Jour et nuit' ? true : !l.semaine ? null : ([[j, h], [plus(j, -1), h + 24]] as const).some(([x, t]) => dispo(l, x) && !!ouvertures(l, x)?.some(([a, b]) => t >= a && t < b));

@@ -6,11 +6,11 @@ import { aSaFacon, parGout, type Avatar } from './avatar';
 import { ThinkingLoader } from './vendor/affectui/thinking-loader';
 import { TypingText } from '@/registry/primitives/texts/typing';
 import { Send } from '@/registry/icons/send';
-import { badge, dispo, gratuit, LIEUX, type Humeur, type Lieu } from './lieux';
+import { badge, CHOISIS, dispo, gratuit, LIEUX, type Humeur, type Lieu } from './lieux';
 import { demander } from './cerveau';
 import { pose, sortie } from './courbes';
 /** Ses idées du jour : ce qui va disparaître d'abord, et avant tout ce qu'il aime. */
-export const idees = (jour: string, auj: string, av?: Avatar) => { const ls = LIEUX.filter(l => dispo(l, jour)).sort((a, b) => (badge(a, auj) ? a.a! : '9').localeCompare(badge(b, auj) ? b.a! : '9')); return av ? parGout(av, ls, l => gratuit(l, jour)) : ls; };
+export const idees = (jour: string, auj: string, av?: Avatar) => { const ls = CHOISIS.filter(l => dispo(l, jour)).sort((a, b) => (badge(a, auj) ? a.a! : '9').localeCompare(badge(b, auj) ? b.a! : '9')); return av ? parGout(av, ls, l => gratuit(l, jour)) : ls; };
 /** Au repos, une simple tête dans un rond. */
 export function Tete({ appeler, signe, a }: { appeler: () => void; signe: boolean; a: Avatar }) {
   return <motion.button onClick={appeler} aria-label={`Appeler ${a.nom}${signe ? ', une idée t\'attend' : ''}`} whileTap={{ scale: 0.92 }} className="relative h-14 w-14 shrink-0 rounded-full border-2 border-white">

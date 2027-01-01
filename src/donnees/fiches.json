@@ -867,7 +867,10 @@
   "phrase": "Des boulets chez Lequet. La salade, ce sera pour demain.",
   "adresse": "Quai sur Meuse 17, 4000 Liège",
   "source": "https://www.tripadvisor.com/Restaurant_Review-g188655-d741376-Reviews-or30-Cafe_Lequet-Liege_Liege_Province_The_Ardennes_Wallonia.html",
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "cuisines": [
+   "belge"
+  ]
  },
  {
   "id": "cine",
@@ -933,7 +936,10 @@
   "lien": "http://taverne-tchantches.be",
   "x": 515,
   "y": 488,
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "cuisines": [
+   "belge"
+  ]
  },
  {
   "id": "nanesse",
@@ -951,7 +957,10 @@
   "source": "https://www.campus.uliege.be/cms/c_9316882/fr/liege-centre-ville-selection-de-restaurants-de-cuisine-liegeoise-ou-regionale",
   "x": 429,
   "y": 381,
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "cuisines": [
+   "belge"
+  ]
  },
  {
   "id": "concordia",
@@ -970,7 +979,10 @@
   "lien": "https://le-concordia.be/",
   "x": 385,
   "y": 729,
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "cuisines": [
+   "belge"
+  ]
  },
  {
   "id": "cafegare",
@@ -989,7 +1001,10 @@
   "lien": "https://www.grandcafedelagare.be/",
   "x": 374,
   "y": 752,
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "cuisines": [
+   "belge"
+  ]
  },
  {
   "id": "ragot",
@@ -1008,7 +1023,10 @@
   "lien": "https://ledernierragot.be/fr",
   "x": 391,
   "y": 543,
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "cuisines": [
+   "autre"
+  ]
  },
  {
   "id": "asouhes",
@@ -1027,7 +1045,10 @@
   "x": 414,
   "y": 383,
   "verifie": "2027-01-01",
-  "approx": true
+  "approx": true,
+  "cuisines": [
+   "belge"
+  ]
  },
  {
   "id": "arrose",
@@ -1053,7 +1074,10 @@
   "lien": "https://www.bistrotarrose.be/",
   "x": 404,
   "y": 506,
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "cuisines": [
+   "autre"
+  ]
  },
  {
   "id": "kleyer",
@@ -1071,7 +1095,10 @@
   "source": "https://www.petitfute.com/v68444-liege-4000/c1165-restaurants/?page=2",
   "x": 304,
   "y": 859,
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "cuisines": [
+   "belge"
+  ]
  },
  {
   "id": "balami",
@@ -1090,7 +1117,11 @@
   "lien": "https://balamithai.wixsite.com/monsite",
   "x": 364,
   "y": 726,
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "cuisines": [
+   "thai",
+   "asiatique"
+  ]
  },
  {
   "id": "cene",
@@ -1108,7 +1139,11 @@
   "source": "https://www.thestreetlodge.be/fr/liege/liege-gourmande",
   "x": 565,
   "y": 541,
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "cuisines": [
+   "italien",
+   "francais"
+  ]
  },
  {
   "id": "bitter",
@@ -1361,7 +1396,10 @@
   "lien": "https://www.bar-laparra.com/",
   "x": 430,
   "y": 502,
-  "verifie": "2027-01-01"
+  "verifie": "2027-01-01",
+  "cuisines": [
+   "espagnol"
+  ]
  },
  {
   "id": "karaoke",

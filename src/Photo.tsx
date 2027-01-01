@@ -4,9 +4,10 @@ import { ICONES } from './icones';
 import type { Lieu } from './lieux';
 // Photos libres de Wikimedia Commons, gardées dans l'app. L'auteur et la licence doivent rester visibles : ne pas les retirer.
 type Image = { auteur: string; licence: string; licenceUrl: string | null; page: string };
-const IMAGES = donnees.images as Record<string, Image>, LIEUX = donnees.lieux as Record<string, { p: string; illu?: boolean }>, ADRESSES = donnees.adresses as Record<string, string>;
-/** La photo du lieu, sinon celle de la salle où il se trouve : un nouveau spectacle a donc déjà son image. */
-export const photoDu = (l: Lieu) => { const x = LIEUX[l.id] ?? (ADRESSES[l.adresse] ? { p: ADRESSES[l.adresse] } : null); return x && IMAGES[x.p] ? { src: `${import.meta.env.BASE_URL}photos/${x.p}.webp`, illu: 'illu' in x && !!x.illu, ...IMAGES[x.p] } : null; };
+const IMAGES = donnees.images as Record<string, Image>, LIEUX = donnees.lieux as Record<string, { p: string; illu?: boolean }>, ADRESSES = donnees.adresses as Record<string, string>, PLATS = (donnees as any).cuisines as Record<string, string>;
+const plat = (l: Lieu) => l.cuisines?.map(c => PLATS[c]).find(Boolean);
+/** La photo du lieu, sinon celle de la salle où il se trouve, sinon un plat du même genre : un nouveau spectacle a donc déjà son image. */
+export const photoDu = (l: Lieu) => { const x = LIEUX[l.id] ?? (ADRESSES[l.adresse] ? { p: ADRESSES[l.adresse] } : plat(l) ? { p: plat(l)!, illu: true } : null); return x && IMAGES[x.p] ? { src: `${import.meta.env.BASE_URL}photos/${x.p}.webp`, illu: 'illu' in x && !!x.illu, ...IMAGES[x.p] } : null; };
 export function Vignette({ l, ouvrir }: { l: Lieu; ouvrir: () => void }) {
   const p = photoDu(l), [rate, setRate] = useState(false), I = ICONES[l.cat], fond = 'grid h-[104px] w-[104px] shrink-0 place-items-center overflow-hidden rounded-2xl bg-[#ffe88f]';
   if (!p || rate) return <span aria-hidden className={fond}><I size={40} /></span>;

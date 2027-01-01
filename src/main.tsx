@@ -13,7 +13,8 @@ import { Compagnon, idees, Tete } from './Compagnon';
 import { Atelier } from './Atelier';
 import { Grande, Vignette } from './Photo';
 import { DJOSEF, garderAvatar, lireAvatar, type Avatar } from './avatar';
-import { badge, CATS, direct, dispo, gratuit, LIEUX, nomDu, prixDu, prochain, quand, seancesDu, type Lieu } from './lieux';
+import { badge, CATS, direct, dispo, gratuit, LIEUX, nomDu, ouvert as estOuvert, prixDu, prochain, quand, seancesDu, type Lieu } from './lieux';
+import { compter, deCuisine, estResto, nomCuisine } from './cuisines';
 import { court, date, iso, long, plus } from './dates';
 import { pose, sortie, vif } from './courbes';
 import './style.css';
@@ -33,9 +34,10 @@ function App() {
   const bande = useRef<HTMLDivElement>(null);
   useEffect(() => { bande.current?.querySelector('[aria-pressed=true]')?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); }, [jour]);
   const choisis = ids.map(i => LIEUX.find(l => l.id === i)!), lieu = LIEUX.find(l => l.id === actif);
+  const [cuisine, setCuisine] = useState<string | null>(null), [ouverts, setOuverts] = useState(false), seulOuverts = ouverts && jour === auj;
   const vivants = useMemo(() => new Set(jour === auj ? LIEUX.filter(l => direct(l, auj, h)?.etat === 'direct').map(l => l.id) : []), [jour, auj, h]), moment = lieu && jour === auj ? direct(lieu, auj, h) : null;
   useEffect(() => { if (filtre === 'direct' && !vivants.size) setFiltre('tout'); }, [vivants, filtre]);
-  const points: Point[] = useMemo(() => LIEUX.filter(l => dispo(l, jour) && (filtre === 'tout' || ids.includes(l.id) || l.id === actif || (filtre === 'direct' ? vivants.has(l.id) : filtre === 'gratuit' ? gratuit(l, jour) : l.cat === filtre))).map(l => ({ id: l.id, nom: nomDu(l, jour), cat: l.cat, lng: l.lng, lat: l.lat, x: l.x, y: l.y, rang: ids.indexOf(l.id) + 1, presse: !!badge(l, auj) && l.a! <= plus(auj, 3), bat: vivants.has(l.id) })), [jour, ids, auj, filtre, actif, vivants]);
+  const points: Point[] = useMemo(() => LIEUX.filter(l => dispo(l, jour) && (!l.osm || filtre === 'resto' || ids.includes(l.id) || l.id === actif) && (filtre === 'tout' || ids.includes(l.id) || l.id === actif || (filtre === 'direct' ? vivants.has(l.id) : filtre === 'gratuit' ? gratuit(l, jour) : filtre === 'resto' ? deCuisine(l, cuisine) && (!seulOuverts || estOuvert(l, auj, h) === true) : l.cat === filtre))).map(l => ({ id: l.id, nom: nomDu(l, jour), cat: l.cat, lng: l.lng, lat: l.lat, x: l.x, y: l.y, rang: ids.indexOf(l.id) + 1, presse: !!badge(l, auj) && l.a! <= plus(auj, 3), bat: vivants.has(l.id) })), [jour, ids, auj, filtre, actif, vivants, cuisine, seulOuverts, seulOuverts && h]);
   const trajet = useMemo(() => ids.map(i => points.find(p => p.id === i)).filter((p): p is Point => !!p), [ids, points]);
   const aller = (l: Lieu, j = jour) => { setJour(j); setActif(l.id); setOuvert(null); };
   const b = lieu && badge(lieu, auj), dedans = !!lieu && ids.includes(lieu.id), lien = lieu && (seancesDu(lieu, jour)[0]?.lien ?? lieu.lien);
@@ -50,9 +52,12 @@ function App() {
       </div>
     </div>
     <div role="group" aria-label="Filtrer" className="sans-barre absolute inset-x-0 top-[76px] z-[4] flex gap-1.5 overflow-x-auto px-3 py-1">
-      {[{ id: 'tout', nom: 'Tout' }, ...(vivants.size ? [{ id: 'direct', nom: 'En ce moment' }] : []), { id: 'gratuit', nom: 'Gratuit' }, ...CATS.filter(c => c.id !== 'ephemere').map(c => ({ id: c.id as string, nom: c.court ?? c.nom }))].filter(c => c.id === 'tout' || c.id === 'direct' || c.id === filtre || LIEUX.some(l => dispo(l, jour) && (c.id === 'gratuit' ? gratuit(l, jour) : l.cat === c.id))).map(c => { const I = ICONES[c.id], a = filtre === c.id; return <button key={c.id} aria-pressed={a} onClick={() => { setFiltre(c.id); setActif(null); }} className="flex h-11 shrink-0 items-center gap-1.5 rounded-full border-2 border-[#2a0a10] px-3 text-[15px] font-bold" style={{ background: a ? '#2a0a10' : '#fff', color: a ? '#fff' : '#2a0a10' }}><I size={17} aria-hidden className={c.id === 'direct' ? 'coeur-seul' : undefined} />{c.nom}</button>; })}
+      {[{ id: 'tout', nom: 'Tout' }, ...(vivants.size ? [{ id: 'direct', nom: 'En ce moment' }] : []), { id: 'gratuit', nom: 'Gratuit' }, ...CATS.filter(c => c.id !== 'ephemere').map(c => ({ id: c.id as string, nom: c.court ?? c.nom }))].filter(c => c.id === 'tout' || c.id === 'direct' || c.id === filtre || LIEUX.some(l => dispo(l, jour) && (c.id === 'gratuit' ? gratuit(l, jour) : l.cat === c.id))).map(c => { const I = ICONES[c.id], a = filtre === c.id; return <button key={c.id} aria-pressed={a} onClick={() => { setFiltre(c.id); setActif(null); setCuisine(null); }} className="flex h-11 shrink-0 items-center gap-1.5 rounded-full border-2 border-[#2a0a10] px-3 text-[15px] font-bold" style={{ background: a ? '#2a0a10' : '#fff', color: a ? '#fff' : '#2a0a10' }}><I size={17} aria-hidden className={c.id === 'direct' ? 'coeur-seul' : undefined} />{c.nom}</button>; })}
     </div>
-    {secours && <p className="absolute left-3 top-[130px] z-[4] m-0 rounded-lg bg-[#2a0a10]/80 px-2 py-1 text-[13px] text-white">Carte simplifiée</p>}
+    {filtre === 'resto' && <div role="group" aria-label="Type de cuisine" className="sans-barre absolute inset-x-0 top-[124px] z-[4] flex gap-1.5 overflow-x-auto px-3 py-1">
+      {[...(jour === auj ? [{ id: 'ouvert', nom: 'Ouvert maintenant', n: 0 }] : []), { id: '', nom: 'Toutes', n: 0 }, ...compter(LIEUX.filter(l => estResto(l) && dispo(l, jour) && (!seulOuverts || estOuvert(l, auj, h) === true))).sort((x, y) => +(y.id === cuisine) - +(x.id === cuisine))].map(c => { const o = c.id === 'ouvert', a = o ? ouverts : (cuisine ?? '') === c.id; return <button key={c.id} aria-pressed={a} onClick={() => { setActif(null); if (o) setOuverts(!ouverts); else setCuisine(c.id || null); }} className="h-11 shrink-0 rounded-full border-2 border-[#2a0a10] px-3.5 text-[15px] font-bold" style={{ background: a ? '#ffd21f' : '#fff' }}>{c.nom}{c.n > 0 && <span className="ml-1.5 font-semibold">{c.n}</span>}</button>; })}
+    </div>}
+    {secours && <p style={{ marginTop: filtre === 'resto' ? 48 : 0 }} className="absolute left-3 top-[130px] z-[4] m-0 rounded-lg bg-[#2a0a10]/80 px-2 py-1 text-[13px] text-white">Carte simplifiée</p>}
     <div className="absolute inset-x-3 bottom-3 z-[5]">
       <AnimatePresence mode="popLayout">{lieu && <motion.article key={lieu.id} initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 24, opacity: 0, transition: sortie }} transition={pose} className="relative mb-3 rounded-[20px] bg-white p-4">
         <div className="flex items-start gap-3"><div className="min-w-0 flex-1">
@@ -60,12 +65,16 @@ function App() {
         {b && <span className="mb-1.5 inline-block rounded-md bg-[#ffd21f] px-2 py-0.5 text-[15px] font-bold">{b}</span>}
         <h2 className="titre m-0 text-[21px]">{nomDu(lieu, jour)}</h2>
         <p className="m-0 mt-1.5">{nomDu(lieu, jour) !== lieu.nom ? `${lieu.nom}, ` : ''}{lieu.ou}</p>
-        <p className="m-0 font-semibold">{quand(lieu, jour)}</p><p className="m-0">{prixDu(lieu, jour)}</p>
+        <p className="m-0 font-semibold">{quand(lieu, jour)}</p>{prixDu(lieu, jour) && <p className="m-0">{prixDu(lieu, jour)}</p>}
+        {lieu.cuisines && <p className="m-0">{lieu.cuisines.filter(c => c !== 'halal' && c !== 'autre').map(nomCuisine).join(', ')}</p>}
+        {lieu.cuisines?.includes('halal') && <p className="m-0 font-semibold">Annoncé halal, à confirmer sur place</p>}
         </div><Vignette l={lieu} ouvrir={() => setOuvert('photo')} /></div>
+        {lieu.osm && <p className="mb-0 mt-2 text-[14px] leading-snug">Infos <a href={lieu.source} target="_blank" rel="noopener" className="text-[#b00f29]">OpenStreetMap</a>, mises à jour en {new Date(lieu.verifie + '-15').toLocaleDateString('fr-BE', { month: 'long', year: 'numeric' })}. {lieu.tel ? "Appelle avant d'y aller." : "Vérifie avant d'y aller."}</p>}
         <div className="mt-3 flex gap-2">
           <button className="btn flex-1 bg-[#c4122f] text-white" onClick={() => dedans ? setOuvert('soiree') : setIds([...ids, lieu.id])}>{dedans ? 'Ma soirée' : 'Ajouter'}</button>
-          {lien && <a href={lien} target="_blank" rel="noopener" className="btn grid flex-1 place-items-center bg-[#ffd21f] text-[#2a0a10] no-underline">{lieu.billets ? 'Réserver' : 'Infos'}</a>}
-          <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(lieu.seances || lieu.cat === 'theatre' ? lieu.adresse : `${lieu.nom}, ${lieu.adresse}`)}`} target="_blank" rel="noopener" className="btn grid flex-1 place-items-center border-2 border-[#2a0a10] text-[#2a0a10] no-underline">Y aller</a>
+          {lieu.tel && <a href={`tel:${lieu.tel}`} className="btn grid flex-1 place-items-center bg-[#ffd21f] text-[#2a0a10] no-underline">Appeler</a>}
+          {lien && !lieu.tel && <a href={lien} target="_blank" rel="noopener" className="btn grid flex-1 place-items-center bg-[#ffd21f] text-[#2a0a10] no-underline">{lieu.billets ? 'Réserver' : 'Infos'}</a>}
+          <a href={`https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(lieu.osm && lieu.ou.startsWith('Adresse') ? `${lieu.lat},${lieu.lng}` : lieu.seances || lieu.cat === 'theatre' ? lieu.adresse : `${lieu.nom}, ${lieu.adresse}`)}`} target="_blank" rel="noopener" className="btn grid flex-1 place-items-center border-2 border-[#2a0a10] text-[#2a0a10] no-underline">Y aller</a>
         </div>
         <button aria-label="Fermer la fiche" onClick={() => setActif(null)} className="absolute -top-6 right-3 grid h-11 w-11 place-items-center rounded-full border-2 border-[#2a0a10] bg-white"><X size={20} /></button>
       </motion.article>}</AnimatePresence>
@@ -74,11 +83,11 @@ function App() {
         <Tete a={a} appeler={() => { setActif(null); setOuvert('compagnon'); }} signe={idees(jour, auj).some(l => badge(l, auj) && l.a! <= plus(auj, 2))} />
       </div>
     </div>
-    <AnimatePresence>{ouvert === 'volet' && <Volet key="v" auj={auj} jour={jour} fermer={() => setOuvert(null)} aller={aller} question={() => setOuvert('question')} a={a} sien={!!mien} atelier={() => setOuvert('atelier')} />}</AnimatePresence>
+    <AnimatePresence>{ouvert === 'volet' && <Volet key="v" auj={auj} jour={jour} fermer={() => setOuvert(null)} aller={aller} question={() => setOuvert('question')} surCarte={c => { setFiltre('resto'); setCuisine(c); setOuverts(false); setActif(null); setOuvert(null); }} a={a} sien={!!mien} atelier={() => setOuvert('atelier')} />}</AnimatePresence>
     <AnimatePresence>{ouvert === 'compagnon' && <Compagnon key="c" a={a} sien={!!mien} atelier={() => setOuvert('atelier')} jour={jour} auj={auj} fermer={() => setOuvert(null)} montrer={l => aller(l, prochain(l, jour) ?? jour)} />}</AnimatePresence>
     <AnimatePresence>
       {(ouvert === 'soiree' || ouvert === 'billet' || ouvert === 'question' || ouvert === 'liste' || (ouvert === 'photo' && lieu)) && <motion.div key="f" aria-hidden onClick={() => setOuvert(null)} className="absolute inset-0 z-10 bg-[#2a0a10]/60" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: sortie }} />}
-      {(ouvert === 'soiree' || ouvert === 'billet' || ouvert === 'question' || ouvert === 'liste' || (ouvert === 'photo' && lieu)) && <Feuille key={ouvert} titre={{ soiree: 'Ma soirée', billet: 'Ton programme', question: 'La question du jour', liste: `${liste.length} sorties ici`, photo: lieu?.nom ?? '' }[ouvert]} fermer={() => setOuvert(null)}>
+      {(ouvert === 'soiree' || ouvert === 'billet' || ouvert === 'question' || ouvert === 'liste' || (ouvert === 'photo' && lieu)) && <Feuille key={ouvert} titre={{ soiree: 'Ma soirée', billet: 'Ton programme', question: 'La question du jour', liste: `${liste.length} adresses ici`, photo: lieu?.nom ?? '' }[ouvert]} fermer={() => setOuvert(null)}>
         {ouvert === 'photo' ? <Grande l={lieu!} /> : ouvert === 'soiree' ? <Soiree ls={choisis} jour={jour} debut={debut} setDebut={setDebut} ranger={l => setIds(l.map(x => x.id))} valider={() => setOuvert('billet')} /> : ouvert === 'billet' ? <Billet ls={choisis} jour={jour} debut={debut} /> : ouvert === 'liste' ? <Liste ls={liste.map(i => LIEUX.find(l => l.id === i)!)} jour={jour} aller={l => aller(l)} /> : <Question a={a} />}
       </Feuille>}
     </AnimatePresence>

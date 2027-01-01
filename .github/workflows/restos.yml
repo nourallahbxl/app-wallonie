@@ -1,0 +1,24 @@
+name: Mise à jour des restos
+on:
+  schedule: [{ cron: '41 4 2 * *' }]   # le 2 de chaque mois
+  workflow_dispatch:
+permissions: { contents: write, pull-requests: write }
+concurrency: restos
+jobs:
+  restos:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: npm ci
+      - run: TZ=Europe/Brussels node scripts/restos.mjs
+      - run: node --test tests/restos.test.mjs
+      - name: Proposer les changements
+        env: { GH_TOKEN: '${{ github.token }}' }
+        run: |
+          git diff --quiet src/donnees/restos.json && echo "Rien de neuf" && exit 0
+          git config user.name "djosef-restos" && git config user.email "actions@users.noreply.github.com"
+          git checkout -B restos && git add src/donnees/restos.json && git commit -m "Restos : nouveautés à valider" && git push -f origin restos
+          gh pr edit restos --body-file rapport.md 2>/dev/null || true
+          gh pr list --head restos --state open --json number --jq length | grep -q '^0$' && gh pr create --head restos --title "Restos : nouveautés à valider" --body-file rapport.md || true
