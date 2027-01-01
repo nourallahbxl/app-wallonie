@@ -19,6 +19,7 @@ import { badge, CATS, direct, dispo, gratuit, LIEUX, nomDu, ouvert as estOuvert,
 import { compter, deCuisine, estResto, nomCuisine } from './cuisines';
 import { court, date, iso, long, plus } from './dates';
 import { pose, sortie, vif } from './courbes';
+import { surveiller } from './version';
 import './style.css';
 const CLE = 'djosef-soiree-v1';
 type Garde = { jour: string; ids: string[]; debut: number };
@@ -45,6 +46,8 @@ function App() {
   const trajet = useMemo(() => ids.map(i => points.find(p => p.id === i)).filter((p): p is Point => !!p), [ids, points]);
   const aller = (l: Lieu, j = jour) => { setJour(j); setActif(l.id); setOuvert(null); };
   const b = lieu && badge(lieu, auj), dedans = !!lieu && ids.includes(lieu.id), lien = lieu && (seancesDu(lieu, jour)[0]?.lien ?? lieu.lien);
+  const occupe = useRef(false); occupe.current = !!ouvert && ouvert !== 'volet';
+  useEffect(() => surveiller(() => !occupe.current), []);
   const feuille = ouvert && !['volet', 'compagnon', 'atelier'].includes(ouvert) && (ouvert !== 'photo' || lieu);
   return <main className="relative mx-auto h-dvh w-full max-w-[520px] overflow-hidden">
     <h1 className="sr-only">Djôsèf, sortir à Liège</h1>

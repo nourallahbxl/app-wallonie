@@ -3,6 +3,7 @@ import { AnimatePresence, motion } from 'motion/react';
 import { MessageCircleQuestion, UserRound } from 'lucide-react';
 import { badge, CATS, FILMS, LIEUX, nomDu, prochain, quand, type Lieu } from './lieux';
 import { compter, deCuisine, nomCuisine } from './cuisines';
+import { VERSION } from './version';
 import { ICONES } from './icones';
 import { Rond } from './Perso';
 import type { Avatar } from './avatar';
@@ -39,5 +40,6 @@ export function Volet({ auj, jour, fermer, aller, question, profil, surCarte, a,
           </div></motion.div>}</AnimatePresence></motion.div>; })}
         <button onClick={question} className="mt-2 flex min-h-14 w-full items-center gap-3 border-t-2 border-white/30 px-5 text-left text-[18px] font-bold"><MessageCircleQuestion size={24} aria-hidden />La question du jour</button>
         <button onClick={profil} className="flex min-h-14 w-full items-center gap-3 px-5 text-left text-[18px] font-bold"><UserRound size={24} aria-hidden />Mon profil</button>
+        {VERSION && <p className="mb-0 mt-3 px-5 text-[14px]">Version du {new Date(VERSION).toLocaleString('fr-BE', { day: 'numeric', month: 'long', hour: '2-digit', minute: '2-digit' })}</p>}
       </div></motion.nav></>;
 }
