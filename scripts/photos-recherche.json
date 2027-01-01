@@ -1,202 +1,169 @@
 {
- "patinoire": [
-  "patinoire Liège Noël",
-  "ice rink christmas market Liège",
-  "patinoire marché de Noël"
- ],
  "lumieres": [
-  "Liège Noël",
-  "christmas lights street"
+  "Category:Christmas in Liège",
+  "Category:Village de Noël de Liège",
+  "Category:Christmas market in Liège",
+  "Category:Christmas markets in Liège",
+  "Category:Christmas lights in Belgium",
+  "Liège Noël"
  ],
  "cirque": [
-  "cirque Bouglione",
-  "circus tent"
- ],
- "theatreliege": [
-  "Théâtre de Liège place du 20-Août",
-  "Emulation Liège place du 20 août"
+  "Category:Cirque Bouglione",
+  "Category:Circus tents",
+  "Category:Circus tents in Belgium",
+  "cirque Bouglione"
  ],
  "etuve": [
-  "theatre red curtain",
+  "Category:Theatre curtains",
+  "Category:Theater curtains",
+  "Category:Stage curtains",
   "théâtre rideau rouge"
  ],
  "forum": [
-  "Forum Liège",
-  "Forum Liège théâtre"
+  "Category:Forum de Liège",
+  "Category:Le Forum (Liège)",
+  "Category:Forum (Liège)",
+  "Forum Liège"
  ],
  "reflektor": [
-  "concert stage lights",
-  "rock concert crowd"
+  "Category:Place Xavier-Neujean (Liège)",
+  "Category:Place Xavier Neujean (Liège)",
+  "Category:Concert lighting",
+  "Category:Rock concerts"
  ],
  "boverie": [
-  "La Boverie Liège",
-  "Palais des beaux-arts Liège Boverie"
+  "Category:La Boverie",
+  "Category:Palais des beaux-arts de Liège",
+  "Category:Musée de la Boverie",
+  "Category:Parc de la Boverie",
+  "Category:Parc de la Boverie (Liège)"
  ],
  "bueren": [
-  "Montagne de Bueren",
-  "Bueren Liège escalier"
- ],
- "boulets": [
-  "boulets à la liégeoise",
-  "boulet liégeois frites"
- ],
- "cine": [
-  "Kinepolis Rocourt",
-  "Kinepolis cinema",
-  "cinema seats red"
+  "Category:Montagne de Bueren",
+  "Category:Montagne de Bueren (Liège)"
  ],
  "puzzle": [
-  "jigsaw puzzle"
- ],
- "tchantches": [
-  "Tchantchès Liège statue",
-  "Tchantchès marionnette"
- ],
- "nanesse": [
-  "Amon Nanesse Liège",
-  "Maison du Pékèt Liège",
-  "rue du Stalon Liège"
+  "Category:Jigsaw puzzles",
+  "Category:Jigsaw puzzle pieces"
  ],
  "guillemins": [
-  "Liège-Guillemins station",
-  "Gare Liège Guillemins"
+  "Category:Liège-Guillemins train station from place Pierre Clerdent",
+  "Category:Interior of Gare de Liège-Guillemins by Santiago Calatrava",
+  "Category:Liège-Guillemins train station by Santiago Calatrava"
  ],
  "thai": [
-  "pad thai",
-  "thai food"
- ],
- "brasserie": [
-  "steak frites brasserie",
-  "Belgian brasserie interior"
- ],
- "carre": [
-  "Le Carré Liège rue",
-  "rue du Pot d'Or Liège",
-  "rue de la Casquette Liège"
- ],
- "potaulait": [
-  "Pot au Lait Liège"
- ],
- "peket": [
-  "peket Liège",
-  "pékèt genièvre"
- ],
- "cocktail": [
-  "cocktail bar glass"
- ],
- "vin": [
-  "glass of red wine bar"
- ],
- "biere": [
-  "Curtius bière Liège",
-  "Brasserie C Liège",
-  "Belgian beer glass"
+  "Category:Phat thai",
+  "Category:Pad Thai",
+  "Category:Thai curries"
  ],
  "danse": [
-  "disco ball",
-  "nightclub"
+  "Category:Disco balls",
+  "Category:Mirror balls"
  ],
  "karaoke": [
-  "karaoke",
-  "microphone stage"
- ],
- "curtius": [
-  "Grand Curtius Liège"
- ],
- "viewallonne": [
-  "Musée de la Vie wallonne Liège cour"
- ],
- "archeo": [
-  "Archéoforum Liège"
+  "Category:Karaoke",
+  "Category:Karaoke rooms",
+  "Category:Microphones"
  ],
  "tresor": [
-  "Liège cathédrale Saint-Paul",
-  "Trésor de Liège buste saint Lambert"
+  "Category:Trésor de la cathédrale de Liège",
+  "Category:Treasury of Liège Cathedral",
+  "Category:Trésor de Liège",
+  "Category:Cloister of Liège Cathedral",
+  "Category:Cathédrale Saint-Paul de Liège",
+  "Category:Liège Cathedral",
+  "Category:St. Paul's Cathedral (Liège)"
  ],
  "trinkhall": [
-  "Trinkhall",
-  "parc d'Avroy Liège"
+  "Category:Trinkhall",
+  "Category:Trinkhall Museum",
+  "Category:MAD musée",
+  "Category:Parc d'Avroy",
+  "Category:Parc d'Avroy (Liège)"
  ],
  "gretry": [
-  "Grétry Liège",
-  "maison natale Grétry"
- ],
- "mulum": [
-  "Musée du luminaire Liège",
-  "oil lamps collection museum"
+  "Category:Musée Grétry",
+  "Category:Maison Grétry",
+  "Category:Maison natale de Grétry",
+  "Category:André Grétry"
  ],
  "aquarium": [
-  "Aquarium Liège",
-  "Institut zoologique Liège"
- ],
- "marionnettes": [
-  "marionnettes liégeoises",
-  "théâtre de marionnettes Liège Tchantchès"
- ],
- "botanique": [
-  "serres jardin botanique Liège"
+  "Category:Aquarium-Muséum de Liège",
+  "Category:Aquarium-Museum (Liège)",
+  "Category:Aquarium de Liège",
+  "Category:Institut de Zoologie (Liège)",
+  "Category:Aquarium Dubuisson"
  ],
  "sarttilman": [
-  "Sart-Tilman sculpture",
-  "Musée en plein air Sart Tilman"
+  "Category:Musée en plein air du Sart-Tilman",
+  "Category:Musée en plein air du Sart Tilman",
+  "Category:Sart Tilman",
+  "Category:Sart-Tilman"
  ],
  "barthelemy": [
-  "Saint-Barthélemy Liège church"
+  "Category:Collégiale Saint-Barthélemy de Liège",
+  "Category:Église Saint-Barthélemy de Liège",
+  "Category:Saint-Barthélemy (Liège)",
+  "Category:Collégiale Saint-Barthélemy (Liège)",
+  "Category:St. Bartholomew's Church, Liège",
+  "Category:Exterior of Collégiale Saint-Barthélemy de Liège"
  ],
  "metallurgie": [
-  "Maison de la Métallurgie et de l'Industrie",
-  "haut-fourneau Liège musée"
+  "Category:Maison de la métallurgie et de l'industrie de Liège",
+  "Category:Maison de la Métallurgie et de l'Industrie de Liège",
+  "Category:Maison de la Métallurgie",
+  "Category:Maison de la métallurgie (Liège)"
  ],
  "transports": [
-  "Musée des transports Liège",
-  "tram Liège musée"
+  "Category:Musée des transports en commun du pays de Liège",
+  "Category:Musée des transports en commun de Wallonie",
+  "Category:Musée des transports en commun du Pays de Liège",
+  "Category:Trams in Liège"
  ],
  "lego": [
-  "Lego bricks"
+  "Category:Lego bricks",
+  "Category:Lego"
  ],
  "batte": [
-  "Batte Liège marché",
-  "La Batte Liège"
- ],
- "brocante": [
-  "brocante Liège",
-  "flea market stall"
- ],
- "coteaux": [
-  "coteaux de la Citadelle Liège",
-  "Liège vue citadelle"
- ],
- "jeux": [
-  "board game pieces table",
-  "board games cafe"
- ],
- "enigme": [
-  "padlock combination",
-  "escape room"
- ],
- "oprl": [
-  "Salle Philharmonique de Liège",
-  "Orchestre Philharmonique Royal de Liège"
- ],
- "opera": [
-  "Opéra Royal de Wallonie Liège"
- ],
- "om": [
-  "Ougrée Marihaye Seraing",
-  "concert crowd hands"
+  "Category:Marché de la Batte",
+  "Category:La Batte",
+  "Category:La Batte (Liège)",
+  "Category:Quai de la Batte (Liège)",
+  "Category:Quai de la Batte",
+  "Category:Markets in Liège"
  ],
  "marche": [
-  "Perron Liège"
- ],
- "cointe": [
-  "parc de Cointe Liège",
-  "boulevard Kleyer Liège"
+  "Category:Perron de Liège",
+  "Category:Perron (Liège)",
+  "Category:Perron of Liège",
+  "Category:Place du Marché (Liège)"
  ],
  "outremeuse": [
-  "Outremeuse"
+  "Category:Outremeuse",
+  "Category:Outremeuse (Liège)",
+  "Category:En Roture (Liège)",
+  "Category:Rue Roture (Liège)"
  ],
  "meuse": [
-  "Liège Meuse",
-  "Liège quai"
+  "Category:Quai de la Ribuée (Liège)",
+  "Category:Meuse in Liège",
+  "Category:Meuse River in Liège",
+  "Category:Passerelle Saucy",
+  "Category:Quays in Liège"
+ ],
+ "enigme": [
+  "Category:Combination locks",
+  "Category:Combination padlocks",
+  "Category:Padlocks"
+ ],
+ "salle": [
+  "Category:Salle Philharmonique de Liège",
+  "Category:Salle philharmonique de Liège",
+  "Category:Conservatoire royal de Liège"
+ ],
+ "the": [
+  "Category:Board games",
+  "Category:Board game cafés",
+  "Category:Playing board games"
  ]
 }
