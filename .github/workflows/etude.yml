@@ -11,6 +11,8 @@ jobs:
       - run: node scripts/etude.mjs
       - name: Extraits
         run: |
-          for f in pages/*.html; do echo "@@@@ $f"; node -e '
-          const t=require("fs").readFileSync(process.argv[1],"utf8").replace(/<(script|style|svg)[\s\S]*?<\/\1>/gi,"").replace(/\s+/g," ");
-          const re=/(janv|févr|fevr|2027|\d{1,2}[\/.]0?[12][\/.](20)?27)/gi;let m,l=-9999,n=0;while((m=re.exec(t))&&n<5){if(m.index-l>1500){console.log("--",t.slice(Math.max(0,m.index-700),m.index+700));l=m.index;n++}}' "$f"; done
+          node -e '
+          const f=require("fs"),L=n=>f.readFileSync("pages/"+n+".html","utf8").replace(/\s+/g," "),net=t=>t.replace(/<style[\s\S]*?<\/style>|<svg[\s\S]*?<\/svg>/gi,"");
+          const o=net(L("oprl0")),i=o.indexOf("</table>",o.indexOf("gbl-calendar"));console.log("@@@ OPRL",o.slice(i,i+5000));
+          const e=net(L("etuve0"));console.log("@@@ ETUVE",[...e.matchAll(/<script[^>]*>/g)].map(x=>x[0]).join("\n"));console.log("@@@ ETUVE2",e.slice(e.indexOf("<main"),e.indexOf("<main")+6000));for(const m of e.matchAll(/(fetch|ajax|axios)[^;]{0,300}/g))console.log("@@@ JS",m[0]);
+          for(const n of ["theatre0","theatre1"]){const t=net(L(n)).replace(/<script(?![^>]*ld\+json)[\s\S]*?<\/script>/gi,"");let c=0,l=-9999;for(const m of t.matchAll(/(\d{1,2}[.\/]0?1[.\/](20)?27|\b\d{1,2}[h:]\d{2}\b|janvier)/g)){if(m.index-l>900&&c<5){console.log("@@@",n,t.slice(Math.max(0,m.index-300),m.index+800));l=m.index;c++}}}'
