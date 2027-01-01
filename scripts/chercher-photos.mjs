@@ -8,8 +8,8 @@ const prendre = async u => { for (let k = 0; k < 6; k++) { const r = await fetch
 for (const [id, qs] of Object.entries(Q)) {
   if (out[id]?.length) continue; const vus = new Map();
   for (const q of qs) {
-    const cat = q.startsWith('Category:'), base = { action: 'query', format: 'json', prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiurlwidth: '330', maxlag: '5' };
-    const u = 'https://commons.wikimedia.org/w/api.php?' + new URLSearchParams(cat ? { ...base, generator: 'categorymembers', gcmtitle: q, gcmtype: 'file', gcmlimit: '16' } : { ...base, generator: 'search', gsrsearch: q + ' filetype:bitmap', gsrnamespace: '6', gsrlimit: '8' });
+    const cat = /^(Category|File):/.test(q), base = { action: 'query', format: 'json', prop: 'imageinfo', iiprop: 'url|extmetadata|size', iiurlwidth: '330', maxlag: '5' };
+    const u = 'https://commons.wikimedia.org/w/api.php?' + new URLSearchParams(q.startsWith('File:') ? { ...base, titles: q } : cat ? { ...base, generator: 'categorymembers', gcmtitle: q, gcmtype: 'file', gcmlimit: '16' } : { ...base, generator: 'search', gsrsearch: q + ' filetype:bitmap', gsrnamespace: '6', gsrlimit: '8' });
     try {
       let r; for (let k = 0; k < (cat ? 3 : 4); k++) { r = await (await prendre(u)).json(); if (!r.error) break; await dodo(5000); }
       const ps = Object.values(r.query?.pages ?? {}), pas = cat ? Math.max(1, Math.floor(ps.length / 8)) : 1; console.log('!!', id, q, r.error?.code ?? ps.length);
