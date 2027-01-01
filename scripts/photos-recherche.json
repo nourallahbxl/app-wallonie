@@ -5,36 +5,36 @@
   "patinoire marché de Noël"
  ],
  "lumieres": [
-  "Liège village de Noël",
-  "Liège illuminations Noël"
+  "Liège Noël",
+  "christmas lights street"
  ],
  "cirque": [
-  "cirque Bouglione chapiteau",
-  "circus tent night"
+  "cirque Bouglione",
+  "circus tent"
  ],
  "theatreliege": [
   "Théâtre de Liège place du 20-Août",
   "Emulation Liège place du 20 août"
  ],
  "etuve": [
-  "Rue de l'Étuve Liège",
-  "small theatre stage red curtain"
+  "theatre red curtain",
+  "théâtre rideau rouge"
  ],
  "forum": [
-  "Forum de Liège salle",
-  "Le Forum Liège Pont d'Avroy"
+  "Forum Liège",
+  "Forum Liège théâtre"
  ],
  "reflektor": [
-  "Reflektor Liège",
-  "Place Xavier-Neujean Liège",
-  "concert crowd stage lights"
+  "concert stage lights",
+  "rock concert crowd"
  ],
  "boverie": [
-  "musée La Boverie Liège",
-  "parc de la Boverie Liège"
+  "La Boverie Liège",
+  "Palais des beaux-arts Liège Boverie"
  ],
  "bueren": [
-  "Montagne de Bueren Liège"
+  "Montagne de Bueren",
+  "Bueren Liège escalier"
  ],
  "boulets": [
   "boulets à la liégeoise",
@@ -46,7 +46,7 @@
   "cinema seats red"
  ],
  "puzzle": [
-  "jigsaw puzzle pieces"
+  "jigsaw puzzle"
  ],
  "tchantches": [
   "Tchantchès Liège statue",
@@ -58,11 +58,12 @@
   "rue du Stalon Liège"
  ],
  "guillemins": [
-  "gare de Liège-Guillemins Calatrava"
+  "Liège-Guillemins station",
+  "Gare Liège Guillemins"
  ],
  "thai": [
-  "pad thai plate",
-  "thai curry"
+  "pad thai",
+  "thai food"
  ],
  "brasserie": [
   "steak frites brasserie",
@@ -92,11 +93,12 @@
   "Belgian beer glass"
  ],
  "danse": [
-  "disco ball dance floor",
-  "nightclub lights"
+  "disco ball",
+  "nightclub"
  ],
  "karaoke": [
-  "karaoke microphone"
+  "karaoke",
+  "microphone stage"
  ],
  "curtius": [
   "Grand Curtius Liège"
@@ -108,23 +110,24 @@
   "Archéoforum Liège"
  ],
  "tresor": [
-  "Trésor cathédrale Liège",
-  "cathédrale Saint-Paul Liège cloître"
+  "Liège cathédrale Saint-Paul",
+  "Trésor de Liège buste saint Lambert"
  ],
  "trinkhall": [
-  "Trinkhall Liège",
-  "Mad musée Liège parc d'Avroy"
+  "Trinkhall",
+  "parc d'Avroy Liège"
  ],
  "gretry": [
-  "maison Grétry Liège"
+  "Grétry Liège",
+  "maison natale Grétry"
  ],
  "mulum": [
   "Musée du luminaire Liège",
   "oil lamps collection museum"
  ],
  "aquarium": [
-  "Aquarium Liège quai Van Beneden",
-  "Aquarium-Muséum Liège"
+  "Aquarium Liège",
+  "Institut zoologique Liège"
  ],
  "marionnettes": [
   "marionnettes liégeoises",
@@ -134,22 +137,26 @@
   "serres jardin botanique Liège"
  ],
  "sarttilman": [
-  "Musée en plein air Sart-Tilman"
+  "Sart-Tilman sculpture",
+  "Musée en plein air Sart Tilman"
  ],
  "barthelemy": [
-  "Collégiale Saint-Barthélemy Liège"
+  "Saint-Barthélemy Liège church"
  ],
  "metallurgie": [
-  "Maison de la Métallurgie Liège"
+  "Maison de la Métallurgie et de l'Industrie",
+  "haut-fourneau Liège musée"
  ],
  "transports": [
-  "Musée des transports en commun Liège tram"
+  "Musée des transports Liège",
+  "tram Liège musée"
  ],
  "lego": [
-  "Lego bricks colorful pile"
+  "Lego bricks"
  ],
  "batte": [
-  "marché de la Batte Liège"
+  "Batte Liège marché",
+  "La Batte Liège"
  ],
  "brocante": [
   "brocante Liège",
@@ -164,8 +171,8 @@
   "board games cafe"
  ],
  "enigme": [
-  "escape room padlock",
-  "old lock key puzzle"
+  "padlock combination",
+  "escape room"
  ],
  "oprl": [
   "Salle Philharmonique de Liège",
@@ -179,19 +186,17 @@
   "concert crowd hands"
  ],
  "marche": [
-  "Place du Marché Liège Perron",
-  "Liège perron"
+  "Perron Liège"
  ],
  "cointe": [
   "parc de Cointe Liège",
   "boulevard Kleyer Liège"
  ],
  "outremeuse": [
-  "Outremeuse Liège rue Roture",
-  "Outremeuse Liège"
+  "Outremeuse"
  ],
  "meuse": [
-  "quai sur Meuse Liège",
-  "Liège Meuse passerelle"
+  "Liège Meuse",
+  "Liège quai"
  ]
 }

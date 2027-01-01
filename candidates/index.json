@@ -1163,26 +1163,7 @@
    "f": "jeux-5.jpg"
   }
  ],
- "enigme": [
-  {
-   "titre": "File:Image taken from page 1069 of 'Old and New London, etc' (11191316074).jpg",
-   "auteur": "",
-   "licence": "Public domain",
-   "licenceUrl": null,
-   "page": "https://commons.wikimedia.org/wiki/File:Image_taken_from_page_1069_of_%27Old_and_New_London,_etc%27_(11191316074).jpg",
-   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Image_taken_from_page_1069_of_%27Old_and_New_London%2C_etc%27_%2811191316074%29.jpg/330px-Image_taken_from_page_1069_of_%27Old_and_New_London%2C_etc%27_%2811191316074%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "f": "enigme-0.jpg"
-  },
-  {
-   "titre": "File:The miser's feast. (BM 1868,0808.5481).jpg",
-   "auteur": "Print made by: James Gillray Published by: William Holland",
-   "licence": "Public domain",
-   "licenceUrl": null,
-   "page": "https://commons.wikimedia.org/wiki/File:The_miser%27s_feast._(BM_1868,0808.5481).jpg",
-   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/The_miser%27s_feast._%28BM_1868%2C0808.5481%29.jpg/330px-The_miser%27s_feast._%28BM_1868%2C0808.5481%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
-   "f": "enigme-1.jpg"
-  }
- ],
+ "enigme": [],
  "oprl": [
   {
    "titre": "File:Salle philharmonique de Liège.jpg",
@@ -1409,5 +1390,6 @@
   }
  ],
  "outremeuse": [],
- "meuse": []
+ "meuse": [],
+ "theatrescene": []
 }
