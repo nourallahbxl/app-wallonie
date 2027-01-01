@@ -1,26 +1,94 @@
 {
- "tresor": [
-  "File:Seconde salle de l'exposition au Trésor de la cathédrale de Liège (2022).jpg|File:Jardin du cloître de la Cathédrale Saint-Paul de Liège (cropped).jpg"
+ "pizza": [
+  "Category:Pizza Margherita",
+  "Category:Pizzas"
  ],
- "aquarium": [
-  "File:Liege Quai Van Beneden R01.jpg|File:Axolotl Ambystoma mexicanum Aquarium Liège 30012016 1.jpg|File:Aquarium et musée de zoologie - front - Liege.jpg"
+ "kebab": [
+  "Category:Döner kebab",
+  "Category:Doner kebab sandwiches",
+  "Category:Dürüm"
  ],
- "metallurgie": [
-  "File:Façade MMIL 2020 - ©V. Gawra, MMIL.jpg|File:Model of a rolling Mill exhibited at the Metallurgical Museum of Liege 01.JPG"
+ "sushi": [
+  "Category:Sushi platters",
+  "Category:Sushi"
  ],
- "madmusee": [
-  "Category:MADmusée"
+ "chinois": [
+  "Category:Dim sum",
+  "Category:Fried rice",
+  "Category:Chinese noodles"
  ],
- "musgretry": [
-  "Category:Musée Grétry (Liège)",
-  "Category:Maison Grétry (Liège)",
-  "Category:Maison natale de Grétry (Liège)",
-  "Category:Rue des Récollets (Liège)",
-  "Category:Grétry Museum"
+ "burger": [
+  "Category:Cheeseburgers",
+  "Category:Hamburgers (food)",
+  "Category:Hamburgers"
  ],
- "micro": [
-  "Category:Microphones on stands",
-  "Category:Vocal microphones",
-  "Category:Shure SM58"
+ "grec": [
+  "Category:Moussaka",
+  "Category:Souvlaki",
+  "Category:Greek salads"
+ ],
+ "mezze": [
+  "Category:Meze",
+  "Category:Hummus",
+  "Category:Lebanese cuisine"
+ ],
+ "curry": [
+  "Category:Butter chicken",
+  "Category:Chicken tikka masala",
+  "Category:Curries of India"
+ ],
+ "tajine": [
+  "Category:Tajine",
+  "Category:Tagines",
+  "Category:Couscous"
+ ],
+ "paella": [
+  "Category:Paella",
+  "Category:Tapas",
+  "Category:Paella valenciana"
+ ],
+ "tacos": [
+  "Category:Tacos",
+  "Category:Burritos"
+ ],
+ "frites": [
+  "Category:Belgian fries",
+  "Category:French fries in Belgium",
+  "Category:Frites",
+  "Category:French fries"
+ ],
+ "sandwich": [
+  "Category:Sandwiches",
+  "Category:Baguette sandwiches"
+ ],
+ "gaufre": [
+  "Category:Liège waffles",
+  "Category:Gaufres de Liège",
+  "Category:Belgian waffles"
+ ],
+ "pho": [
+  "Category:Phở",
+  "Category:Pho"
+ ],
+ "steak": [
+  "Category:Steak frites",
+  "Category:Beef steaks"
+ ],
+ "pasta": [
+  "Category:Spaghetti dishes",
+  "Category:Spaghetti alla carbonara"
+ ],
+ "africain": [
+  "Category:Jollof rice",
+  "Category:Yassa",
+  "Category:Mafé",
+  "Category:Injera"
+ ],
+ "salade": [
+  "Category:Salads",
+  "Category:Buddha bowls"
+ ],
+ "ramen": [
+  "Category:Ramen"
  ]
 }
