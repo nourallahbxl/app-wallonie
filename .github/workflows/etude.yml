@@ -1,0 +1,16 @@
+name: Étude des sources
+on: { push: { branches: [etude-sources] } }
+permissions: { contents: read }
+jobs:
+  etude:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/etude.mjs
+      - name: Extraits
+        run: |
+          for f in pages/*.html; do echo "@@@@ $f"; node -e '
+          const t=require("fs").readFileSync(process.argv[1],"utf8").replace(/<(script|style|svg)[\s\S]*?<\/\1>/gi,"").replace(/\s+/g," ");
+          const re=/(janv|févr|fevr|2027|\d{1,2}[\/.]0?[12][\/.](20)?27)/gi;let m,l=-9999,n=0;while((m=re.exec(t))&&n<5){if(m.index-l>1500){console.log("--",t.slice(Math.max(0,m.index-700),m.index+700));l=m.index;n++}}' "$f"; done
