@@ -8,8 +8,8 @@ jobs:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
         with: { node-version: 22 }
+      - run: node scripts/collecter.mjs
+      - run: node scripts/geocoder.mjs
+      - run: cat rapport.md && echo "@@@FICHES" && node -e 'console.log(JSON.stringify(JSON.parse(require("fs").readFileSync("src/donnees/fiches.json")).filter(l=>l.seances||!l.semaine).map(l=>[l.id,l.nom,l.lat,l.lng,!!l.approx,(l.seances||[]).map(s=>s.jour.slice(5)+" "+s.h+" "+(s.titre||"")).join(" | ")])))'
       - run: |
-          node -e '
-          const g=u=>fetch(u,{headers:{"user-agent":"djosef-agenda/1.0 (+https://github.com/nourallahbxl/app-wallonie)"}}).then(async r=>[r.status,r.url,await r.text()]);
-          (async()=>{const [,,t]=await g("https://theatredeliege.be/");console.log("@@@NAV",[...new Set([...t.matchAll(/href="(https:\/\/theatredeliege\.be\/[^"#]*)"/g)].map(m=>m[1]).filter(u=>!/wp-|\.(css|js|png|jpg|pdf)/.test(u)))].join("\n"));
-          for(const u of ["https://theatredeliege.be/sitemap_index.xml","https://theatredeliege.be/calendrier/","https://theatredeliege.be/saison-2026-2027/"]){const [a,b,c]=await g(u);console.log("@@@",u,a,b,c.length,new Set([...c.matchAll(/\/evenement\/[^"#?<]+/g)].map(m=>m[0])).size,(c.match(/<loc>[^<]+<\/loc>\s*<lastmod>[^<]+/g)||[]).slice(0,25).join(" "));}})()'
+          node -e 'fetch("https://www.oprl.be/fr/concerts",{headers:{"user-agent":"djosef-agenda/1.0 (+https://github.com/nourallahbxl/app-wallonie)"}}).then(r=>r.text()).then(t=>{t=t.replace(/\s+/g," ");const i=t.indexOf("/fr/concerts/",t.indexOf("gbl-calendar"));console.log("@@@O",t.slice(i-900,i+2500))})'

@@ -13,7 +13,7 @@ export function bruxelles(v) {
   const p = Object.fromEntries(new Intl.DateTimeFormat('fr-BE', { timeZone: 'Europe/Brussels', year: 'numeric', month: '2-digit', day: '2-digit', hour: '2-digit', minute: '2-digit', hourCycle: 'h23' }).formatToParts(d).map(x => [x.type, x.value]));
   const h = `${p.hour}:${p.minute}`; return { jour: `${p.year}-${p.month}-${p.day}`, h: h === '00:00' ? null : h };
 }
-const evenement = (titre, debut, fin, salle, adresse, url, prix) => { const d = bruxelles(debut), f = bruxelles(fin); return d && texte(titre) ? { titre: texte(titre), jour: d.jour, h: d.h, fin: f?.jour ?? d.jour, salle: texte(salle), adresse: texte(adresse), url: /^https?:\/\//.test(url ?? '') ? url : null, prix: texte(prix) || null } : null; };
+const evenement = (titre, debut, fin, salle, adresse, url, prix) => { const d = bruxelles(debut), f = bruxelles(fin); return d && texte(titre) ? { titre: nettoyer(titre), jour: d.jour, h: d.h, fin: f?.jour ?? d.jour, salle: texte(salle), adresse: texte(adresse), url: /^https?:\/\//.test(url ?? '') ? url : null, prix: texte(prix) || null } : null; };
 export const lireTribe = j => (j.events ?? []).map(e => evenement(e.title, e.start_date, e.end_date, e.venue?.venue, [e.venue?.address, e.venue?.zip, e.venue?.city].filter(Boolean).join(' '), e.url, e.cost)).filter(Boolean);
 export function lireJsonLd(html) {
   const sortie = [], voir = o => {
@@ -39,6 +39,7 @@ export function dateFr(v, repere) {
 }
 const PETITS = new Set(['de', 'du', 'des', 'la', 'le', 'les', 'et', 'a', 'à', 'au', 'aux', 'en', 'un', 'une', 'the', 'of', 'and', 'd', 'l']);
 /** Les titres tout en capitales deviennent lisibles. */
+const nettoyer = s => titre(s);
 export const titre = s => {
   const t = texte(s).replace(/^\d{1,2}\/\d{1,2}\s*(?:lundi|mardi|mercredi|jeudi|vendredi|samedi|dimanche)?\s*,?\s*/i, '').replace(/^"\s*([^"]*?)\s*"$/, '$1').replace(/"\s*([^"]*?)\s*"/g, '« $1 »'), L = t.match(/\p{L}/gu) ?? [], M = t.match(/\p{Lu}/gu) ?? [];
   if (L.length < 5 || M.length / L.length < .75) return t;
@@ -48,7 +49,10 @@ const ev = (t, d, salle, url, prix = null) => d && texte(t) ? [{ titre: titre(t)
 const abs = (u, b) => { try { const x = new URL(texte(u), b); return /^https?:$/.test(x.protocol) ? x.href : null; } catch { return null; } };
 export const lireForum = (html, base) => [...html.matchAll(/id="HOMEPAGE_SliderTexte_Event">([\s\S]*?)<\/div>\s*<div id="HOMEPAGE_SliderTexte_Date">([\s\S]*?)<\/div>(?:\s*<a href="([^"]+)")?/g)].flatMap(m => ev(m[1], dateFr(m[2]), 'Le Forum', m[3] ? abs(m[3], base) : null));
 export const lireOm = (html, base) => html.split(/<li class="item salle_/).slice(1).flatMap(b => { const s = [...b.matchAll(/<span>([\s\S]*?)<\/span>/g)].map(x => texte(x[1])), t = b.match(/<strong>([\s\S]*?)<\/strong>/), p = b.match(/class="porte">\s*Portes\s*—\s*(\d{2}:\d{2})/), u = b.match(/href="([^"]+)"[^>]*class="stretched-link/), d = dateFr(s[0]); return ev(t?.[1], d && { ...d, h: p?.[1] ?? null }, s[1] ?? '', u ? abs(u[1], base) : null, /Sold out/i.test(b) ? 'Complet' : null); });
-export const liensTheatre = (html, base) => [...new Set([...html.matchAll(/href="([^"]*\/evenement\/[^"#?]+)"/g)].map(m => abs(m[1], base)).filter(u => u?.startsWith(new URL(base).origin + '/evenement/')))];
+/** Les spectacles dont la dernière date affichée est passée ne sont pas relus. */
+export const liensTheatre = (html, base, auj = '') => { const ms = [...html.matchAll(/href="([^"]*\/evenement\/[^"#?]+)"/g)], vus = new Map();
+  ms.forEach((m, i) => { const u = abs(m[1], base); if (!u?.startsWith(new URL(base).origin + '/evenement/')) return; const suite = html.slice(m.index, ms.slice(i + 1).find(n => n[1] !== m[1])?.index ?? m.index + 3000), d = [...suite.matchAll(/class="date-(?:start|end)">([\s\S]*?)<\/span>/g)].map(x => dateFr(x[1])?.jour).filter(Boolean).sort().pop(); if (!vus.get(u)) vus.set(u, d ?? null); });
+  return [...vus].filter(([, d]) => !d || d >= auj).map(([u]) => u); };
 export const lireTheatre = (html, url, auj) => {
   const t = html.match(/event-header__title">([\s\S]*?)<\/h1>/)?.[1], deb = dateFr(html.match(/event-header__date">[\s\S]*?date-start">([\s\S]*?)<\/span>/)?.[1] ?? '')?.jour ?? auj, salle = 'Théâtre de Liège';
   return html.split(/<div class="edc-body">/).slice(1).flatMap(b => { const x = k => texte(b.match(new RegExp(`edc-body__${k}">([\\s\\S]*?)</span>`))?.[1]); if (/scolaire|annul|report/i.test(x('info') + x('btn'))) return []; const d = dateFr(x('sceances-date'), deb); return ev(t, d && { ...d, h: x('sceances-time').match(/^\d{2}:\d{2}$/)?.[0] ?? null }, salle, url, /complet/i.test(x('btn')) ? 'Complet' : null); });
