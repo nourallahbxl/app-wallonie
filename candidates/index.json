@@ -1729,7 +1729,26 @@
    "f": "archeo-5.jpg"
   }
  ],
- "tresor": [],
+ "tresor": [
+  {
+   "titre": "File:Seconde salle de l'exposition au Trésor de la cathédrale de Liège (2022).jpg",
+   "auteur": "Trésor de Liège",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seconde_salle_de_l%27exposition_au_Tr%C3%A9sor_de_la_cath%C3%A9drale_de_Li%C3%A8ge_(2022).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e6/Seconde_salle_de_l%27exposition_au_Tr%C3%A9sor_de_la_cath%C3%A9drale_de_Li%C3%A8ge_%282022%29.jpg/330px-Seconde_salle_de_l%27exposition_au_Tr%C3%A9sor_de_la_cath%C3%A9drale_de_Li%C3%A8ge_%282022%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "tresor-0.jpg"
+  },
+  {
+   "titre": "File:Jardin du cloître de la Cathédrale Saint-Paul de Liège (cropped).jpg",
+   "auteur": "Schwickerath",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Jardin_du_clo%C3%AEtre_de_la_Cath%C3%A9drale_Saint-Paul_de_Li%C3%A8ge_(cropped).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bf/Jardin_du_clo%C3%AEtre_de_la_Cath%C3%A9drale_Saint-Paul_de_Li%C3%A8ge_%28cropped%29.jpg/330px-Jardin_du_clo%C3%AEtre_de_la_Cath%C3%A9drale_Saint-Paul_de_Li%C3%A8ge_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "tresor-1.jpg"
+  }
+ ],
  "trinkhall": [
   {
    "titre": "File:20101111 liege191 avroy.JPG",
@@ -1934,7 +1953,35 @@
    "f": "mulum-5.jpg"
   }
  ],
- "aquarium": [],
+ "aquarium": [
+  {
+   "titre": "File:Aquarium et musée de zoologie - front - Liege.jpg",
+   "auteur": "Raimond Spekking",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aquarium_et_mus%C3%A9e_de_zoologie_-_front_-_Liege.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Aquarium_et_mus%C3%A9e_de_zoologie_-_front_-_Liege.jpg/330px-Aquarium_et_mus%C3%A9e_de_zoologie_-_front_-_Liege.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "aquarium-0.jpg"
+  },
+  {
+   "titre": "File:Axolotl Ambystoma mexicanum Aquarium Liège 30012016 1.jpg",
+   "auteur": "Vassil",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Axolotl_Ambystoma_mexicanum_Aquarium_Li%C3%A8ge_30012016_1.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fb/Axolotl_Ambystoma_mexicanum_Aquarium_Li%C3%A8ge_30012016_1.jpg/330px-Axolotl_Ambystoma_mexicanum_Aquarium_Li%C3%A8ge_30012016_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "aquarium-1.jpg"
+  },
+  {
+   "titre": "File:Liege Quai Van Beneden R01.jpg",
+   "auteur": "Marc Ryckaert",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Liege_Quai_Van_Beneden_R01.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Liege_Quai_Van_Beneden_R01.jpg/330px-Liege_Quai_Van_Beneden_R01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "aquarium-2.jpg"
+  }
+ ],
  "marionnettes": [
   {
    "titre": "File:Liège Outremeuse Museum Tchantchès.jpg",
@@ -2186,7 +2233,26 @@
    "f": "barthelemy-7.jpg"
   }
  ],
- "metallurgie": [],
+ "metallurgie": [
+  {
+   "titre": "File:Model of a rolling Mill exhibited at the Metallurgical Museum of Liege 01.JPG",
+   "auteur": "NearEMPTiness",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Model_of_a_rolling_Mill_exhibited_at_the_Metallurgical_Museum_of_Liege_01.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9b/Model_of_a_rolling_Mill_exhibited_at_the_Metallurgical_Museum_of_Liege_01.JPG/330px-Model_of_a_rolling_Mill_exhibited_at_the_Metallurgical_Museum_of_Liege_01.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "metallurgie-0.jpg"
+  },
+  {
+   "titre": "File:Façade MMIL 2020 - ©V. Gawra, MMIL.jpg",
+   "auteur": "Musée MMIL",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_MMIL_2020_-_%C2%A9V._Gawra,_MMIL.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Fa%C3%A7ade_MMIL_2020_-_%C2%A9V._Gawra%2C_MMIL.jpg/330px-Fa%C3%A7ade_MMIL_2020_-_%C2%A9V._Gawra%2C_MMIL.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "metallurgie-1.jpg"
+  }
+ ],
  "transports": [
   {
    "titre": "File:1938 Ford 8 cylinders, 18hp, Voiture-Échelle type 79 pic3.jpg",
@@ -3199,6 +3265,192 @@
    "page": "https://commons.wikimedia.org/wiki/File:40%C2%B0_risk.jpg",
    "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/40%C2%B0_risk.jpg/330px-40%C2%B0_risk.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
    "f": "the-7.jpg"
+  }
+ ],
+ "madmusee": [
+  {
+   "titre": "File:20100716 liege17.JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20100716_liege17.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/20100716_liege17.JPG/330px-20100716_liege17.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "madmusee-0.jpg"
+  },
+  {
+   "titre": "File:MADmusée.jpg",
+   "auteur": "CrucialFriend",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:MADmus%C3%A9e.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/90/MADmus%C3%A9e.jpg/330px-MADmus%C3%A9e.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "madmusee-1.jpg"
+  },
+  {
+   "titre": "File:Files fichier 15175 trinkhall-museum-2-c-p-schyns-sofam (3).jpg",
+   "auteur": "Trinkhall museum",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Files_fichier_15175_trinkhall-museum-2-c-p-schyns-sofam_(3).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/67/Files_fichier_15175_trinkhall-museum-2-c-p-schyns-sofam_%283%29.jpg/330px-Files_fichier_15175_trinkhall-museum-2-c-p-schyns-sofam_%283%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "madmusee-2.jpg"
+  },
+  {
+   "titre": "File:20100716 liege17 (cropped).JPG",
+   "auteur": "Jean Housen",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20100716_liege17_(cropped).JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b3/20100716_liege17_%28cropped%29.JPG/330px-20100716_liege17_%28cropped%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "madmusee-3.jpg"
+  }
+ ],
+ "musgretry": [
+  {
+   "titre": "File:20190609 liege004.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20190609_liege004.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/20190609_liege004.jpg/330px-20190609_liege004.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "musgretry-0.jpg"
+  },
+  {
+   "titre": "File:20190609 liege005.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20190609_liege005.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/20190609_liege005.jpg/330px-20190609_liege005.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "musgretry-1.jpg"
+  },
+  {
+   "titre": "File:20190609 liege008.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20190609_liege008.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/20190609_liege008.jpg/330px-20190609_liege008.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "musgretry-2.jpg"
+  },
+  {
+   "titre": "File:20190609 liege007.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20190609_liege007.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/20190609_liege007.jpg/330px-20190609_liege007.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "musgretry-3.jpg"
+  },
+  {
+   "titre": "File:20190609 liege012.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20190609_liege012.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/79/20190609_liege012.jpg/330px-20190609_liege012.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "musgretry-4.jpg"
+  },
+  {
+   "titre": "File:20190609 liege015.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20190609_liege015.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/30/20190609_liege015.jpg/330px-20190609_liege015.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "musgretry-5.jpg"
+  },
+  {
+   "titre": "File:20190609 liege014.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20190609_liege014.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9a/20190609_liege014.jpg/330px-20190609_liege014.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "musgretry-6.jpg"
+  },
+  {
+   "titre": "File:20190609 liege016.jpg",
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20190609_liege016.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/00/20190609_liege016.jpg/330px-20190609_liege016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "musgretry-7.jpg"
+  }
+ ],
+ "micro": [
+  {
+   "titre": "File:020119-N-3251M-001 SECNAV Gordon R. England.jpg",
+   "auteur": "U.S. Navy Photo by Photographer's Mate 2nd Class Chris Moore.",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:020119-N-3251M-001_SECNAV_Gordon_R._England.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4d/020119-N-3251M-001_SECNAV_Gordon_R._England.jpg/330px-020119-N-3251M-001_SECNAV_Gordon_R._England.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "micro-0.jpg"
+  },
+  {
+   "titre": "File:\"12 - ITALY - Dino Fumaretto al Milano Film Festival 2012 9.JPG",
+   "auteur": "Pava",
+   "licence": "CC BY-SA 3.0 it",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0/it/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:%2212_-_ITALY_-_Dino_Fumaretto_al_Milano_Film_Festival_2012_9.JPG",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bb/%2212_-_ITALY_-_Dino_Fumaretto_al_Milano_Film_Festival_2012_9.JPG/330px-%2212_-_ITALY_-_Dino_Fumaretto_al_Milano_Film_Festival_2012_9.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "micro-1.jpg"
+  },
+  {
+   "titre": "File:10-10-16 EMU Rally IMG 1612 Frank S. Szymanski.jpg",
+   "auteur": "SecretName101",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:10-10-16_EMU_Rally_IMG_1612_Frank_S._Szymanski.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/10-10-16_EMU_Rally_IMG_1612_Frank_S._Szymanski.jpg/330px-10-10-16_EMU_Rally_IMG_1612_Frank_S._Szymanski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "micro-2.jpg"
+  },
+  {
+   "titre": "File:10-10-16 EMU Rally IMG 1613 Frank S. Szymanski.jpg",
+   "auteur": "SecretName101",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:10-10-16_EMU_Rally_IMG_1613_Frank_S._Szymanski.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/10-10-16_EMU_Rally_IMG_1613_Frank_S._Szymanski.jpg/330px-10-10-16_EMU_Rally_IMG_1613_Frank_S._Szymanski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "micro-3.jpg"
+  },
+  {
+   "titre": "File:10-10-16 EMU Rally IMG 1611 Frank S. Szymanski.jpg",
+   "auteur": "SecretName101",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:10-10-16_EMU_Rally_IMG_1611_Frank_S._Szymanski.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/62/10-10-16_EMU_Rally_IMG_1611_Frank_S._Szymanski.jpg/330px-10-10-16_EMU_Rally_IMG_1611_Frank_S._Szymanski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "micro-4.jpg"
+  },
+  {
+   "titre": "File:10-10-16 EMU Rally IMG 1601 Frank S. Szymanski.jpg",
+   "auteur": "SecretName101",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:10-10-16_EMU_Rally_IMG_1601_Frank_S._Szymanski.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f4/10-10-16_EMU_Rally_IMG_1601_Frank_S._Szymanski.jpg/330px-10-10-16_EMU_Rally_IMG_1601_Frank_S._Szymanski.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "micro-5.jpg"
+  },
+  {
+   "titre": "File:10-10-16 EMU Rally IMG 1617 Frank S. Szymanski (cropped).jpg",
+   "auteur": "SecretName101",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:10-10-16_EMU_Rally_IMG_1617_Frank_S._Szymanski_(cropped).jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/10-10-16_EMU_Rally_IMG_1617_Frank_S._Szymanski_%28cropped%29.jpg/330px-10-10-16_EMU_Rally_IMG_1617_Frank_S._Szymanski_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "micro-6.jpg"
+  },
+  {
+   "titre": "File:10-10-16 EMU Rally IMG 1598 Sam Jones-Darling.jpg",
+   "auteur": "SecretName101",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:10-10-16_EMU_Rally_IMG_1598_Sam_Jones-Darling.jpg",
+   "mini": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fc/10-10-16_EMU_Rally_IMG_1598_Sam_Jones-Darling.jpg/330px-10-10-16_EMU_Rally_IMG_1598_Sam_Jones-Darling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "f": "micro-7.jpg"
   }
  ]
 }
