@@ -4,8 +4,8 @@
   "nom": "Patinoire de Noël",
   "ou": "Place de la Cathédrale",
   "cat": "famille",
-  "lng": 5.5717,
-  "lat": 50.6403,
+  "lng": 5.57159,
+  "lat": 50.64069,
   "x": 395,
   "y": 540,
   "de": "2026-11-27",
@@ -63,16 +63,15 @@
     ]
    ]
   },
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "lumieres",
   "nom": "Illuminations de Noël",
   "ou": "Centre-ville",
   "cat": "balade",
-  "lng": 5.5745,
-  "lat": 50.6455,
+  "lng": 5.57585,
+  "lat": 50.64556,
   "x": 410,
   "y": 385,
   "de": "2026-11-27",
@@ -130,8 +129,7 @@
     ]
    ]
   },
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "cirque",
@@ -191,8 +189,8 @@
   "nom": "All Ears, danse de Taïwan",
   "ou": "Théâtre de Liège",
   "cat": "theatre",
-  "lng": 5.5755,
-  "lat": 50.6407,
+  "lng": 5.57481,
+  "lat": 50.64071,
   "x": 455,
   "y": 470,
   "de": "2026-12-31",
@@ -200,7 +198,7 @@
   "seances": [
    {
     "jour": "2027-01-02",
-    "h": null
+    "h": "18:00"
    }
   ],
   "horaire": "Heure sur le site",
@@ -212,16 +210,15 @@
   "phrase": "Des danseurs venus de Taïwan au Théâtre de Liège, et c'est bientôt fini.",
   "adresse": "Place du 20-Août 16, 4000 Liège",
   "source": "https://theatredeliege.be/",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "paris",
   "nom": "Paris & Miki",
   "ou": "Théâtre de Liège, salle de l'Œil vert",
   "cat": "theatre",
-  "lng": 5.5755,
-  "lat": 50.6407,
+  "lng": 5.57481,
+  "lat": 50.64071,
   "x": 455,
   "y": 470,
   "de": "2027-01-12",
@@ -233,15 +230,15 @@
    },
    {
     "jour": "2027-01-13",
-    "h": null
+    "h": "19:00"
    },
    {
     "jour": "2027-01-14",
-    "h": null
+    "h": "19:00"
    },
    {
     "jour": "2027-01-15",
-    "h": null
+    "h": "19:00"
    }
   ],
   "horaire": "Jours et heures sur le site",
@@ -253,16 +250,15 @@
   "phrase": "Un peu de théâtre pour commencer l'année ? Ça te changera de ton divan.",
   "adresse": "Place du 20-Août 16, 4000 Liège",
   "source": "https://theatredeliege.be/",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "mechants",
   "nom": "Le Conseil des méchants",
   "ou": "Théâtre de Liège",
   "cat": "theatre",
-  "lng": 5.5755,
-  "lat": 50.6407,
+  "lng": 5.57481,
+  "lat": 50.64071,
   "x": 455,
   "y": 470,
   "de": "2027-01-24",
@@ -271,6 +267,41 @@
    {
     "jour": "2027-01-24",
     "h": "16:00"
+   },
+   {
+    "jour": "2027-01-26",
+    "h": "19:00",
+    "titre": "Le Conseil des Méchants",
+    "lien": "https://theatredeliege.be/evenement/le-conseil-des-mechants/",
+    "source": "Théâtre de Liège"
+   },
+   {
+    "jour": "2027-01-27",
+    "h": "19:00",
+    "titre": "Le Conseil des Méchants",
+    "lien": "https://theatredeliege.be/evenement/le-conseil-des-mechants/",
+    "source": "Théâtre de Liège"
+   },
+   {
+    "jour": "2027-01-28",
+    "h": "19:00",
+    "titre": "Le Conseil des Méchants",
+    "lien": "https://theatredeliege.be/evenement/le-conseil-des-mechants/",
+    "source": "Théâtre de Liège"
+   },
+   {
+    "jour": "2027-01-29",
+    "h": "19:00",
+    "titre": "Le Conseil des Méchants",
+    "lien": "https://theatredeliege.be/evenement/le-conseil-des-mechants/",
+    "source": "Théâtre de Liège"
+   },
+   {
+    "jour": "2027-01-30",
+    "h": "18:00",
+    "titre": "Le Conseil des Méchants",
+    "lien": "https://theatredeliege.be/evenement/le-conseil-des-mechants/",
+    "source": "Théâtre de Liège"
    }
   ],
   "horaire": "Autres dates sur le site",
@@ -282,16 +313,15 @@
   "phrase": "Le Conseil des méchants. J'ai d'abord cru que c'était la réunion de mon immeuble.",
   "adresse": "Place du 20-Août 16, 4000 Liège",
   "source": "https://theatredeliege.be/",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "lanners",
   "nom": "Bouli Lanners et Élise Ancion",
   "ou": "Théâtre de Liège",
   "cat": "theatre",
-  "lng": 5.5755,
-  "lat": 50.6407,
+  "lng": 5.57481,
+  "lat": 50.64071,
   "x": 455,
   "y": 470,
   "a": "2027-01-25",
@@ -309,16 +339,15 @@
   "phrase": "Bouli Lanners et Élise Ancion qui causent, au Théâtre de Liège. Deux vrais de chez nous.",
   "adresse": "Place du 20-Août 16, 4000 Liège",
   "source": "https://www.afliege.be/evenements/etiquette/theatre-de-liege/",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "etuve",
   "nom": "Théâtre de l'Étuve",
   "ou": "Rue de l'Étuve",
   "cat": "theatre",
-  "lng": 5.5725,
-  "lat": 50.6418,
+  "lng": 5.57466,
+  "lat": 50.64189,
   "x": 420,
   "y": 515,
   "a": "2027-01-31",
@@ -364,20 +393,33 @@
   "phrase": "L'Étuve, c'est tout petit, et c'est pour ça que c'est bien. T'es presque sur la scène.",
   "adresse": "Rue de l'Étuve 12, 4000 Liège",
   "source": "https://theatre-etuve.be/",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "forum",
   "nom": "Le Forum",
   "ou": "Rue Pont-d'Avroy",
   "cat": "concert",
-  "lng": 5.5685,
-  "lat": 50.64,
+  "lng": 5.56983,
+  "lat": 50.64056,
   "x": 350,
   "y": 500,
-  "a": "2027-01-27",
+  "a": "2027-03-17",
   "seances": [
+   {
+    "jour": "2027-01-05",
+    "h": "20:00",
+    "titre": "Guihome Vous Detend",
+    "lien": "https://www.leforum.be/spectacle_202701052000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-01-06",
+    "h": "20:00",
+    "titre": "La Rencontre - Thierry Lhermitte",
+    "lien": "https://www.leforum.be/spectacle_202701062000.html",
+    "source": "Le Forum"
+   },
    {
     "jour": "2027-01-07",
     "h": "20:00",
@@ -409,6 +451,13 @@
     "titre": "Arnaud Tsamere"
    },
    {
+    "jour": "2027-01-16",
+    "h": "20:00",
+    "titre": "Sarah Schwab - « Elles et Moi »",
+    "lien": "https://www.leforum.be/spectacle_202701162000.html",
+    "source": "Le Forum"
+   },
+   {
     "jour": "2027-01-17",
     "h": "17:00",
     "titre": "Dassin chante Dassin"
@@ -424,9 +473,23 @@
     "titre": "Mathieu Stepson"
    },
    {
+    "jour": "2027-01-22",
+    "h": "20:00",
+    "titre": "Damien Gillard - « Rude »",
+    "lien": "https://www.leforum.be/spectacle_202701222000.html",
+    "source": "Le Forum"
+   },
+   {
     "jour": "2027-01-23",
     "h": "21:00",
     "titre": "The Depeche Mode Experience"
+   },
+   {
+    "jour": "2027-01-23",
+    "h": "20:00",
+    "titre": "The Depeche Mode Experience",
+    "lien": "https://www.leforum.be/spectacle_202701232000.html",
+    "source": "Le Forum"
    },
    {
     "jour": "2027-01-24",
@@ -437,6 +500,195 @@
     "jour": "2027-01-27",
     "h": "21:00",
     "titre": "Manon Bril"
+   },
+   {
+    "jour": "2027-01-27",
+    "h": "20:00",
+    "titre": "Manon Bril - 300 000 Ans",
+    "lien": "https://www.leforum.be/spectacle_202701272000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-01-29",
+    "h": "20:00",
+    "titre": "Garou « Solo »",
+    "lien": "https://www.leforum.be/spectacle_202701292000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-01-30",
+    "h": "20:00",
+    "titre": "Casse-Noisette — Ballet et Orchestre",
+    "lien": "https://www.leforum.be/spectacle_202701302000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-01-31",
+    "h": "14:00",
+    "titre": "K-Pop Superstars",
+    "lien": "https://www.leforum.be/spectacle_202701311400.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-02",
+    "h": "20:00",
+    "titre": "Hommage à Pierre Rapsat : Brasero",
+    "lien": "https://www.leforum.be/spectacle_202702022000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-03",
+    "h": "20:00",
+    "titre": "Menopause",
+    "lien": "https://www.leforum.be/spectacle_202702032000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-04",
+    "h": "20:00",
+    "titre": "Tu Aimes Tellement la Vie",
+    "lien": "https://www.leforum.be/spectacle_202702042000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-05",
+    "h": "20:00",
+    "titre": "Tu Aimes Tellement la Vie",
+    "lien": "https://www.leforum.be/spectacle_202702052000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-06",
+    "h": "20:00",
+    "titre": "Verino - Rodéo",
+    "lien": "https://www.leforum.be/spectacle_202702062000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-07",
+    "h": "17:00",
+    "titre": "Tu Aimes Tellement la Vie",
+    "lien": "https://www.leforum.be/spectacle_202702071700.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-10",
+    "h": "20:00",
+    "titre": "Messmer « 13hz » - Dernières Représentations",
+    "lien": "https://www.leforum.be/spectacle_202702102000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-11",
+    "h": "20:00",
+    "titre": "Messmer « 13hz » - Dernières Représentations",
+    "lien": "https://www.leforum.be/spectacle_202702112000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-12",
+    "h": "20:00",
+    "titre": "Edgar-Yves Dans Vigilance",
+    "lien": "https://www.leforum.be/spectacle_202702122000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-13",
+    "h": "20:00",
+    "titre": "Michel Fugain « C'est l'histoire d'une Belle Histoire »",
+    "lien": "https://www.leforum.be/spectacle_202702132000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-15",
+    "h": "20:00",
+    "titre": "Le Cercle des Poètes Disparus",
+    "lien": "https://www.leforum.be/spectacle_202702152000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-18",
+    "h": "20:00",
+    "titre": "Les 4 Sans Voix",
+    "lien": "https://www.leforum.be/spectacle_202702182000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-19",
+    "h": "20:00",
+    "titre": "Blandine Lehout Dans « La Vie de Ta Mère »",
+    "lien": "https://www.leforum.be/spectacle_202702192000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-21",
+    "h": "17:00",
+    "titre": "Un Château de Cartes",
+    "lien": "https://www.leforum.be/spectacle_202702211700.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-25",
+    "h": "20:00",
+    "titre": "Une Heure Trente",
+    "lien": "https://www.leforum.be/spectacle_202702252000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-02-28",
+    "h": "15:00",
+    "titre": "Don Quichotte",
+    "lien": "https://www.leforum.be/spectacle_202702281500.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-03-05",
+    "h": "20:00",
+    "titre": "Rock Orchestra By Candlelight",
+    "lien": "https://www.leforum.be/spectacle_202703052000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-03-08",
+    "h": "20:00",
+    "titre": "Dany Boon - Clown N'est Pas un Metier !!",
+    "lien": "https://www.leforum.be/spectacle_202703082000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-03-10",
+    "h": "20:00",
+    "titre": "Désenchantée – Tribute Mylène Farmer",
+    "lien": "https://www.leforum.be/spectacle_202703102000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-03-11",
+    "h": "20:00",
+    "titre": "Agnès Botty - Release Party",
+    "lien": "https://www.leforum.be/spectacle_202703112000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-03-12",
+    "h": "20:00",
+    "titre": "L’âge Bête",
+    "lien": "https://www.leforum.be/spectacle_202703122000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-03-13",
+    "h": "20:00",
+    "titre": "Les Femmes Ont Toujours Raison",
+    "lien": "https://www.leforum.be/spectacle_202703132000.html",
+    "source": "Le Forum"
+   },
+   {
+    "jour": "2027-03-17",
+    "h": "20:00",
+    "titre": "Hooverphonic",
+    "lien": "https://www.leforum.be/spectacle_202703172000.html",
+    "source": "Le Forum"
    }
   ],
   "horaire": "",
@@ -448,16 +700,15 @@
   "phrase": "Ça bouge au Forum. Et puis la salle est si belle que tu regardes le plafond.",
   "adresse": "Rue Pont-d'Avroy 14, 4000 Liège",
   "source": "https://www.leforum.be/",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "reflektor",
   "nom": "Reflektor",
   "ou": "Place Xavier-Neujean",
   "cat": "concert",
-  "lng": 5.566,
-  "lat": 50.6413,
+  "lng": 5.5681,
+  "lat": 50.64295,
   "x": 325,
   "y": 435,
   "a": "2027-01-29",
@@ -471,6 +722,13 @@
     "jour": "2027-01-16",
     "h": null,
     "titre": "Charles Doré"
+   },
+   {
+    "jour": "2027-01-21",
+    "h": null,
+    "titre": "Charles Doré",
+    "lien": "https://omconcerts.be/concert/charles-dore/",
+    "source": "OM et Reflektor"
    },
    {
     "jour": "2027-01-29",
@@ -487,16 +745,15 @@
   "phrase": "Un concert au Reflektor. Mets des chaussures confortables, tu vas bouger.",
   "adresse": "Place Xavier-Neujean 24, 4000 Liège",
   "source": "https://omconcerts.be/agenda/",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "impression",
   "nom": "L'Impressionnisme, une histoire belge",
   "ou": "La Boverie",
   "cat": "expo",
-  "lng": 5.5765,
-  "lat": 50.6275,
+  "lng": 5.57747,
+  "lat": 50.62747,
   "x": 520,
   "y": 690,
   "a": "2027-03-29",
@@ -547,16 +804,15 @@
     ]
    ]
   },
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "boverie",
   "nom": "Parc de la Boverie",
   "ou": "Entre Meuse et Dérivation",
   "cat": "balade",
-  "lng": 5.5785,
-  "lat": 50.6295,
+  "lng": 5.57781,
+  "lat": 50.62858,
   "x": 545,
   "y": 640,
   "horaire": "Quand tu veux",
@@ -567,16 +823,15 @@
   "phrase": "Un tour à la Boverie, au bord de l'eau. Ça vide la tête, et c'est tout plat.",
   "adresse": "Parc de la Boverie, 4020 Liège",
   "source": "https://quefairealiege.be/ce-week-end/",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "bueren",
   "nom": "Montagne de Bueren",
   "ou": "Hors-Château",
   "cat": "balade",
-  "lng": 5.5795,
-  "lat": 50.6475,
+  "lng": 5.57821,
+  "lat": 50.64735,
   "x": 470,
   "y": 345,
   "horaire": "Quand tu veux",
@@ -587,16 +842,15 @@
   "phrase": "374 marches, et la vue en haut. Le lendemain, c'est tes mollets qui parlent wallon.",
   "adresse": "Montagne de Bueren, 4000 Liège",
   "source": "https://quefairealiege.be/ce-week-end/",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "lequet",
   "nom": "Café Lequet",
   "ou": "Quai sur Meuse 17",
   "cat": "resto",
-  "lng": 5.5775,
-  "lat": 50.644,
+  "lng": 5.57685,
+  "lat": 50.6424,
   "x": 475,
   "y": 415,
   "jours": [
@@ -613,16 +867,15 @@
   "phrase": "Des boulets chez Lequet. La salade, ce sera pour demain.",
   "adresse": "Quai sur Meuse 17, 4000 Liège",
   "source": "https://www.tripadvisor.com/Restaurant_Review-g188655-d741376-Reviews-or30-Cafe_Lequet-Liege_Liege_Province_The_Ardennes_Wallonia.html",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "cine",
   "nom": "Kinepolis",
   "ou": "Rocourt",
   "cat": "cinema",
-  "lng": 5.5385,
-  "lat": 50.6715,
+  "lng": 5.54798,
+  "lat": 50.67277,
   "x": 280,
   "y": 110,
   "horaire": "Séances sur le site",
@@ -634,16 +887,15 @@
   "phrase": "Une toile à Rocourt ? Prends pas le film le plus long, tu vas ronfler.",
   "adresse": "Chaussée de Tongres 200, 4000 Rocourt",
   "source": "https://www.kinepolis.be/fr/",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "puzzle",
   "nom": "8h Puzzles",
   "ou": "Palais des Congrès",
   "cat": "jeux",
-  "lng": 5.582,
-  "lat": 50.628,
+  "lng": 5.5746,
+  "lat": 50.63133,
   "x": 585,
   "y": 745,
   "a": "2027-01-17",
@@ -662,16 +914,15 @@
   "phrase": "Huit heures de puzzle à quatre. Faut aimer les coins, valet.",
   "adresse": "Esplanade de l'Europe 2, 4020 Liège",
   "source": "https://www.chuliege.be/cms/c_219152/fr/8h-puzzles-icab-chaque-piece-compte-chaque-seconde-aussi",
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "tchantches",
   "nom": "Tchantchès et Nanesse",
   "ou": "Rue Grande-Bêche",
   "cat": "resto",
-  "lng": 5.5815,
-  "lat": 50.6413,
+  "lng": 5.58093,
+  "lat": 50.64038,
   "adresse": "Rue Grande-Bêche 35, 4020 Liège",
   "horaire": "Horaires sur le site",
   "prix": "À la carte",
@@ -682,16 +933,15 @@
   "lien": "http://taverne-tchantches.be",
   "x": 515,
   "y": 488,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "nanesse",
   "nom": "Amon Nanesse",
   "ou": "Rue du Stalon",
   "cat": "resto",
-  "lng": 5.576,
-  "lat": 50.6458,
+  "lng": 5.57623,
+  "lat": 50.64481,
   "adresse": "Rue du Stalon 1, 4000 Liège",
   "horaire": "Horaires à confirmer : 04 250 67 83",
   "prix": "À la carte",
@@ -701,16 +951,15 @@
   "source": "https://www.campus.uliege.be/cms/c_9316882/fr/liege-centre-ville-selection-de-restaurants-de-cuisine-liegeoise-ou-regionale",
   "x": 429,
   "y": 381,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "concordia",
   "nom": "Le Concordia",
   "ou": "Rue des Guillemins",
   "cat": "resto",
-  "lng": 5.568,
-  "lat": 50.6262,
+  "lng": 5.56607,
+  "lat": 50.6265,
   "adresse": "Rue des Guillemins 114, 4000 Liège",
   "horaire": "Horaires sur le site",
   "prix": "À la carte",
@@ -721,16 +970,15 @@
   "lien": "https://le-concordia.be/",
   "x": 385,
   "y": 729,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "cafegare",
   "nom": "Grand Café de la Gare",
   "ou": "Gare des Guillemins",
   "cat": "resto",
-  "lng": 5.5672,
-  "lat": 50.6247,
+  "lng": 5.56617,
+  "lat": 50.62455,
   "adresse": "Place des Guillemins 2, 4000 Liège",
   "horaire": "Horaires sur le site",
   "prix": "À la carte",
@@ -741,16 +989,15 @@
   "lien": "https://www.grandcafedelagare.be/",
   "x": 374,
   "y": 752,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "ragot",
   "nom": "Le Dernier Ragot",
   "ou": "Rue des Clarisses",
   "cat": "resto",
-  "lng": 5.5712,
-  "lat": 50.64,
+  "lng": 5.57277,
+  "lat": 50.63938,
   "adresse": "Rue des Clarisses 12, 4000 Liège",
   "horaire": "Horaires sur le site",
   "prix": "À la carte",
@@ -761,8 +1008,7 @@
   "lien": "https://ledernierragot.be/fr",
   "x": 391,
   "y": 543,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "asouhes",
@@ -788,8 +1034,8 @@
   "nom": "Bistrot ArRosé",
   "ou": "Bergerue",
   "cat": "resto",
-  "lng": 5.571,
-  "lat": 50.642,
+  "lng": 5.56984,
+  "lat": 50.64228,
   "adresse": "Bergerue 16, 4000 Liège",
   "horaire": "Midi et soir, brunch le dimanche",
   "prix": "À la carte",
@@ -807,16 +1053,15 @@
   "lien": "https://www.bistrotarrose.be/",
   "x": 404,
   "y": 506,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "kleyer",
   "nom": "Le Kleyer",
   "ou": "Cointe",
   "cat": "resto",
-  "lng": 5.5605,
-  "lat": 50.6205,
+  "lng": 5.56462,
+  "lat": 50.61995,
   "adresse": "Boulevard Gustave Kleyer 2, 4000 Liège",
   "horaire": "Horaires à confirmer avant de venir",
   "prix": "À la carte",
@@ -826,16 +1071,15 @@
   "source": "https://www.petitfute.com/v68444-liege-4000/c1165-restaurants/?page=2",
   "x": 304,
   "y": 859,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "balami",
   "nom": "Balami Thai",
   "ou": "Rue Sohet",
   "cat": "resto",
-  "lng": 5.5655,
-  "lat": 50.6268,
+  "lng": 5.56719,
+  "lat": 50.62734,
   "adresse": "Rue Sohet 27, 4000 Liège",
   "horaire": "Horaires sur le site",
   "prix": "À la carte",
@@ -846,16 +1090,15 @@
   "lien": "https://balamithai.wixsite.com/monsite",
   "x": 364,
   "y": 726,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "cene",
   "nom": "La Cène",
   "ou": "Outremeuse",
   "cat": "resto",
-  "lng": 5.585,
-  "lat": 50.6408,
+  "lng": 5.58225,
+  "lat": 50.64262,
   "adresse": "Rue Ernest de Bavière 1, 4020 Liège",
   "horaire": "Horaires à confirmer avant de venir",
   "prix": "À la carte",
@@ -865,16 +1108,15 @@
   "source": "https://www.thestreetlodge.be/fr/liege/liege-gourmande",
   "x": 565,
   "y": 541,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "bitter",
   "nom": "Bar Bitter",
   "ou": "Rue de la Casquette",
   "cat": "bar",
-  "lng": 5.57,
-  "lat": 50.6427,
+  "lng": 5.56865,
+  "lat": 50.64226,
   "adresse": "Rue de la Casquette 25, 4000 Liège",
   "horaire": "Dès 17 h",
   "prix": "À la carte",
@@ -891,16 +1133,15 @@
   },
   "x": 391,
   "y": 479,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "verre",
   "nom": "Le Verre Bouteille",
   "ou": "Rue de la Casquette",
   "cat": "bar",
-  "lng": 5.5705,
-  "lat": 50.643,
+  "lng": 5.56935,
+  "lat": 50.64259,
   "adresse": "Rue de la Casquette 13, 4000 Liège",
   "horaire": "",
   "prix": "À la carte",
@@ -943,16 +1184,15 @@
   "lien": "http://www.leverrebouteille.be",
   "x": 398,
   "y": 477,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "potaulait",
   "nom": "Le Pot au Lait",
   "ou": "Rue Sœurs-de-Hasque",
   "cat": "bar",
-  "lng": 5.5725,
-  "lat": 50.641,
+  "lng": 5.57329,
+  "lat": 50.64037,
   "adresse": "Rue Sœurs-de-Hasque 9, 4000 Liège",
   "horaire": "Jusqu'à 4 h",
   "prix": "À la carte",
@@ -970,16 +1210,15 @@
   },
   "x": 414,
   "y": 519,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "sugoi",
   "nom": "Sugoï",
   "ou": "Rue Pont-d'Avroy",
   "cat": "bar",
-  "lng": 5.569,
-  "lat": 50.6398,
+  "lng": 5.57068,
+  "lat": 50.64079,
   "adresse": "Rue Pont-d'Avroy 3, 4000 Liège",
   "horaire": "Dès 16 h, jours à confirmer",
   "prix": "À la carte",
@@ -989,16 +1228,15 @@
   "source": "https://www.studiocarre.be/blog/le-blog-du-studio-1/ou-boire-un-verre-dans-le-carre-a-liege-nos-bonnes-adresses-5",
   "x": 354,
   "y": 502,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "peket",
   "nom": "La Maison du Pékèt",
   "ou": "Rue de l'Épée",
   "cat": "bar",
-  "lng": 5.5753,
-  "lat": 50.6454,
+  "lng": 5.57605,
+  "lat": 50.64493,
   "adresse": "Rue de l'Épée 2, 4000 Liège",
   "horaire": "Horaires à confirmer avant de venir",
   "prix": "À la carte",
@@ -1008,8 +1246,7 @@
   "source": "https://www.petitfute.com/v68444-liege-4000/c1169-s-amuser-sortir/c182-bar-cafe/",
   "x": 418,
   "y": 385,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "billie",
@@ -1056,8 +1293,8 @@
   "nom": "Le Lion d'Or",
   "ou": "Place Delcour",
   "cat": "bar",
-  "lng": 5.58,
-  "lat": 50.6372,
+  "lng": 5.5822,
+  "lat": 50.63869,
   "adresse": "Place Delcour 5, 4020 Liège",
   "horaire": "Horaires à confirmer avant de venir",
   "prix": "À la carte",
@@ -1067,16 +1304,15 @@
   "source": "https://www.petitfute.com/v68444-liege-4000/c1169-s-amuser-sortir/c182-bar-cafe/c194-bar-de-quartier/",
   "x": 492,
   "y": 531,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "brasseriec",
   "nom": "Brasserie C",
   "ou": "Impasse des Ursulines",
   "cat": "bar",
-  "lng": 5.5798,
-  "lat": 50.647,
+  "lng": 5.57731,
+  "lat": 50.64751,
   "adresse": "Impasse des Ursulines 14, 4000 Liège",
   "horaire": "Horaires sur le site",
   "prix": "À la carte",
@@ -1087,16 +1323,15 @@
   "lien": "http://www.brasseriec.com/",
   "x": 472,
   "y": 352,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "blaes",
   "nom": "Le Blaes",
   "ou": "Rue Lulay-des-Fèbvres",
   "cat": "bar",
-  "lng": 5.5722,
-  "lat": 50.6425,
+  "lng": 5.57231,
+  "lat": 50.64181,
   "adresse": "Rue Lulay-des-Fèbvres 20, 4000 Liège",
   "horaire": "Horaires sur le site",
   "prix": "À la carte",
@@ -1107,16 +1342,15 @@
   "lien": "https://blaesbar.be",
   "x": 418,
   "y": 501,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "parra",
   "nom": "La Parra",
   "ou": "Chéravoie",
   "cat": "bar",
-  "lng": 5.5735,
-  "lat": 50.6415,
+  "lng": 5.57671,
+  "lat": 50.64261,
   "adresse": "Rue Chéravoie 14, 4000 Liège",
   "horaire": "Horaires sur le site",
   "prix": "À la carte",
@@ -1127,16 +1361,15 @@
   "lien": "https://www.bar-laparra.com/",
   "x": 430,
   "y": 502,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "karaoke",
   "nom": "Studio Carré, karaoké privé",
   "ou": "Rue du Pot-d'Or",
   "cat": "bar",
-  "lng": 5.5693,
-  "lat": 50.6413,
+  "lng": 5.56944,
+  "lat": 50.6416,
   "adresse": "Rue du Pot-d'Or 30, 4000 Liège",
   "horaire": "Sur réservation",
   "prix": "17 € par personne pour 2 h",
@@ -1156,16 +1389,15 @@
   "billets": true,
   "x": 370,
   "y": 490,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "curtius",
   "nom": "Grand Curtius",
   "ou": "Féronstrée",
   "cat": "expo",
-  "lng": 5.5838,
-  "lat": 50.6478,
+  "lng": 5.58353,
+  "lat": 50.64714,
   "adresse": "Féronstrée 136, 4000 Liège",
   "horaire": "",
   "prix": "9 €",
@@ -1216,16 +1448,15 @@
   "gratuit1": true,
   "x": 519,
   "y": 340,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "viewallonne",
   "nom": "Musée de la Vie wallonne",
   "ou": "Cour des Mineurs",
   "cat": "expo",
-  "lng": 5.576,
-  "lat": 50.6465,
+  "lng": 5.57611,
+  "lat": 50.64718,
   "adresse": "Cour des Mineurs, 4000 Liège",
   "horaire": "",
   "prix": "7 €",
@@ -1276,16 +1507,15 @@
   "gratuit1": true,
   "x": 432,
   "y": 372,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "archeo",
   "nom": "Archéoforum",
   "ou": "Place Saint-Lambert",
   "cat": "expo",
-  "lng": 5.5735,
-  "lat": 50.6453,
+  "lng": 5.5739,
+  "lat": 50.64504,
   "adresse": "Place Saint-Lambert, 4000 Liège",
   "horaire": "",
   "prix": "8 €",
@@ -1334,16 +1564,15 @@
   ],
   "x": 403,
   "y": 391,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "tresor",
   "nom": "Trésor de Liège",
   "ou": "Cathédrale Saint-Paul",
   "cat": "expo",
-  "lng": 5.5713,
-  "lat": 50.64,
+  "lng": 5.57152,
+  "lat": 50.64013,
   "adresse": "Rue Bonne-Fortune 6, 4000 Liège",
   "horaire": "",
   "prix": "De 8 à 10 €, à confirmer",
@@ -1394,16 +1623,15 @@
   "gratuit1": true,
   "x": 392,
   "y": 544,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "trinkhall",
   "nom": "Trinkhall Museum",
   "ou": "Parc d'Avroy",
   "cat": "expo",
-  "lng": 5.569,
-  "lat": 50.6355,
+  "lng": 5.56786,
+  "lat": 50.63278,
   "adresse": "Parc d'Avroy, 4000 Liège",
   "horaire": "",
   "prix": "9 €",
@@ -1462,16 +1690,15 @@
   "gratuit1": true,
   "x": 385,
   "y": 620,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "gretry",
   "nom": "Musée Grétry",
   "ou": "Outremeuse",
   "cat": "expo",
-  "lng": 5.5828,
-  "lat": 50.6408,
+  "lng": 5.58364,
+  "lat": 50.64105,
   "adresse": "Rue des Récollets 34, 4020 Liège",
   "horaire": "",
   "prix": "2,25 €",
@@ -1504,16 +1731,15 @@
   "gratuit1": true,
   "x": 541,
   "y": 530,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "mulum",
   "nom": "MULUM, musée du Luminaire",
   "ou": "Rue Mère-Dieu",
   "cat": "expo",
-  "lng": 5.5778,
-  "lat": 50.6467,
+  "lng": 5.57697,
+  "lat": 50.64715,
   "adresse": "Rue Mère-Dieu 2, 4000 Liège",
   "horaire": "",
   "prix": "2,25 €",
@@ -1553,16 +1779,15 @@
   "pasDernierWE": true,
   "x": 457,
   "y": 364,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "aquarium",
   "nom": "Aquarium-Muséum",
   "ou": "Quai Van Beneden",
   "cat": "famille",
-  "lng": 5.579,
-  "lat": 50.6385,
+  "lng": 5.57886,
+  "lat": 50.6389,
   "adresse": "Quai Van Beneden 22, 4020 Liège",
   "horaire": "",
   "prix": "13 €, avec la Maison de la Science",
@@ -1614,16 +1839,15 @@
   "gratuitNote": "Gratuit ce jour-là, sur réservation",
   "x": 482,
   "y": 506,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "marionnettes",
   "nom": "Marionnettes de Tchantchès",
   "ou": "Outremeuse",
   "cat": "famille",
-  "lng": 5.5845,
-  "lat": 50.64,
+  "lng": 5.58143,
+  "lat": 50.63923,
   "adresse": "Rue Surlet 56, 4020 Liège",
   "horaire": "",
   "prix": "De 4 à 5 €",
@@ -1641,16 +1865,15 @@
   "finSaison": "2027-04-30",
   "x": 560,
   "y": 552,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "botanique",
   "nom": "Serres du Jardin botanique",
   "ou": "Rue Fusch",
   "cat": "expo",
-  "lng": 5.569,
-  "lat": 50.63,
+  "lng": 5.56222,
+  "lat": 50.63528,
   "adresse": "Rue Fusch 3, 4000 Liège",
   "horaire": "",
   "prix": "5 €",
@@ -1694,8 +1917,7 @@
   "lien": "https://www.botaniqueliege.be",
   "x": 412,
   "y": 671,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "sarttilman",
@@ -1723,8 +1945,8 @@
   "nom": "Collégiale Saint-Barthélemy",
   "ou": "Place Saint-Barthélemy",
   "cat": "expo",
-  "lng": 5.585,
-  "lat": 50.6483,
+  "lng": 5.58227,
+  "lat": 50.64736,
   "adresse": "Place Saint-Barthélemy, 4000 Liège",
   "horaire": "",
   "prix": "3 €",
@@ -1800,16 +2022,15 @@
   "lien": "https://www.st-barthelemy.be",
   "x": 530,
   "y": 330,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "metallurgie",
   "nom": "Maison de la Métallurgie",
   "ou": "Longdoz",
   "cat": "expo",
-  "lng": 5.588,
-  "lat": 50.6285,
+  "lng": 5.57984,
+  "lat": 50.63077,
   "adresse": "Boulevard Raymond Poincaré 17, 4020 Liège",
   "horaire": "",
   "prix": "12 €",
@@ -1847,8 +2068,7 @@
   "lien": "https://www.mmil.uliege.be",
   "x": 617,
   "y": 693,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "transports",
@@ -1922,8 +2142,8 @@
   "nom": "L'odyssée Jules Verne en Lego",
   "ou": "Gare des Guillemins",
   "cat": "famille",
-  "lng": 5.5665,
-  "lat": 50.6243,
+  "lng": 5.56617,
+  "lat": 50.62455,
   "adresse": "Place des Guillemins 2, 4000 Liège",
   "horaire": "Horaires à confirmer",
   "prix": "Tarif à confirmer",
@@ -1934,8 +2154,7 @@
   "a": "2027-03-07",
   "x": 368,
   "y": 759,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "batte",
@@ -1970,8 +2189,8 @@
   "nom": "Brocante de Saint-Pholien",
   "ou": "Boulevard de la Constitution",
   "cat": "balade",
-  "lng": 5.585,
-  "lat": 50.6432,
+  "lng": 5.58796,
+  "lat": 50.6441,
   "adresse": "Boulevard de la Constitution, 4020 Liège",
   "horaire": "",
   "prix": "Gratuit",
@@ -1990,16 +2209,15 @@
   "montant": 0,
   "x": 549,
   "y": 464,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "puces",
   "nom": "Petites Puces de Saint-Gilles",
   "ou": "Boulevard Louis Hillier",
   "cat": "balade",
-  "lng": 5.558,
-  "lat": 50.633,
+  "lng": 5.548,
+  "lat": 50.63085,
   "adresse": "Boulevard Louis Hillier, 4000 Liège",
   "horaire": "",
   "prix": "Gratuit",
@@ -2018,8 +2236,7 @@
   "montant": 0,
   "x": 262,
   "y": 635,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "coteaux",
@@ -2046,8 +2263,8 @@
   "nom": "Gare des Guillemins",
   "ou": "Guillemins",
   "cat": "balade",
-  "lng": 5.5662,
-  "lat": 50.6244,
+  "lng": 5.56617,
+  "lat": 50.62455,
   "adresse": "Place des Guillemins 2, 4000 Liège",
   "horaire": "Quand tu veux",
   "prix": "Gratuit",
@@ -2058,16 +2275,15 @@
   "montant": 0,
   "x": 365,
   "y": 758,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "objectif",
   "nom": "Soirée jeux chez Objectif Jeux",
   "ou": "Rue Édouard-Remouchamps",
   "cat": "jeux",
-  "lng": 5.5855,
-  "lat": 50.6352,
+  "lng": 5.58338,
+  "lat": 50.63484,
   "adresse": "Rue Édouard-Remouchamps 2, 4020 Liège",
   "horaire": "",
   "prix": "Tarif à confirmer",
@@ -2091,16 +2307,15 @@
   },
   "x": 555,
   "y": 569,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "getout",
   "nom": "Get Out, escape game",
   "ou": "Avenue Blonden",
   "cat": "jeux",
-  "lng": 5.572,
-  "lat": 50.6315,
+  "lng": 5.57146,
+  "lat": 50.62806,
   "adresse": "Avenue Blonden 72, 4000 Liège",
   "horaire": "Sur réservation : 04 222 20 32",
   "prix": "Tarif à confirmer",
@@ -2110,16 +2325,15 @@
   "source": "https://visitwallonia.be/fr-be/content/escape-game-au-coeur-de-la-cite-ardente-get-out-liege",
   "x": 444,
   "y": 644,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "square",
   "nom": "The Square",
   "ou": "Boulevard de la Sauvenière",
   "cat": "jeux",
-  "lng": 5.568,
-  "lat": 50.641,
+  "lng": 5.56684,
+  "lat": 50.64124,
   "adresse": "Boulevard de la Sauvenière 136B, 4000 Liège",
   "horaire": "Horaires à confirmer avant de venir",
   "prix": "Tarif à confirmer",
@@ -2129,16 +2343,15 @@
   "source": "https://www.petitfute.com/d2736-liege/c1169-s-amuser-sortir/c1046-billard-bowling-casino/c1443-escape-game/",
   "x": 348,
   "y": 475,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "oprl",
   "nom": "Orchestre Philharmonique",
   "ou": "Salle Philharmonique",
   "cat": "concert",
-  "lng": 5.5733,
-  "lat": 50.6368,
+  "lng": 5.57062,
+  "lat": 50.63521,
   "adresse": "Boulevard Piercot 25, 4000 Liège",
   "horaire": "",
   "prix": "Tarifs sur le site",
@@ -2148,7 +2361,7 @@
   "source": "https://www.oprl.be/en/concerts?_hashtags=710",
   "lien": "https://www.oprl.be/fr/concerts",
   "billets": true,
-  "a": "2027-01-23",
+  "a": "2027-02-27",
   "seances": [
    {
     "jour": "2027-01-08",
@@ -2168,23 +2381,113 @@
     "titre": "Beethoven, l'Héroïque"
    },
    {
+    "jour": "2027-01-16",
+    "h": "16:00",
+    "titre": "Beethoven, L'Héroïque",
+    "lien": "https://www.oprl.be/fr/concerts/beethoven-lheroique-samedi",
+    "source": "Orchestre Philharmonique"
+   },
+   {
+    "jour": "2027-01-17",
+    "h": "16:00",
+    "titre": "Un violoncelle en Italie",
+    "lien": "https://www.oprl.be/fr/concerts/un-violoncelle-en-italie",
+    "source": "Orchestre Philharmonique"
+   },
+   {
     "jour": "2027-01-23",
     "h": "20:00",
     "titre": "Dobrawa Czocher"
+   },
+   {
+    "jour": "2027-01-24",
+    "h": "16:00",
+    "titre": "Anna Vinnitskaya",
+    "lien": "https://www.oprl.be/fr/concerts/anna-vinnitskaya",
+    "source": "Orchestre Philharmonique"
+   },
+   {
+    "jour": "2027-02-04",
+    "h": "20:00",
+    "titre": "OPRL+ciné-concert : Chaplin, Les temps modernes",
+    "lien": "https://www.oprl.be/fr/concerts/oprlcine-concert-chaplin-les-temps-modernes",
+    "source": "Orchestre Philharmonique"
+   },
+   {
+    "jour": "2027-02-12",
+    "h": "20:00",
+    "titre": "Mongolie : Tengerton",
+    "lien": "https://www.oprl.be/fr/concerts/mongolie-tengerton",
+    "source": "Orchestre Philharmonique"
+   },
+   {
+    "jour": "2027-02-14",
+    "h": "16:00",
+    "titre": "Mozart et le Piano Enchanté",
+    "lien": "https://www.oprl.be/fr/concerts/mozart-et-le-piano-enchante",
+    "source": "Orchestre Philharmonique"
+   },
+   {
+    "jour": "2027-02-16",
+    "h": "12:30",
+    "titre": "Le piano au cœur des cordes",
+    "lien": "https://www.oprl.be/fr/concerts/le-piano-au-coeur-des-cordes",
+    "source": "Orchestre Philharmonique"
+   },
+   {
+    "jour": "2027-02-17",
+    "h": "18:30",
+    "titre": "Enigma",
+    "lien": "https://www.oprl.be/fr/concerts/enigma-mercredi",
+    "source": "Orchestre Philharmonique"
+   },
+   {
+    "jour": "2027-02-18",
+    "h": "18:30",
+    "titre": "Enigma (Séance supplémentaire)",
+    "lien": "https://www.oprl.be/fr/concerts/enigma-jeudi",
+    "source": "Orchestre Philharmonique"
+   },
+   {
+    "jour": "2027-02-21",
+    "h": "16:00",
+    "titre": "L'étroit mousquetaire",
+    "lien": "https://www.oprl.be/fr/concerts/letroit-mousquetaire",
+    "source": "Orchestre Philharmonique"
+   },
+   {
+    "jour": "2027-02-26",
+    "h": "20:00",
+    "titre": "Chostakovitch, Concerto n° 1",
+    "lien": "https://www.oprl.be/fr/concerts/chostakovitch-concerto-ndeg-1",
+    "source": "Orchestre Philharmonique"
+   },
+   {
+    "jour": "2027-02-27",
+    "h": "10:00",
+    "titre": "Visite guidée de la Salle Philharmonique",
+    "lien": "https://www.oprl.be/fr/concerts/visite-guidee-de-la-salle-philharmonique-02-27",
+    "source": "Orchestre Philharmonique"
+   },
+   {
+    "jour": "2027-02-27",
+    "h": "20:00",
+    "titre": "Bach : Voyage à Lübeck",
+    "lien": "https://www.oprl.be/fr/concerts/bach-voyage-lubeck",
+    "source": "Orchestre Philharmonique"
    }
   ],
   "x": 423,
   "y": 557,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "opera",
   "nom": "Opéra Royal de Wallonie",
   "ou": "Place de l'Opéra",
   "cat": "concert",
-  "lng": 5.5708,
-  "lat": 50.6435,
+  "lng": 5.57134,
+  "lat": 50.64363,
   "adresse": "Place de l'Opéra 1, 4000 Liège",
   "horaire": "",
   "prix": "Tarifs sur le site",
@@ -2239,8 +2542,7 @@
   ],
   "x": 401,
   "y": 464,
-  "verifie": "2027-01-01",
-  "approx": true
+  "verifie": "2027-01-01"
  },
  {
   "id": "om",
@@ -2248,11 +2550,10 @@
   "ou": "Seraing",
   "adresse": "Quai Louva 1, 4100 Seraing",
   "cat": "concert",
-  "lng": 5.509,
-  "lat": 50.6145,
+  "lng": 5.53646,
+  "lat": 50.60736,
   "x": 60,
   "y": 1010,
-  "approx": true,
   "horaire": "Heure sur le site",
   "prix": "Tarifs sur le site",
   "duree": 2.5,
@@ -2261,7 +2562,101 @@
   "source": "https://omconcerts.be/agenda/",
   "lien": "https://omconcerts.be/agenda/",
   "billets": true,
-  "seances": [],
+  "seances": [
+   {
+    "jour": "2027-01-08",
+    "h": null,
+    "titre": "Blind-test de l’OM: spécial 90s",
+    "prix": "Complet",
+    "lien": "https://omconcerts.be/concert/blind-test-de-lom-special-90s-2/",
+    "source": "OM et Reflektor"
+   },
+   {
+    "jour": "2027-01-13",
+    "h": null,
+    "titre": "Etienne Daho Joue Pop Satori et Eden",
+    "prix": "Complet",
+    "lien": "https://omconcerts.be/concert/etienne-daho-joue-pop-satori-et-eden/",
+    "source": "OM et Reflektor"
+   },
+   {
+    "jour": "2027-01-27",
+    "h": null,
+    "titre": "Bertrand Belin",
+    "lien": "https://omconcerts.be/concert/bertrand-belin/",
+    "source": "OM et Reflektor"
+   },
+   {
+    "jour": "2027-01-28",
+    "h": "19:00",
+    "titre": "Marguerite",
+    "lien": "https://omconcerts.be/concert/marguerite-2/",
+    "source": "OM et Reflektor"
+   }
+  ],
+  "verifie": "2027-01-01",
+  "a": "2027-01-28"
+ },
+ {
+  "id": "auto-jean-marc-onkelinx-musicologue",
+  "nom": "Jean-Marc ONKELINX, musicologue",
+  "ou": "Théâtre de Liège",
+  "cat": "theatre",
+  "lng": 5.57481,
+  "lat": 50.64071,
+  "x": 455,
+  "y": 470,
+  "adresse": "Place du 20-Août 16, 4000 Liège",
+  "horaire": "",
+  "prix": "15€",
+  "duree": 1.5,
+  "humeur": "content",
+  "phrase": "Il y a du nouveau au théâtre. Ça te changera de ton divan.",
+  "source": "https://www.afliege.be/evenement/22-02-jean-marc-onkelinx-musicologue/",
+  "lien": "https://www.afliege.be/evenement/22-02-jean-marc-onkelinx-musicologue/",
+  "billets": true,
+  "a": "2027-02-22",
+  "seances": [
+   {
+    "jour": "2027-02-22",
+    "h": "18:00",
+    "titre": "Jean-Marc ONKELINX, musicologue",
+    "prix": "15€",
+    "lien": "https://www.afliege.be/evenement/22-02-jean-marc-onkelinx-musicologue/",
+    "source": "Alliance française de Liège"
+   }
+  ],
+  "verifie": "2027-01-01"
+ },
+ {
+  "id": "auto-pierre-assouline-journaliste-chroniqueur",
+  "nom": "Pierre ASSOULINE, journaliste chroniqueur radio",
+  "ou": "Théâtre de Liège",
+  "cat": "theatre",
+  "lng": 5.57481,
+  "lat": 50.64071,
+  "x": 455,
+  "y": 470,
+  "adresse": "Place du 20-Août 16, 4000 Liège",
+  "horaire": "",
+  "prix": "15€",
+  "duree": 1.5,
+  "humeur": "content",
+  "phrase": "Il y a du nouveau au théâtre. Ça te changera de ton divan.",
+  "source": "https://www.afliege.be/evenement/16-03-mardi-pierre-assouline-journaliste-chroniqueur-radio/",
+  "lien": "https://www.afliege.be/evenement/16-03-mardi-pierre-assouline-journaliste-chroniqueur-radio/",
+  "billets": true,
+  "a": "2027-03-16",
+  "seances": [
+   {
+    "jour": "2027-03-16",
+    "h": "18:00",
+    "titre": "Pierre ASSOULINE, journaliste chroniqueur radio",
+    "prix": "15€",
+    "lien": "https://www.afliege.be/evenement/16-03-mardi-pierre-assouline-journaliste-chroniqueur-radio/",
+    "source": "Alliance française de Liège"
+   }
+  ],
   "verifie": "2027-01-01"
  }
 ]
