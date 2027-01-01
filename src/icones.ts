@@ -1,2 +1,2 @@
-import { Clapperboard, Drama, Footprints, Gift, Hourglass, LayoutGrid, Music, Palette, Puzzle, TentTree, Utensils, Wine } from 'lucide-react';
-export const ICONES: Record<string, typeof Puzzle> = { balade: Footprints, resto: Utensils, cinema: Clapperboard, theatre: Drama, concert: Music, expo: Palette, jeux: Puzzle, famille: TentTree, ephemere: Hourglass, bar: Wine, gratuit: Gift, tout: LayoutGrid };
+import { Clapperboard, Drama, Footprints, Gift, Heart, Hourglass, LayoutGrid, Music, Palette, Puzzle, TentTree, Utensils, Wine } from 'lucide-react';
+export const ICONES: Record<string, typeof Puzzle> = { direct: Heart, balade: Footprints, resto: Utensils, cinema: Clapperboard, theatre: Drama, concert: Music, expo: Palette, jeux: Puzzle, famille: TentTree, ephemere: Hourglass, bar: Wine, gratuit: Gift, tout: LayoutGrid };

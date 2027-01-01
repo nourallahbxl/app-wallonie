@@ -28,7 +28,7 @@ export default function CarteVraie({ style, points, actif, trajet, teintes, choi
   const cle = groupes.map(g => g.tete.id).join();
   useEffect(() => {
     const m = carte.current; if (!m) return; const e: Record<string, HTMLElement> = {};
-    const ms = groupes.map(({ tete: p }) => { const d = document.createElement('div'); e[p.id] = d; if (p.presse || p.rang) d.style.zIndex = '2'; return new maplibregl.Marker({ element: d, anchor: 'bottom-left' }).setLngLat([p.lng, p.lat]).addTo(m); });
+    const ms = groupes.map(({ tete: p }) => { const d = document.createElement('div'); e[p.id] = d; if (p.presse || p.rang || p.bat) d.style.zIndex = '2'; return new maplibregl.Marker({ element: d, anchor: 'bottom-left' }).setLngLat([p.lng, p.lat]).addTo(m); });
     setEls(e); return () => ms.forEach(x => x.remove());
   }, [cle]);
   const cible = points.find(p => p.id === actif);
@@ -39,5 +39,5 @@ export default function CarteVraie({ style, points, actif, trajet, teintes, choi
   }, [actif]);
   const ligne = useMemo(() => JSON.stringify(trajet.map(p => [p.lng, p.lat])), [trajet]);
   useEffect(() => { if (!prete) return; const pts = JSON.parse(ligne); (carte.current?.getSource('soiree') as GeoJSONSource)?.setData({ type: 'FeatureCollection', features: pts.length > 1 ? [{ type: 'Feature', properties: {}, geometry: { type: 'LineString', coordinates: pts } }] : [] }); }, [ligne, prete]);
-  return <><div ref={boite} className="!absolute inset-0" style={{ background: teintes.sol }} />{groupes.map(({ tete: p, membres }) => els[p.id] && createPortal(membres.length > 1 ? <Paquet n={membres.length} ouvrir={() => lister(membres.map(m => m.id))} /> : <Repere p={p} actif={p.id === actif} choisir={() => choisir(p.id)} />, els[p.id], p.id))}</>;
+  return <><div ref={boite} className="!absolute inset-0" style={{ background: teintes.sol }} />{groupes.map(({ tete: p, membres }) => els[p.id] && createPortal(membres.length > 1 ? <Paquet n={membres.length} bat={p.bat} ouvrir={() => lister(membres.map(m => m.id))} /> : <Repere p={p} actif={p.id === actif} choisir={() => choisir(p.id)} />, els[p.id], p.id))}</>;
 }

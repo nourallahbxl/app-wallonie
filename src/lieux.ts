@@ -61,3 +61,14 @@ export const derouler = (ls: Lieu[], j: string, debut: number) => {
   });
   return { etapes, fin: t };
 };
+/** Où en est un événement, maintenant ? Les restos et musées ouverts toute l'année ne comptent pas. « h » en heures, 20.5 = 20 h 30.
+    La fin d'une séance est estimée avec la durée de la fiche. Après minuit, la soirée de la veille compte encore. */
+export const direct = (l: Lieu, j: string, h: number): { etat: 'direct' } | { etat: 'bientot'; minutes: number } | null => {
+  let bientot: number | null = null;
+  for (const [jour, t] of [[j, h], [plus(j, -1), h + 24]] as const) {
+    if (!dispo(l, jour)) continue;
+    if (l.seances || l.hebdo) for (const s of seancesDu(l, jour)) { if (!s.h) continue; const d = nb(s.h), m = Math.round((d - t) * 60); if (m <= 0 && t < d + l.duree) return { etat: 'direct' }; if (m > 0 && m <= 60) bientot = Math.min(bientot ?? 60, m); }
+    else if (l.a && ouvertures(l, jour)?.some(([a, b]) => t >= a && t < b)) return { etat: 'direct' };
+  }
+  return bientot === null ? null : { etat: 'bientot', minutes: bientot };
+};

@@ -15,3 +15,10 @@ number-flow-react { --number-flow-char-height: .9em; }
 .maplibregl-map { font: inherit !important; }
 .maplibregl-ctrl-bottom-left { bottom: 84px !important; }
 .maplibregl-marker:has([aria-pressed="true"]) { z-index: 3 !important; }
+/* Battement des lieux où il se passe quelque chose maintenant. La pointe du repère ne bouge pas. */
+@keyframes battre { 0%, 44%, 100% { transform: scale(1) } 10% { transform: scale(1.2) } 20% { transform: scale(1.02) } 30% { transform: scale(1.13) } }
+@keyframes onde { 0%, 8% { transform: scale(.7); opacity: .65 } 75%, 100% { transform: scale(2.1); opacity: 0 } }
+.coeur { width: 0; height: 0; transform-origin: 0 0; animation: battre 1.5s ease-in-out infinite; }
+.onde { position: absolute; left: 0; bottom: 0; width: 44px; height: 44px; border-radius: 50%; background: var(--onde, #c4122f); animation: onde 1.5s ease-out infinite; pointer-events: none; }
+.coeur-seul { animation: battre 1.5s ease-in-out infinite; }
+@media (prefers-reduced-motion: reduce) { .coeur, .coeur-seul { animation: none } .onde { animation: none; transform: scale(1.35); opacity: .35 } }

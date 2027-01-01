@@ -12,6 +12,7 @@ export function Carte(p: { points: Point[]; actif: string | null; trajet: Point[
     const gl = (() => { try { return !!document.createElement('canvas').getContext('webgl2'); } catch { return false; } })();
     (gl ? fetch(STYLE, { signal: c.signal }).then(r => r.ok ? r.json() : null) : Promise.resolve(null)).catch(() => null).then(s => { clearTimeout(t); setStyle(s); p.signaler(!s); });
   }, []);
+  useEffect(() => { document.documentElement.style.setProperty('--onde', teintes === NUIT ? '#ffd21f' : '#c4122f'); }, [teintes]);
   if (style === undefined) return <div className="absolute inset-0" style={{ background: teintes.sol }} />;
   return style ? <Suspense fallback={<div className="absolute inset-0" style={{ background: teintes.sol }} />}><CarteVraie {...p} style={style} teintes={teintes} /></Suspense> : <CarteDessinee {...p} teintes={teintes} />;
 }

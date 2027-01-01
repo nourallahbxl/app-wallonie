@@ -2,7 +2,7 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { AnimatePresence, motion, MotionConfig } from 'motion/react';
 import NumberFlow from '@number-flow/react';
-import { X } from 'lucide-react';
+import { Heart, X } from 'lucide-react';
 import { Route } from '@/registry/icons/route';
 import { Carte } from './carte/Carte';
 import type { Point } from './carte/Repere';
@@ -12,15 +12,17 @@ import { Billet, Feuille, Liste, Question, Soiree } from './Feuilles';
 import { Compagnon, idees, Tete } from './Compagnon';
 import { Atelier } from './Atelier';
 import { DJOSEF, garderAvatar, lireAvatar, type Avatar } from './avatar';
-import { badge, CATS, dispo, gratuit, LIEUX, nomDu, prixDu, prochain, quand, seancesDu, type Lieu } from './lieux';
+import { badge, CATS, direct, dispo, gratuit, LIEUX, nomDu, prixDu, prochain, quand, seancesDu, type Lieu } from './lieux';
 import { court, date, iso, long, plus } from './dates';
 import { pose, sortie, vif } from './courbes';
 import './style.css';
 const CLE = 'djosef-soiree-v1';
 type Garde = { jour: string; ids: string[]; debut: number };
+const maintenant = () => { const d = new Date(); return d.getHours() + d.getMinutes() / 60; };
 function App() {
-  const [auj, setAuj] = useState(() => iso(new Date()));
-  useEffect(() => { const t = setInterval(() => setAuj(iso(new Date())), 60e3); return () => clearInterval(t); }, []);
+  const [auj, setAuj] = useState(() => iso(new Date())), [h, setH] = useState(maintenant);
+  const maj = () => { setAuj(iso(new Date())); setH(maintenant()); };
+  useEffect(() => { const t = setInterval(maj, 30e3); document.addEventListener('visibilitychange', maj); return () => { clearInterval(t); document.removeEventListener('visibilitychange', maj); }; }, []);
   const garde = useRef<Garde | null>((() => { try { const g = JSON.parse(localStorage.getItem(CLE)!); return g && g.jour >= iso(new Date()) && Array.isArray(g.ids) ? g : null; } catch { return null; } })()).current;
   const [jour, setJour] = useState(garde?.ids.length ? garde.jour : auj), [ids, setIds] = useState<string[]>(garde?.ids.filter(i => LIEUX.some(l => l.id === i)) ?? []), [debut, setDebut] = useState(garde?.debut ?? 18);
   const [actif, setActif] = useState<string | null>(null), [ouvert, setOuvert] = useState<null | 'volet' | 'compagnon' | 'soiree' | 'billet' | 'question' | 'liste' | 'atelier'>(null), [filtre, setFiltre] = useState('tout'), [liste, setListe] = useState<string[]>([]), [secours, setSecours] = useState(false);
@@ -30,7 +32,9 @@ function App() {
   const bande = useRef<HTMLDivElement>(null);
   useEffect(() => { bande.current?.querySelector('[aria-pressed=true]')?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); }, [jour]);
   const choisis = ids.map(i => LIEUX.find(l => l.id === i)!), lieu = LIEUX.find(l => l.id === actif);
-  const points: Point[] = useMemo(() => LIEUX.filter(l => dispo(l, jour) && (filtre === 'tout' || ids.includes(l.id) || l.id === actif || (filtre === 'gratuit' ? gratuit(l, jour) : l.cat === filtre))).map(l => ({ id: l.id, nom: nomDu(l, jour), cat: l.cat, lng: l.lng, lat: l.lat, x: l.x, y: l.y, rang: ids.indexOf(l.id) + 1, presse: !!badge(l, auj) && l.a! <= plus(auj, 3) })), [jour, ids, auj, filtre, actif]);
+  const vivants = useMemo(() => new Set(jour === auj ? LIEUX.filter(l => direct(l, auj, h)?.etat === 'direct').map(l => l.id) : []), [jour, auj, h]), moment = lieu && jour === auj ? direct(lieu, auj, h) : null;
+  useEffect(() => { if (filtre === 'direct' && !vivants.size) setFiltre('tout'); }, [vivants, filtre]);
+  const points: Point[] = useMemo(() => LIEUX.filter(l => dispo(l, jour) && (filtre === 'tout' || ids.includes(l.id) || l.id === actif || (filtre === 'direct' ? vivants.has(l.id) : filtre === 'gratuit' ? gratuit(l, jour) : l.cat === filtre))).map(l => ({ id: l.id, nom: nomDu(l, jour), cat: l.cat, lng: l.lng, lat: l.lat, x: l.x, y: l.y, rang: ids.indexOf(l.id) + 1, presse: !!badge(l, auj) && l.a! <= plus(auj, 3), bat: vivants.has(l.id) })), [jour, ids, auj, filtre, actif, vivants]);
   const trajet = useMemo(() => ids.map(i => points.find(p => p.id === i)).filter((p): p is Point => !!p), [ids, points]);
   const aller = (l: Lieu, j = jour) => { setJour(j); setActif(l.id); setOuvert(null); };
   const b = lieu && badge(lieu, auj), dedans = !!lieu && ids.includes(lieu.id), lien = lieu && (seancesDu(lieu, jour)[0]?.lien ?? lieu.lien);
@@ -45,11 +49,12 @@ function App() {
       </div>
     </div>
     <div role="group" aria-label="Filtrer" className="sans-barre absolute inset-x-0 top-[76px] z-[4] flex gap-1.5 overflow-x-auto px-3 py-1">
-      {[{ id: 'tout', nom: 'Tout' }, { id: 'gratuit', nom: 'Gratuit' }, ...CATS.filter(c => c.id !== 'ephemere').map(c => ({ id: c.id as string, nom: c.court ?? c.nom }))].filter(c => c.id === 'tout' || c.id === filtre || LIEUX.some(l => dispo(l, jour) && (c.id === 'gratuit' ? gratuit(l, jour) : l.cat === c.id))).map(c => { const I = ICONES[c.id], a = filtre === c.id; return <button key={c.id} aria-pressed={a} onClick={() => { setFiltre(c.id); setActif(null); }} className="flex h-11 shrink-0 items-center gap-1.5 rounded-full border-2 border-[#2a0a10] px-3 text-[15px] font-bold" style={{ background: a ? '#2a0a10' : '#fff', color: a ? '#fff' : '#2a0a10' }}><I size={17} aria-hidden />{c.nom}</button>; })}
+      {[{ id: 'tout', nom: 'Tout' }, ...(vivants.size ? [{ id: 'direct', nom: 'En ce moment' }] : []), { id: 'gratuit', nom: 'Gratuit' }, ...CATS.filter(c => c.id !== 'ephemere').map(c => ({ id: c.id as string, nom: c.court ?? c.nom }))].filter(c => c.id === 'tout' || c.id === 'direct' || c.id === filtre || LIEUX.some(l => dispo(l, jour) && (c.id === 'gratuit' ? gratuit(l, jour) : l.cat === c.id))).map(c => { const I = ICONES[c.id], a = filtre === c.id; return <button key={c.id} aria-pressed={a} onClick={() => { setFiltre(c.id); setActif(null); }} className="flex h-11 shrink-0 items-center gap-1.5 rounded-full border-2 border-[#2a0a10] px-3 text-[15px] font-bold" style={{ background: a ? '#2a0a10' : '#fff', color: a ? '#fff' : '#2a0a10' }}><I size={17} aria-hidden className={c.id === 'direct' ? 'coeur-seul' : undefined} />{c.nom}</button>; })}
     </div>
     {secours && <p className="absolute left-3 top-[130px] z-[4] m-0 rounded-lg bg-[#2a0a10]/80 px-2 py-1 text-[13px] text-white">Carte simplifiée</p>}
     <div className="absolute inset-x-3 bottom-3 z-[5]">
       <AnimatePresence mode="popLayout">{lieu && <motion.article key={lieu.id} initial={{ y: 40, opacity: 0 }} animate={{ y: 0, opacity: 1 }} exit={{ y: 24, opacity: 0, transition: sortie }} transition={pose} className="relative mb-3 rounded-[20px] bg-white p-4">
+        {moment && <span className="mb-1.5 mr-1.5 inline-flex items-center gap-1.5 rounded-md bg-[#c4122f] px-2 py-0.5 text-[15px] font-bold text-white"><Heart size={14} fill="#fff" aria-hidden className="coeur-seul" />{moment.etat === 'direct' ? 'En ce moment' : `Commence dans ${moment.minutes} min`}</span>}
         {b && <span className="mb-1.5 inline-block rounded-md bg-[#ffd21f] px-2 py-0.5 text-[15px] font-bold">{b}</span>}
         <h2 className="titre m-0 pr-10 text-[21px]">{nomDu(lieu, jour)}</h2>
         <p className="m-0 mt-1.5">{nomDu(lieu, jour) !== lieu.nom ? `${lieu.nom}, ` : ''}{lieu.ou}</p>
