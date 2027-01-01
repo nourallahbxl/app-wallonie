@@ -1,0 +1,15 @@
+name: Essai de collecte
+on: { push: { branches: [lecteurs] } }
+permissions: { contents: read }
+jobs:
+  essai:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with: { node-version: 22 }
+      - run: node scripts/collecter.mjs
+      - run: node scripts/geocoder.mjs
+      - run: cat rapport.md && echo "@@@FICHES" && node -e 'console.log(JSON.stringify(JSON.parse(require("fs").readFileSync("src/donnees/fiches.json")).filter(l=>l.seances||!l.semaine).map(l=>[l.id,l.nom,l.lat,l.lng,!!l.approx,(l.seances||[]).map(s=>s.jour.slice(5)+" "+s.h+" "+(s.titre||"")).join(" | ")])))'
+      - run: |
+          node -e 'fetch("https://www.oprl.be/fr/concerts",{headers:{"user-agent":"djosef-agenda/1.0 (+https://github.com/nourallahbxl/app-wallonie)"}}).then(r=>r.text()).then(t=>{t=t.replace(/\s+/g," ");const i=t.indexOf("/fr/concerts/",t.indexOf("gbl-calendar"));console.log("@@@O",t.slice(i-900,i+2500))})'

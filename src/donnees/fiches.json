@@ -2241,5 +2241,27 @@
   "y": 464,
   "verifie": "2027-01-01",
   "approx": true
+ },
+ {
+  "id": "om",
+  "nom": "OM",
+  "ou": "Seraing",
+  "adresse": "Quai Louva 1, 4100 Seraing",
+  "cat": "concert",
+  "lng": 5.509,
+  "lat": 50.6145,
+  "x": 60,
+  "y": 1010,
+  "approx": true,
+  "horaire": "Heure sur le site",
+  "prix": "Tarifs sur le site",
+  "duree": 2.5,
+  "humeur": "surpris",
+  "phrase": "L'OM à Seraing. Mets des bouchons d'oreilles, et danse quand même.",
+  "source": "https://omconcerts.be/agenda/",
+  "lien": "https://omconcerts.be/agenda/",
+  "billets": true,
+  "seances": [],
+  "verifie": "2027-01-01"
  }
 ]
