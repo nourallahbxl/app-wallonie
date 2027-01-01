@@ -20,3 +20,8 @@ Une ligne dans `scripts/sources.json`. Types : `tribe` (WordPress, The Events Ca
 - `src/avatar.ts` : les pièces, les couleurs, les caractères et leurs phrases. Pour ajouter une coiffure, ajoute son nom ici puis son dessin dans `src/Perso.tsx`.
 - `src/Perso.tsx` : les dessins, une couche par pièce, sur une grille de 240 x 240. C'est ici que la vraie caricature prendra place.
 - `src/Atelier.tsx` : l'écran de création. Le compagnon est gardé sur le téléphone, sous `djosef-avatar-v1`.
+
+## Les photos
+
+- `src/donnees/photos.json` relie chaque lieu à une image de `public/photos/`, avec son auteur et sa licence. Elles viennent de Wikimedia Commons : le crédit est obligatoire, il s'affiche quand on touche la photo.
+- `illu: true` signale une photo d'illustration, pas le lieu exact. Remplace-les par les vraies dès que tu en as, avec l'accord du patron ou en les prenant toi-même.

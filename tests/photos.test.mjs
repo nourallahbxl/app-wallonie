@@ -1,0 +1,3 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import fs from 'node:fs';
+const P = JSON.parse(fs.readFileSync(new URL('../src/donnees/photos.json', import.meta.url)));
+test('photos : fichier, auteur et licence libre', () => { for (const [k, i] of Object.entries(P.images)) { assert.ok(fs.existsSync(new URL(`../public/photos/${k}.webp`, import.meta.url)), k); assert.ok(i.auteur && i.page.startsWith('https://commons.wikimedia.org/'), k); assert.match(i.licence, /^(CC0|CC BY(-SA)? |Public domain|PDM)/); } for (const k of [...Object.values(P.lieux).map(x => x.p), ...Object.values(P.adresses)]) assert.ok(P.images[k], k); });

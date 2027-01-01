@@ -1,0 +1,554 @@
+{
+ "images": {
+  "lumieres-3": {
+   "auteur": "Jean-Etienne Minh-Duy Poirrier",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Skating_rink_in_Li%C3%A8ge.jpg"
+  },
+  "lumieres-7": {
+   "auteur": "Sally V",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Christmas_market_in_Li%C3%A8ge_2019.jpg"
+  },
+  "theatreliege-0": {
+   "auteur": "Quentin Lowagie / Klow",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:L%27%C3%89mulation_(Th%C3%A9%C3%A2tre_de_la_Place),_Li%C3%A8ge.jpg"
+  },
+  "forum-0": {
+   "auteur": "CrucialFriend",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Le_Forum_en_2012.JPG"
+  },
+  "boverie-2": {
+   "auteur": "FrDr",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:La_Boverie_Li%C3%A8ge.jpg"
+  },
+  "boverie-6": {
+   "auteur": "John Samuel",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Exterior_view_of_La_Boverie_07.jpg"
+  },
+  "bueren-7": {
+   "auteur": "Berthold Werner",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_BW_2019-08-17_15-15-41.jpg"
+  },
+  "tchantches-0": {
+   "auteur": "Hoebele",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_Outremeuse_taverne_Tchantches-Nanesse_6.jpg"
+  },
+  "peket-1": {
+   "auteur": "Hoebele",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Maison_du_Peket_Li%C3%A8ge.jpg"
+  },
+  "guillemins-3": {
+   "auteur": "Maex Kr",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Bahnhof_Li%C3%A8ge_Guillemins_(160858743).jpeg"
+  },
+  "guillemins-4": {
+   "auteur": "Nenea hartia",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:15.02.2020.Li%C3%A8ge-Guillemins_train_station_02.jpg"
+  },
+  "marche-7": {
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_place_du_March%C3%A9_(07).jpg"
+  },
+  "potaulait-0": {
+   "auteur": "Qwertzu111111",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Belgium_photographs_taken_on_2025-04-12;_2025_in_Li%C3%A8ge;_Rue_Soeurs_de_Hasque_(Li%C3%A8ge).jpg"
+  },
+  "biere-0": {
+   "auteur": "Dominic Nelson",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brasserie_C,_Li%C3%A8ge.jpg"
+  },
+  "carre-5": {
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20101111_liege181_potdor.JPG"
+  },
+  "curtius-0": {
+   "auteur": "Choinowski",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Palais_Curtius_Li%C3%A8ge_2017.jpg"
+  },
+  "viewallonne-1": {
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_Mus%C3%A9e_de_la_Vie_wallonne,_Cour_des_Mineurs_(02).jpg"
+  },
+  "archeo-2": {
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_Arch%C3%A9oforum_(39).jpg"
+  },
+  "mulum-1": {
+   "auteur": "Vitaly Volkov/Волков Виталий Сергеевич (Kneiphof)",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:MULUM14.jpg"
+  },
+  "marionnettes-0": {
+   "auteur": "Hoebele",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge_Outremeuse_Museum_Tchantch%C3%A8s.jpg"
+  },
+  "madmusee-2": {
+   "auteur": "Trinkhall museum",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Files_fichier_15175_trinkhall-museum-2-c-p-schyns-sofam_(3).jpg"
+  },
+  "musgretry-4": {
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20190609_liege012.jpg"
+  },
+  "botanique-1": {
+   "auteur": "MDub",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:Serres_du_jardin_botanique.JPG"
+  },
+  "sarttilman-1": {
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20170422_047_liege_sart_tilman.jpg"
+  },
+  "barthelemy-5": {
+   "auteur": "Nenea hartia",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Collegiate_Saint_Bartholomew,_Li%C3%A8ge.01.jpg"
+  },
+  "transports-5": {
+   "auteur": "Alf van Beem",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:1908_Motrice_114,_Mashinen_Fabrik_Augsburg_N%C3%BCremberg_(M.A.N.),_TRAMWAYS_EST-OUEST_DE_LIEGE_ET_EXTENSIONS_(E.O.).JPG"
+  },
+  "meuse-7": {
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20150809_liege106.JPG"
+  },
+  "brocante-0": {
+   "auteur": "Rebexho",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brocante_St_Pholien.jpg"
+  },
+  "coteaux-3": {
+   "auteur": "Romaine",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge-Citadelle_de_Li%C3%A8ge_(13).jpg"
+  },
+  "salle-3": {
+   "auteur": "Zinneke at lb.wikipedia",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "page": "https://commons.wikimedia.org/wiki/File:UergelPhilharmonieL%C3%A9ck.jpg"
+  },
+  "opera-0": {
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Li%C3%A8ge,_Th%C3%A9atre_Royal03.jpg"
+  },
+  "tresor-0": {
+   "auteur": "Trésor de Liège",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Seconde_salle_de_l%27exposition_au_Tr%C3%A9sor_de_la_cath%C3%A9drale_de_Li%C3%A8ge_(2022).jpg"
+  },
+  "aquarium-0": {
+   "auteur": "Raimond Spekking",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Aquarium_et_mus%C3%A9e_de_zoologie_-_front_-_Liege.jpg"
+  },
+  "metallurgie-1": {
+   "auteur": "Musée MMIL",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Fa%C3%A7ade_MMIL_2020_-_%C2%A9V._Gawra,_MMIL.jpg"
+  },
+  "cirque-4": {
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20120804_barvaux01.JPG"
+  },
+  "etuve-0": {
+   "auteur": "Photo: Andreas Praefcke",
+   "licence": "CC BY 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Augsburg_Parktheater_Goeggingen_Vorhang.jpg"
+  },
+  "om-4": {
+   "auteur": "Julie, Dave, & Family",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Concert_Confetti.jpg"
+  },
+  "boulets-0": {
+   "auteur": "Marianne Casamance",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boulets_%C3%A0_la_li%C3%A9geoise_1.jpg"
+  },
+  "boulets-2": {
+   "auteur": "Marianne Casamance",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Boulets_%C3%A0_la_li%C3%A9geoise_2.jpg"
+  },
+  "cine-0": {
+   "auteur": "JordySchaap",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Kinepolis.jpg"
+  },
+  "puzzle-1": {
+   "auteur": "AnRo0002",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:20171106Puzzle1.jpg"
+  },
+  "nanesse-5": {
+   "auteur": "Anthony171180",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Photo_Bar_Maison_duPeket.jpg"
+  },
+  "brasserie-3": {
+   "auteur": "Marliesdeboeck",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brussel_-_Greenwich_-_Interieur.jpg"
+  },
+  "vin-2": {
+   "auteur": "Maria Eklind",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Wine_glasses_in_the_bar_(Explored_2016-05-29)_-_Flickr_-_Maria_Eklind.jpg"
+  },
+  "cointe-5": {
+   "auteur": "Jean Housen",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:20100810_liege07.jpg"
+  },
+  "thai-7": {
+   "auteur": "Photograph by Mike Peel (www.mikepeel.net).",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:At_London_2026_0422.jpg"
+  },
+  "outremeuse-3": {
+   "auteur": "Kleon3",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2014_Li%C3%A8ge,_Outremeuse_(02).jpg"
+  },
+  "cocktail-3": {
+   "auteur": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Refreshing_cocktail_served_in_a_glass_with_a_slice_of_citrus_and_ice_on_a_vibrant_bar_background.jpg"
+  },
+  "vin-0": {
+   "auteur": "Missvain",
+   "licence": "CC BY 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Parkside_Wine_Bar_-_November_2023_-_Sarah_Stierch_01.jpg"
+  },
+  "cocktail-0": {
+   "auteur": "Shixart1985",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Elegant_cocktail_garnished_with_citrus_twist_presented_in_a_stylish_glass_on_a_wooden_bar.jpg"
+  },
+  "danse-3": {
+   "auteur": "terri_bateman",
+   "licence": "CC BY 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:-365_mirrorBall_Mar07_(25846816685).jpg"
+  },
+  "brasserie-0": {
+   "auteur": "ChristineV",
+   "licence": "CC BY-SA 3.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Brasserie_du_Parc_3.jpg"
+  },
+  "cocktail-1": {
+   "auteur": "www.Pixel.la Free Stock Photos",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Alcohol-bar-glass-shooters_(24218636552).jpg"
+  },
+  "lego-7": {
+   "auteur": "Famartin",
+   "licence": "CC BY-SA 4.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "page": "https://commons.wikimedia.org/wiki/File:2026-07-22_19_53_47_A_small_single-room_lego_structure_with_roof_within_Kids_Empire_Warminster_in_Warminster_Township,_Bucks_County,_Pennsylvania.jpg"
+  },
+  "jeux-3": {
+   "auteur": "Erasyl Balkybek",
+   "licence": "Public domain",
+   "licenceUrl": null,
+   "page": "https://commons.wikimedia.org/wiki/File:Togyzkumalak.jpg"
+  },
+  "enigme-6": {
+   "auteur": "Huskyherz",
+   "licence": "CC0",
+   "licenceUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "page": "https://commons.wikimedia.org/wiki/File:Combination-lock-254923_1920.jpg"
+  },
+  "enigme-5": {
+   "auteur": "Joe Haupt from USA",
+   "licence": "CC BY-SA 2.0",
+   "licenceUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "page": "https://commons.wikimedia.org/wiki/File:Antique_Kenton_Toys_(Kenton_Ohio)_Cast_Iron_Radio_Bank_with_Combination_Lock_(8495308881).jpg"
+  }
+ },
+ "lieux": {
+  "patinoire": {
+   "p": "lumieres-3"
+  },
+  "lumieres": {
+   "p": "lumieres-7"
+  },
+  "cirque": {
+   "p": "cirque-4",
+   "illu": true
+  },
+  "etuve": {
+   "p": "etuve-0",
+   "illu": true
+  },
+  "forum": {
+   "p": "forum-0"
+  },
+  "reflektor": {
+   "p": "om-4",
+   "illu": true
+  },
+  "impression": {
+   "p": "boverie-2"
+  },
+  "boverie": {
+   "p": "boverie-6"
+  },
+  "bueren": {
+   "p": "bueren-7"
+  },
+  "lequet": {
+   "p": "boulets-0",
+   "illu": true
+  },
+  "cine": {
+   "p": "cine-0",
+   "illu": true
+  },
+  "puzzle": {
+   "p": "puzzle-1",
+   "illu": true
+  },
+  "tchantches": {
+   "p": "tchantches-0"
+  },
+  "nanesse": {
+   "p": "nanesse-5",
+   "illu": true
+  },
+  "concordia": {
+   "p": "boulets-2",
+   "illu": true
+  },
+  "cafegare": {
+   "p": "guillemins-4"
+  },
+  "ragot": {
+   "p": "brasserie-3",
+   "illu": true
+  },
+  "asouhes": {
+   "p": "marche-7"
+  },
+  "arrose": {
+   "p": "vin-2",
+   "illu": true
+  },
+  "kleyer": {
+   "p": "cointe-5",
+   "illu": true
+  },
+  "balami": {
+   "p": "thai-7",
+   "illu": true
+  },
+  "cene": {
+   "p": "outremeuse-3",
+   "illu": true
+  },
+  "bitter": {
+   "p": "cocktail-3",
+   "illu": true
+  },
+  "verre": {
+   "p": "vin-0",
+   "illu": true
+  },
+  "potaulait": {
+   "p": "potaulait-0"
+  },
+  "sugoi": {
+   "p": "cocktail-0",
+   "illu": true
+  },
+  "peket": {
+   "p": "peket-1"
+  },
+  "billie": {
+   "p": "danse-3",
+   "illu": true
+  },
+  "liondor": {
+   "p": "brasserie-0",
+   "illu": true
+  },
+  "brasseriec": {
+   "p": "biere-0"
+  },
+  "blaes": {
+   "p": "brasserie-0",
+   "illu": true
+  },
+  "parra": {
+   "p": "cocktail-1",
+   "illu": true
+  },
+  "karaoke": {
+   "p": "carre-5"
+  },
+  "curtius": {
+   "p": "curtius-0"
+  },
+  "viewallonne": {
+   "p": "viewallonne-1"
+  },
+  "archeo": {
+   "p": "archeo-2"
+  },
+  "tresor": {
+   "p": "tresor-0"
+  },
+  "trinkhall": {
+   "p": "madmusee-2"
+  },
+  "gretry": {
+   "p": "musgretry-4"
+  },
+  "mulum": {
+   "p": "mulum-1"
+  },
+  "aquarium": {
+   "p": "aquarium-0"
+  },
+  "marionnettes": {
+   "p": "marionnettes-0"
+  },
+  "botanique": {
+   "p": "botanique-1"
+  },
+  "sarttilman": {
+   "p": "sarttilman-1"
+  },
+  "barthelemy": {
+   "p": "barthelemy-5"
+  },
+  "metallurgie": {
+   "p": "metallurgie-1"
+  },
+  "transports": {
+   "p": "transports-5"
+  },
+  "julesverne": {
+   "p": "lego-7",
+   "illu": true
+  },
+  "batte": {
+   "p": "meuse-7"
+  },
+  "pholien": {
+   "p": "brocante-0"
+  },
+  "puces": {
+   "p": "brocante-0",
+   "illu": true
+  },
+  "coteaux": {
+   "p": "coteaux-3"
+  },
+  "guillemins": {
+   "p": "guillemins-3"
+  },
+  "objectif": {
+   "p": "jeux-3",
+   "illu": true
+  },
+  "getout": {
+   "p": "enigme-6",
+   "illu": true
+  },
+  "square": {
+   "p": "enigme-5",
+   "illu": true
+  },
+  "oprl": {
+   "p": "salle-3"
+  },
+  "opera": {
+   "p": "opera-0"
+  },
+  "om": {
+   "p": "om-4",
+   "illu": true
+  }
+ },
+ "adresses": {
+  "Place du 20-Août 16, 4000 Liège": "theatreliege-0"
+ }
+}
