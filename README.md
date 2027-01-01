@@ -32,3 +32,9 @@ Une ligne dans `scripts/sources.json`. Types : `tribe` (WordPress, The Events Ca
 - Une erreur sur un resto ? Corrige-la sur openstreetmap.org : elle reviendra toute seule. Ou ajoute une fiche à la main dans `fiches.json`, elle passe avant.
 - **Halal** : l'étiquette n'apparaît que si une source publique l'annonce (`HALAL` dans `scripts/restos.mjs`, ou OpenStreetMap). Ne jamais la déduire du type de cuisine.
 - Les sous-catégories sont dans `src/cuisines.ts`.
+
+## Sortir à plusieurs
+
+- `src/ensemble.ts` : profil, critères, calcul d'affinité dans les deux sens et lien d'invitation. Aucune donnée ne part sur un serveur : l'invitation tient dans l'adresse, après le `#`.
+- `src/Ensemble.tsx` : les écrans Inviter, Une invitation, Mon profil et Me montrer dispo.
+- Avant d'ouvrir « Me montrer dispo » au public : comptes vérifiés, signalement et blocage, accord explicite sur les données, et lieu montré seulement après un double accord.

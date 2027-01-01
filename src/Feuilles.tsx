@@ -36,7 +36,7 @@ function Ligne({ e, i, jour, retirer }: { e: Etape; i: number; jour: string; ret
     <div className="min-w-0 flex-1"><p className="m-0 font-bold leading-tight">{n}</p><p className="m-0 text-[15px] leading-snug" style={{ color: e.souci ? '#b00f29' : undefined }}>{e.souci ?? (e.flou ? 'Horaire à vérifier' : e.l.ou)}</p></div>
     <button aria-label={`Retirer ${n}`} onClick={retirer} className="grid h-11 w-11 shrink-0 place-items-center"><X size={18} /></button></li>;
 }
-export function Soiree({ ls, jour, debut, setDebut, ranger, valider }: { ls: Lieu[]; jour: string; debut: number; setDebut: (h: number) => void; ranger: (l: Lieu[]) => void; valider: () => void }) {
+export function Soiree({ ls, jour, debut, setDebut, ranger, inviter, valider }: { inviter: () => void; ls: Lieu[]; jour: string; debut: number; setDebut: (h: number) => void; ranger: (l: Lieu[]) => void; valider: () => void }) {
   const { etapes, fin } = derouler(ls, jour, debut), f = Math.round(fin * 60) % 1440, inconnus = ls.filter(l => l.montant === undefined && !gratuit(l, jour)).length;
   if (!ls.length) return <p className="m-0">Rien pour l'instant. Touche un lieu sur la carte, puis « Ajouter ».</p>;
   return <>
@@ -49,7 +49,7 @@ export function Soiree({ ls, jour, debut, setDebut, ranger, valider }: { ls: Lie
       <div className="rounded-2xl bg-[#ffe88f] p-3"><p className="m-0 text-[15px]">Budget connu</p><span className="titre text-[28px]"><NumberFlow value={Math.round(ls.reduce((s, l) => s + (gratuit(l, jour) ? 0 : l.montant ?? 0), 0))} suffix=" €" /></span>{inconnus > 0 && <p className="m-0 text-sm">{inconnus} prix à vérifier</p>}</div>
       <div className="rounded-2xl bg-[#ffe88f] p-3"><p className="m-0 text-[15px]">Fin vers</p><NumberFlowGroup><span className="titre text-[28px]"><NumberFlow value={Math.floor(f / 60)} /><NumberFlow value={f % 60} prefix=":" format={{ minimumIntegerDigits: 2 }} /></span></NumberFlowGroup><p className="m-0 text-sm">Trajets non comptés</p></div>
     </div>
-    <button disabled={etapes.some(e => e.souci)} onClick={valider} className="btn w-full bg-[#c4122f] text-white disabled:opacity-50">C'est parti</button></>;
+    <div className="flex gap-2"><button onClick={inviter} className="btn flex-1 bg-[#ffd21f]">Inviter</button><button disabled={etapes.some(e => e.souci)} onClick={valider} className="btn flex-1 bg-[#c4122f] text-white disabled:opacity-50">C'est parti</button></div></>;
 }
 export function Billet({ ls, jour, debut }: { ls: Lieu[]; jour: string; debut: number }) {
   const [ok, setOk] = useState(false), w = Math.min(340, innerWidth - 64), e = derouler(ls, jour, debut).etapes;

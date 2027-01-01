@@ -1,6 +1,6 @@
 import { useEffect, useRef, useState } from 'react';
 import { AnimatePresence, motion } from 'motion/react';
-import { MessageCircleQuestion } from 'lucide-react';
+import { MessageCircleQuestion, UserRound } from 'lucide-react';
 import { badge, CATS, FILMS, LIEUX, nomDu, prochain, quand, type Lieu } from './lieux';
 import { compter, deCuisine, nomCuisine } from './cuisines';
 import { ICONES } from './icones';
@@ -16,7 +16,7 @@ export function Trois({ ouvert, basculer }: { ouvert: boolean; basculer: () => v
       <motion.line x1="3" x2="23" initial={false} animate={ouvert ? { y1: 22, y2: 4 } : { y1: 21, y2: 21 }} transition={vif} />
     </svg></button>;
 }
-export function Volet({ auj, jour, fermer, aller, question, surCarte, a, sien, atelier }: { a: Avatar; sien: boolean; atelier: () => void; surCarte: (c: string | null) => void; auj: string; jour: string; fermer: () => void; aller: (l: Lieu, j: string) => void; question: () => void }) {
+export function Volet({ auj, jour, fermer, aller, question, profil, surCarte, a, sien, atelier }: { a: Avatar; sien: boolean; atelier: () => void; surCarte: (c: string | null) => void; profil: () => void; auj: string; jour: string; fermer: () => void; aller: (l: Lieu, j: string) => void; question: () => void }) {
   const [vue, setVue] = useState<string | null>('ephemere'), [cuisine, setCuisine] = useState<string | null>(null), r = useRef<HTMLElement>(null);
   useEffect(() => { r.current?.focus(); const k = (e: KeyboardEvent) => e.key === 'Escape' && fermer(); addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, []);
   const futurs = LIEUX.map(l => ({ l, j: prochain(l, jour) ?? prochain(l, auj) })).filter((x): x is { l: Lieu; j: string } => !!x.j).sort((a, b) => a.j.localeCompare(b.j));
@@ -38,5 +38,6 @@ export function Volet({ auj, jour, fermer, aller, question, surCarte, a, sien, a
             {(c.id === 'resto' ? cuisine ? futurs.filter(x => deCuisine(x.l, cuisine)).sort((a, b) => a.l.nom.localeCompare(b.l.nom, 'fr')) : c.ls.filter(x => !x.l.osm) : c.ls).map(({ l, j }) => { const b = badge(l, auj); return <button key={l.id} onClick={() => aller(l, j)} className="min-h-12 rounded-2xl bg-white px-3.5 py-2.5 text-left leading-tight text-[#2a0a10]">{b && <span className="mb-1 inline-block rounded-md bg-[#ffd21f] px-1.5 py-0.5 text-sm font-bold">{b}</span>}<strong className="block">{nomDu(l, j)}</strong><span className="text-[15px]">{l.a || l.seances ? `${long(j)}${l.seances && quand(l, j) ? ', ' + quand(l, j) : ''}` : j === jour ? l.ou : `${l.ou}. Prochain jour : ${long(j)}`}</span></button>; })}
           </div></motion.div>}</AnimatePresence></motion.div>; })}
         <button onClick={question} className="mt-2 flex min-h-14 w-full items-center gap-3 border-t-2 border-white/30 px-5 text-left text-[18px] font-bold"><MessageCircleQuestion size={24} aria-hidden />La question du jour</button>
+        <button onClick={profil} className="flex min-h-14 w-full items-center gap-3 px-5 text-left text-[18px] font-bold"><UserRound size={24} aria-hidden />Mon profil</button>
       </div></motion.nav></>;
 }

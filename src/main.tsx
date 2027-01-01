@@ -12,6 +12,8 @@ import { Billet, Feuille, Liste, Question, Soiree } from './Feuilles';
 import { Compagnon, idees, Tete } from './Compagnon';
 import { Atelier } from './Atelier';
 import { Grande, Vignette } from './Photo';
+import { Disponible, Inviter, MonProfil, Recue } from './Ensemble';
+import { garderCriteres, garderProfil, lireLien, lireProfil, type Profil } from './ensemble';
 import { DJOSEF, garderAvatar, lireAvatar, type Avatar } from './avatar';
 import { badge, CATS, direct, dispo, gratuit, LIEUX, nomDu, ouvert as estOuvert, prixDu, prochain, quand, seancesDu, type Lieu } from './lieux';
 import { compter, deCuisine, estResto, nomCuisine } from './cuisines';
@@ -27,10 +29,12 @@ function App() {
   useEffect(() => { const t = setInterval(maj, 30e3); document.addEventListener('visibilitychange', maj); return () => { clearInterval(t); document.removeEventListener('visibilitychange', maj); }; }, []);
   const garde = useRef<Garde | null>((() => { try { const g = JSON.parse(localStorage.getItem(CLE)!); return g && g.jour >= iso(new Date()) && Array.isArray(g.ids) ? g : null; } catch { return null; } })()).current;
   const [jour, setJour] = useState(garde?.ids.length ? garde.jour : auj), [ids, setIds] = useState<string[]>(garde?.ids.filter(i => LIEUX.some(l => l.id === i)) ?? []), [debut, setDebut] = useState(garde?.debut ?? 18);
-  const [actif, setActif] = useState<string | null>(null), [ouvert, setOuvert] = useState<null | 'volet' | 'compagnon' | 'soiree' | 'billet' | 'question' | 'liste' | 'atelier' | 'photo'>(null), [filtre, setFiltre] = useState('tout'), [liste, setListe] = useState<string[]>([]), [secours, setSecours] = useState(false);
+  const [actif, setActif] = useState<string | null>(null), [ouvert, setOuvert] = useState<null | 'volet' | 'compagnon' | 'soiree' | 'billet' | 'question' | 'liste' | 'atelier' | 'photo' | 'inviter' | 'recue' | 'profil' | 'dispo'>(null), [filtre, setFiltre] = useState('tout'), [liste, setListe] = useState<string[]>([]), [secours, setSecours] = useState(false);
   useEffect(() => { try { localStorage.setItem(CLE, JSON.stringify({ jour, ids, debut })); } catch { /* non gardé */ } }, [jour, ids, debut]);
   useEffect(() => { if (jour < auj) setJour(auj); }, [auj]);
   const [mien, setMien] = useState<Avatar | null>(lireAvatar), a = mien ?? DJOSEF;
+  const [profil, setProfil] = useState<Profil | null>(lireProfil), [suite, setSuite] = useState<'dispo' | null>(null), [invit, setInvit] = useState<ReturnType<typeof lireLien>>(null);
+  useEffect(() => { const ouvrir = () => { const i = lireLien(location.hash, id => LIEUX.some(l => l.id === id), iso(new Date())); if (!i) return; setInvit(i); setActif(null); setOuvert('recue'); history.replaceState(null, '', location.pathname + location.search); }; ouvrir(); addEventListener('hashchange', ouvrir); return () => removeEventListener('hashchange', ouvrir); }, []);
   const bande = useRef<HTMLDivElement>(null);
   useEffect(() => { bande.current?.querySelector('[aria-pressed=true]')?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); }, [jour]);
   const choisis = ids.map(i => LIEUX.find(l => l.id === i)!), lieu = LIEUX.find(l => l.id === actif);
@@ -41,6 +45,7 @@ function App() {
   const trajet = useMemo(() => ids.map(i => points.find(p => p.id === i)).filter((p): p is Point => !!p), [ids, points]);
   const aller = (l: Lieu, j = jour) => { setJour(j); setActif(l.id); setOuvert(null); };
   const b = lieu && badge(lieu, auj), dedans = !!lieu && ids.includes(lieu.id), lien = lieu && (seancesDu(lieu, jour)[0]?.lien ?? lieu.lien);
+  const feuille = ouvert && !['volet', 'compagnon', 'atelier'].includes(ouvert) && (ouvert !== 'photo' || lieu);
   return <main className="relative mx-auto h-dvh w-full max-w-[520px] overflow-hidden">
     <h1 className="sr-only">Djôsèf, sortir à Liège</h1>
     <Carte points={points} actif={actif} trajet={trajet} choisir={setActif} lister={l => { setListe(l); setOuvert('liste'); }} signaler={setSecours} />
@@ -83,12 +88,16 @@ function App() {
         <Tete a={a} appeler={() => { setActif(null); setOuvert('compagnon'); }} signe={idees(jour, auj).some(l => badge(l, auj) && l.a! <= plus(auj, 2))} />
       </div>
     </div>
-    <AnimatePresence>{ouvert === 'volet' && <Volet key="v" auj={auj} jour={jour} fermer={() => setOuvert(null)} aller={aller} question={() => setOuvert('question')} surCarte={c => { setFiltre('resto'); setCuisine(c); setOuverts(false); setActif(null); setOuvert(null); }} a={a} sien={!!mien} atelier={() => setOuvert('atelier')} />}</AnimatePresence>
+    <AnimatePresence>{ouvert === 'volet' && <Volet key="v" auj={auj} jour={jour} fermer={() => setOuvert(null)} aller={aller} question={() => setOuvert('question')} profil={() => { setSuite(null); setOuvert('profil'); }} surCarte={c => { setFiltre('resto'); setCuisine(c); setOuverts(false); setActif(null); setOuvert(null); }} a={a} sien={!!mien} atelier={() => setOuvert('atelier')} />}</AnimatePresence>
     <AnimatePresence>{ouvert === 'compagnon' && <Compagnon key="c" a={a} sien={!!mien} atelier={() => setOuvert('atelier')} jour={jour} auj={auj} fermer={() => setOuvert(null)} montrer={l => aller(l, prochain(l, jour) ?? jour)} />}</AnimatePresence>
     <AnimatePresence>
-      {(ouvert === 'soiree' || ouvert === 'billet' || ouvert === 'question' || ouvert === 'liste' || (ouvert === 'photo' && lieu)) && <motion.div key="f" aria-hidden onClick={() => setOuvert(null)} className="absolute inset-0 z-10 bg-[#2a0a10]/60" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: sortie }} />}
-      {(ouvert === 'soiree' || ouvert === 'billet' || ouvert === 'question' || ouvert === 'liste' || (ouvert === 'photo' && lieu)) && <Feuille key={ouvert} titre={{ soiree: 'Ma soirée', billet: 'Ton programme', question: 'La question du jour', liste: `${liste.length} adresses ici`, photo: lieu?.nom ?? '' }[ouvert]} fermer={() => setOuvert(null)}>
-        {ouvert === 'photo' ? <Grande l={lieu!} /> : ouvert === 'soiree' ? <Soiree ls={choisis} jour={jour} debut={debut} setDebut={setDebut} ranger={l => setIds(l.map(x => x.id))} valider={() => setOuvert('billet')} /> : ouvert === 'billet' ? <Billet ls={choisis} jour={jour} debut={debut} /> : ouvert === 'liste' ? <Liste ls={liste.map(i => LIEUX.find(l => l.id === i)!)} jour={jour} aller={l => aller(l)} /> : <Question a={a} />}
+      {feuille && <motion.div key="f" aria-hidden onClick={() => setOuvert(null)} className="absolute inset-0 z-10 bg-[#2a0a10]/60" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: sortie }} />}
+      {feuille && <Feuille key={ouvert} titre={{ soiree: 'Ma soirée', billet: 'Ton programme', question: 'La question du jour', liste: `${liste.length} adresses ici`, photo: lieu?.nom ?? '', inviter: 'Inviter', recue: 'Une invitation', profil: 'Mon profil', dispo: 'Me montrer dispo' }[ouvert as string]!} fermer={() => setOuvert(null)}>
+        {ouvert === 'inviter' ? <Inviter ls={choisis} jour={jour} debut={debut} avatar={mien} profil={profil} dispo={() => { if (profil) setOuvert('dispo'); else { setSuite('dispo'); setOuvert('profil'); } }} />
+          : ouvert === 'recue' && invit ? <Recue i={invit} ls={typeof invit === 'string' ? [] : invit.ids.map(x => LIEUX.find(l => l.id === x)!)} remplace={ids.length > 0} garder={() => { if (typeof invit === 'string') return; setJour(invit.jour); setIds(invit.ids); setDebut(invit.debut); setOuvert('soiree'); }} />
+          : ouvert === 'profil' ? <MonProfil p={profil} garder={p => { garderProfil(p); setProfil(p); setOuvert(suite); setSuite(null); }} effacer={() => { garderProfil(null); garderCriteres(null); setProfil(null); setOuvert(null); }} />
+          : ouvert === 'dispo' && profil ? <Disponible ls={choisis} jour={jour} debut={debut} profil={profil} avatar={a} modifier={() => { setSuite('dispo'); setOuvert('profil'); }} garder={garderCriteres} />
+          : ouvert === 'photo' ? <Grande l={lieu!} /> : ouvert === 'soiree' ? <Soiree ls={choisis} jour={jour} debut={debut} setDebut={setDebut} ranger={l => setIds(l.map(x => x.id))} inviter={() => setOuvert('inviter')} valider={() => setOuvert('billet')} /> : ouvert === 'billet' ? <Billet ls={choisis} jour={jour} debut={debut} /> : ouvert === 'liste' ? <Liste ls={liste.map(i => LIEUX.find(l => l.id === i)!)} jour={jour} aller={l => aller(l)} /> : <Question a={a} />}
       </Feuille>}
     </AnimatePresence>
     <AnimatePresence>{ouvert === 'atelier' && <Atelier key="a" depart={mien} fermer={() => setOuvert(null)} garder={x => { garderAvatar(x); setMien(x); setOuvert('compagnon'); }} reprendre={() => { garderAvatar(null); setMien(null); setOuvert(null); }} />}</AnimatePresence>
