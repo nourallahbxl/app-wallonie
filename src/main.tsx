@@ -10,6 +10,8 @@ import { Trois, Volet } from './Volet';
 import { ICONES } from './icones';
 import { Billet, Feuille, Liste, Question, Soiree } from './Feuilles';
 import { Compagnon, idees, Tete } from './Compagnon';
+import { Atelier } from './Atelier';
+import { DJOSEF, garderAvatar, lireAvatar, type Avatar } from './avatar';
 import { badge, CATS, dispo, gratuit, LIEUX, nomDu, prixDu, prochain, quand, seancesDu, type Lieu } from './lieux';
 import { court, date, iso, long, plus } from './dates';
 import { pose, sortie, vif } from './courbes';
@@ -21,9 +23,10 @@ function App() {
   useEffect(() => { const t = setInterval(() => setAuj(iso(new Date())), 60e3); return () => clearInterval(t); }, []);
   const garde = useRef<Garde | null>((() => { try { const g = JSON.parse(localStorage.getItem(CLE)!); return g && g.jour >= iso(new Date()) && Array.isArray(g.ids) ? g : null; } catch { return null; } })()).current;
   const [jour, setJour] = useState(garde?.ids.length ? garde.jour : auj), [ids, setIds] = useState<string[]>(garde?.ids.filter(i => LIEUX.some(l => l.id === i)) ?? []), [debut, setDebut] = useState(garde?.debut ?? 18);
-  const [actif, setActif] = useState<string | null>(null), [ouvert, setOuvert] = useState<null | 'volet' | 'compagnon' | 'soiree' | 'billet' | 'question' | 'liste'>(null), [filtre, setFiltre] = useState('tout'), [liste, setListe] = useState<string[]>([]), [secours, setSecours] = useState(false);
+  const [actif, setActif] = useState<string | null>(null), [ouvert, setOuvert] = useState<null | 'volet' | 'compagnon' | 'soiree' | 'billet' | 'question' | 'liste' | 'atelier'>(null), [filtre, setFiltre] = useState('tout'), [liste, setListe] = useState<string[]>([]), [secours, setSecours] = useState(false);
   useEffect(() => { try { localStorage.setItem(CLE, JSON.stringify({ jour, ids, debut })); } catch { /* non gardé */ } }, [jour, ids, debut]);
   useEffect(() => { if (jour < auj) setJour(auj); }, [auj]);
+  const [mien, setMien] = useState<Avatar | null>(lireAvatar), a = mien ?? DJOSEF;
   const bande = useRef<HTMLDivElement>(null);
   useEffect(() => { bande.current?.querySelector('[aria-pressed=true]')?.scrollIntoView({ inline: 'center', block: 'nearest', behavior: 'smooth' }); }, [jour]);
   const choisis = ids.map(i => LIEUX.find(l => l.id === i)!), lieu = LIEUX.find(l => l.id === actif);
@@ -60,17 +63,18 @@ function App() {
       </motion.article>}</AnimatePresence>
       <div className="flex items-center justify-between">
         <button onClick={() => setOuvert('soiree')} aria-label={`Ma soirée, ${ids.length} étape${ids.length > 1 ? 's' : ''}`} className="flex h-14 items-center gap-2 rounded-full bg-[#ffd21f] px-5 font-bold"><Route key={ids.length} size={22} animate={ids.length > 0} />Ma soirée{ids.length > 0 && <NumberFlow value={ids.length} />}</button>
-        <Tete appeler={() => { setActif(null); setOuvert('compagnon'); }} signe={idees(jour, auj).some(l => badge(l, auj) && l.a! <= plus(auj, 2))} />
+        <Tete a={a} appeler={() => { setActif(null); setOuvert('compagnon'); }} signe={idees(jour, auj).some(l => badge(l, auj) && l.a! <= plus(auj, 2))} />
       </div>
     </div>
-    <AnimatePresence>{ouvert === 'volet' && <Volet key="v" auj={auj} jour={jour} fermer={() => setOuvert(null)} aller={aller} question={() => setOuvert('question')} />}</AnimatePresence>
-    <AnimatePresence>{ouvert === 'compagnon' && <Compagnon key="c" jour={jour} auj={auj} fermer={() => setOuvert(null)} montrer={l => aller(l, prochain(l, jour) ?? jour)} />}</AnimatePresence>
+    <AnimatePresence>{ouvert === 'volet' && <Volet key="v" auj={auj} jour={jour} fermer={() => setOuvert(null)} aller={aller} question={() => setOuvert('question')} a={a} sien={!!mien} atelier={() => setOuvert('atelier')} />}</AnimatePresence>
+    <AnimatePresence>{ouvert === 'compagnon' && <Compagnon key="c" a={a} sien={!!mien} atelier={() => setOuvert('atelier')} jour={jour} auj={auj} fermer={() => setOuvert(null)} montrer={l => aller(l, prochain(l, jour) ?? jour)} />}</AnimatePresence>
     <AnimatePresence>
       {(ouvert === 'soiree' || ouvert === 'billet' || ouvert === 'question' || ouvert === 'liste') && <motion.div key="f" aria-hidden onClick={() => setOuvert(null)} className="absolute inset-0 z-10 bg-[#2a0a10]/60" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0, transition: sortie }} />}
       {(ouvert === 'soiree' || ouvert === 'billet' || ouvert === 'question' || ouvert === 'liste') && <Feuille key={ouvert} titre={{ soiree: 'Ma soirée', billet: 'Ton programme', question: 'La question du jour', liste: `${liste.length} sorties ici` }[ouvert]} fermer={() => setOuvert(null)}>
-        {ouvert === 'soiree' ? <Soiree ls={choisis} jour={jour} debut={debut} setDebut={setDebut} ranger={l => setIds(l.map(x => x.id))} valider={() => setOuvert('billet')} /> : ouvert === 'billet' ? <Billet ls={choisis} jour={jour} debut={debut} /> : ouvert === 'liste' ? <Liste ls={liste.map(i => LIEUX.find(l => l.id === i)!)} jour={jour} aller={l => aller(l)} /> : <Question />}
+        {ouvert === 'soiree' ? <Soiree ls={choisis} jour={jour} debut={debut} setDebut={setDebut} ranger={l => setIds(l.map(x => x.id))} valider={() => setOuvert('billet')} /> : ouvert === 'billet' ? <Billet ls={choisis} jour={jour} debut={debut} /> : ouvert === 'liste' ? <Liste ls={liste.map(i => LIEUX.find(l => l.id === i)!)} jour={jour} aller={l => aller(l)} /> : <Question a={a} />}
       </Feuille>}
     </AnimatePresence>
+    <AnimatePresence>{ouvert === 'atelier' && <Atelier key="a" depart={mien} fermer={() => setOuvert(null)} garder={x => { garderAvatar(x); setMien(x); setOuvert('compagnon'); }} reprendre={() => { garderAvatar(null); setMien(null); setOuvert(null); }} />}</AnimatePresence>
   </main>;
 }
 createRoot(document.getElementById('root')!).render(<MotionConfig reducedMotion="user"><App /></MotionConfig>);

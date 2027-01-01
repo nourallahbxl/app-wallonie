@@ -10,6 +10,8 @@ import ElasticSlider from './vendor/react-bits/ElasticSlider';
 import { PartyPopper } from '@/registry/icons/party-popper';
 import { derouler, gratuit, nomDu, quand, type Etape, type Lieu } from './lieux';
 import { ICONES } from './icones';
+import { Rond } from './Perso';
+import type { Avatar } from './avatar';
 import { heure, long } from './dates';
 import { pose, sortie } from './courbes';
 
@@ -63,11 +65,11 @@ export function Liste({ ls, jour, aller }: { ls: Lieu[]; jour: string; aller: (l
   return <ul className="m-0 grid list-none gap-2 p-0">{ls.map(l => { const I = ICONES[l.cat]; return <li key={l.id}><button onClick={() => aller(l)} className="flex min-h-14 w-full items-center gap-3 rounded-2xl bg-[#ffe88f] px-3.5 py-2.5 text-left leading-tight"><I size={22} aria-hidden className="shrink-0" /><span className="min-w-0"><strong className="block">{nomDu(l, jour)}</strong><span className="text-[15px]">{quand(l, jour)}</span></span></button></li>; })}</ul>;
 }
 const CLE = 'djosef-vote-boulet';
-export function Question() {
+export function Question({ a }: { a: Avatar }) {
   const [vote, setVote] = useState<number | null>(() => { try { const v = localStorage.getItem(CLE); return v === null ? null : +v; } catch { return null; } });
   const voter = (i: number) => { setVote(i); try { localStorage.setItem(CLE, String(i)); } catch { /* vote non gardé */ } };
   return <><p className="titre mb-4 mt-0 text-[22px]">Le boulet : sauce lapin ou sauce tomate ?</p>
     {['Sauce lapin', 'Sauce tomate'].map((n, i) => <button key={n} aria-pressed={vote === i} onClick={() => voter(i)} className="relative mb-2 block h-16 w-full overflow-hidden rounded-2xl border-2 border-[#2a0a10] bg-white px-4 text-left text-[18px] font-bold">
-      <motion.span className="absolute inset-0 origin-left bg-[#ffd21f]" initial={false} animate={{ scaleX: vote === i ? 1 : 0 }} transition={{ type: 'spring', visualDuration: 0.45, bounce: 0.1 }} /><span className="relative">{n}</span></button>)}
-    <p role="status" className="mb-0 mt-3">{vote === null ? 'Un vote par personne. Tu peux changer d\'avis.' : 'Ton vote est gardé sur cet appareil. Les résultats de tous les Liégeois viendront avec la mise en ligne.'}</p></>;
+      <motion.span className="absolute inset-0 origin-left bg-[#ffd21f]" initial={false} animate={{ scaleX: vote === i ? 1 : 0 }} transition={{ type: 'spring', visualDuration: 0.45, bounce: 0.1 }} /><span className="relative">{n}</span>{vote === i && <motion.span layoutId="ma-voix" className="absolute right-3 top-2" transition={pose}><Rond a={a} taille={44} className="border-2 border-white" /></motion.span>}</button>)}
+    <p role="status" className="mb-0 mt-3">{vote === null ? 'Un vote par personne. Tu peux changer d\'avis.' : 'Ton vote est gardé sur cet appareil. Les résultats de tous les Liégeois viendront plus tard.'}</p></>;
 }

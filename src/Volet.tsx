@@ -3,6 +3,8 @@ import { AnimatePresence, motion } from 'motion/react';
 import { MessageCircleQuestion } from 'lucide-react';
 import { badge, CATS, FILMS, LIEUX, nomDu, prochain, quand, type Lieu } from './lieux';
 import { ICONES } from './icones';
+import { Rond } from './Perso';
+import type { Avatar } from './avatar';
 import { long } from './dates';
 import { pose, sortie, vif } from './courbes';
 export function Trois({ ouvert, basculer }: { ouvert: boolean; basculer: () => void }) {
@@ -13,7 +15,7 @@ export function Trois({ ouvert, basculer }: { ouvert: boolean; basculer: () => v
       <motion.line x1="3" x2="23" initial={false} animate={ouvert ? { y1: 22, y2: 4 } : { y1: 21, y2: 21 }} transition={vif} />
     </svg></button>;
 }
-export function Volet({ auj, jour, fermer, aller, question }: { auj: string; jour: string; fermer: () => void; aller: (l: Lieu, j: string) => void; question: () => void }) {
+export function Volet({ auj, jour, fermer, aller, question, a, sien, atelier }: { a: Avatar; sien: boolean; atelier: () => void; auj: string; jour: string; fermer: () => void; aller: (l: Lieu, j: string) => void; question: () => void }) {
   const [vue, setVue] = useState<string | null>('ephemere'), r = useRef<HTMLElement>(null);
   useEffect(() => { r.current?.focus(); const k = (e: KeyboardEvent) => e.key === 'Escape' && fermer(); addEventListener('keydown', k); return () => removeEventListener('keydown', k); }, []);
   const futurs = LIEUX.map(l => ({ l, j: prochain(l, jour) ?? prochain(l, auj) })).filter((x): x is { l: Lieu; j: string } => !!x.j).sort((a, b) => a.j.localeCompare(b.j));
@@ -23,6 +25,7 @@ export function Volet({ auj, jour, fermer, aller, question }: { auj: string; jou
     <motion.nav ref={r} tabIndex={-1} aria-label="Catégories" drag="x" dragDirectionLock dragConstraints={{ left: 0, right: 0 }} dragElastic={{ left: 0.6, right: 0 }} onDragEnd={(_, i) => { if (i.offset.x < -70 || i.velocity.x < -450) fermer(); }}
       initial={{ x: '-102%' }} animate={{ x: 0 }} exit={{ x: '-102%', transition: sortie }} transition={pose} className="absolute inset-y-0 left-0 z-[19] flex w-[min(340px,88%)] touch-pan-y flex-col bg-[#c4122f] text-white outline-none">
       <div className="flex shrink-0 items-center gap-3 px-4 pb-3 pt-4"><Trois ouvert basculer={fermer} /><h2 className="titre text-[24px]">On fait quoi ?</h2></div>
+      <button onClick={atelier} className="mx-4 mb-3 flex min-h-16 shrink-0 items-center gap-3 rounded-2xl bg-[#ffd21f] p-2 pr-3 text-left leading-tight text-[#2a0a10]"><Rond a={a} taille={52} className="border-2 border-white" /><span className="min-w-0"><strong className="block text-[18px]">{sien ? a.nom : 'Crée ton compagnon'}</strong><span className="text-[15px]">{sien ? 'Change sa tête ou son caractère' : 'Il remplacera Djôsèf'}</span></span></button>
       <div className="min-h-0 flex-1 overflow-y-auto pb-6">
         {cats.map((c, i) => { const I = ICONES[c.id], o = vue === c.id; return <motion.div key={c.id} initial={{ opacity: 0, x: -24 }} animate={{ opacity: 1, x: 0 }} transition={{ ...pose, delay: 0.05 + i * 0.03 }}>
           <button aria-expanded={o} onClick={() => setVue(o ? null : c.id)} className="flex min-h-14 w-full items-center gap-3 px-5 text-left text-[18px] font-bold" style={{ background: o ? '#8f0b20' : 'transparent' }}><I size={24} aria-hidden />{c.nom}<span className="ml-auto text-base font-semibold">{c.ls.length}</span></button>
