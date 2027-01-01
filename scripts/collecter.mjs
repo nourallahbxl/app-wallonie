@@ -14,7 +14,7 @@ for (const s of JSON.parse(fs.readFileSync(new URL('./sources.json', import.meta
     await attendre(1500); const p = await lire(s.url); if (!p.ok) throw new Error('réponse ' + p.code);
     let lus;
     if (s.type === 'tribe') lus = lireTribe(JSON.parse(p.t)); else if (s.type === 'forum') lus = lireForum(p.t, s.url); else if (s.type === 'om') lus = lireOm(p.t, s.url); else if (s.type === 'oprl') lus = lireOprl(p.t, s.url).filter(e => e.salle === 'Salle Philharmonique');
-    else if (s.type === 'theatre') { lus = []; for (const l of liensTheatre(p.t, s.url).slice(0, 25)) { if (rb.ok && !permis(rb.t, new URL(l).pathname)) continue; await attendre(1500); const q = await lire(l); if (q.ok) lus.push(...lireTheatre(q.t, l, auj)); } }
+    else if (s.type === 'theatre') { lus = []; const pr = s.programme && (!rb.ok || permis(rb.t, new URL(s.programme).pathname)) ? await lire(s.programme) : null; for (const l of [...new Set([...liensTheatre(p.t, s.url), ...(pr?.ok ? liensTheatre(pr.t, s.url) : [])])].slice(0, 80)) { if (rb.ok && !permis(rb.t, new URL(l).pathname)) continue; await attendre(1500); const q = await lire(l); if (q.ok) lus.push(...lireTheatre(q.t, l, auj)); } }
     else lus = lireJsonLd(p.t);
     const es = lus.map(e => ({ ...e, cat: s.cat, source: s.nom }));
     recus.push(...es); etats.push(`- ${es.length ? '✅' : '⚠️'} ${s.nom} : ${es.length} événement(s) lu(s)${es.length ? '' : ', format à étudier'}`);
